@@ -35,11 +35,12 @@
                     <msContents>
                         <summary>Der Rat der Stadt Zürich möchte ein Haus kaufen, das als ständiger Sitz der Kanzlei des Unterschreibers sowie als Wohnort des Amtsinhabers dienen soll, um so der Verschiebung der Akten zwischen Privathäusern bei einem Amtswechsel vorzubeugen.
                         Bürger Johannes Escher bietet dazu sein in der Schmalzgrube gelegenes Haus zum Verkauf an. Nachdem ein Ehren-Ausschuss das Haus als geeignet befunden hat, erhält
-                        Seckelmeister Johann Heinrich Waser den Auftrag, den Handel im Namen des Rates abzuschliessen. Für den Preis von 3800 Gulden erwirbt der Rat das Haus samt dazugehöriger Einrichtung, Rechte und Freiheiten. Dazu zählt der Mannenort Johannes Eschers in der Predigerkirche, der fortan vom jeweiligen Unterschreiber genutzt werden kann. Der Rat beglaubigt die vorliegende Urkunde mit dem Sekretsiegel der Stadt.</summary>
+                        Seckelmeister Johann Heinrich Waser den Auftrag, den Handel im Namen des Rates abzuschliessen. Für den Preis von 3800 Gulden erwirbt der Rat das Haus samt dazugehöriger Einrichtung, Rechte und Freiheiten.
+                       Dazu zählt der Mannenort Johannes Eschers in der Predigerkirche, der fortan vom jeweiligen Unterschreiber genutzt werden kann. Der Rat beglaubigt die vorliegende Urkunde mit dem Sekretsiegel der Stadt.</summary>
                         <msItem>
                             <textLang>Deutsch</textLang>
                             <filiation type="current">Aufzeichnungen</filiation>
-                            <filiation type="original"><origDate when="1692-08-06"/><!-- bei @when korrektes Datum eintragen -->
+                            <filiation type="original"><origDate when="1692-08-06"/>
                             </filiation>
                         </msItem>
                     </msContents>
