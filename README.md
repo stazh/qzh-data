@@ -68,7 +68,7 @@ Innerhalb der Metadaten gibt es einen Tag `<msIdentifier>` mit einem verschachte
 
 ```swift
      <msIdentifier>
-      <idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=4903814">StAZH A 61.5, Nr. 28</idno>
+      <idno source="https://archivkatalog.ji.zh.ch/detail.aspx?ID=4903814">StAZH A 61.5, Nr. 28</idno>
      </msIdentifier>
 ```
 
