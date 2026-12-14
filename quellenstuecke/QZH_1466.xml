@@ -46,7 +46,7 @@
                   <msItem>
                      <textLang>Deutsch</textLang>
                      <filiation type="current">Aufzeichnung</filiation>
-                     <filiation type="original"><origDate from="1301" to="1400" cert="low"/>14. Jahrhundert</filiation>
+                     <filiation type="original"><origDate from="1301-01-01" to="1400-12-31" cert="low"/>14. Jahrhundert</filiation>
                   </msItem>
                </msContents>
                <physDesc>
@@ -58,7 +58,7 @@
                   </objectDesc>
                </physDesc>
                <history>
-                  <origin><origDate from="1301" to="1400" cert="low"/></origin>
+                  <origin><origDate from="1301-01-01" to="1400-12-31" cert="low"/></origin>
                </history>
                <additional>
                   <listBibl>
@@ -92,7 +92,7 @@
          <div>
             <pb facs="https://www.e-manuscripta.ch/i3f/v20/5958732/canvas/5962527"/>
             <p><lb/>Dis sind die ainunge und pen u̍ber die zuͦ <placeName ref="LOC_47.66868_8.74821">Bassendingen</placeName>
-               <lb/>und ze <placeName ref="47.64059_8.67430">Ruͦdelfingen</placeName>. Des ersten, wer den andren beschalket
+               <lb/>und ze <placeName ref="LOC_47.64059_8.6743">Ruͦdelfingen</placeName>. Des ersten, wer den andren beschalket
                <lb/>also, das ern bluͦtru̍nsig machet oder hertvellig,
                <lb/>der ist vervallen minen frowen zechen pfund Prisger, dem
                cle<lb break="no"/>ger zechen pfund und dem richter fu̍nf schilling. Wer ouch
@@ -111,7 +111,7 @@
                <lb/>worten, das er spricht du diep, oder du boͤswicht, du moͤrder, du
                <lb/>kaͤtzer oder ainer dem andren zuͦ laster sin elich wib uf hept, der
                <lb/>git ouch die vorgeschriben buͦß. Das und ouch, was der groß
-               <lb/>rodel wiset von <placeName ref="LOC_47.66868_8.74821">Basendingen</placeName> und von <placeName ref="47.64059_8.67430">Ruͦdolfingen</placeName> von des hofs
+               <lb/>rodel wiset von <placeName ref="LOC_47.66868_8.74821">Basendingen</placeName> und von <placeName ref="LOC_47.64059_8.6743">Ruͦdolfingen</placeName> von des hofs
                <lb/>rechtung und der husgenossen, dar by sol es och ewenklichen
                beli<lb break="no"/>ben und staͤt gehalten werden.</p></div>
                <div><head>Der groß rodel.</head>
@@ -119,7 +119,7 @@
                <lb/>Man sol disse driu̍ gerichte han in dem hofe, das erst zuͦ sant Hylaris
                <lb/>dult, das ander zuͦ Mayen, das tritt zuͦ sa Martis tag, und sol unser
                <lb/>hubmaister XIIII tag dar vor fu̍rgebieten den husgenossen zuͦ
-               <lb/><placeName ref="47.64059_8.67430">Ruͦdelfingen</placeName> und zuͦ <placeName ref="LOC_47.66868_8.74821">Bassendingen</placeName>. Und wer da clagen wil uf erbe
+               <lb/><placeName ref="LOC_47.64059_8.6743">Ruͦdelfingen</placeName> und zuͦ <placeName ref="LOC_47.66868_8.74821">Bassendingen</placeName>. Und wer da clagen wil uf erbe
                <lb/>alde uf aigen, der sol es zuͦ dem gerichte tuͦn und dar u̍ber sol ime
                <lb/>nieman urtail sprechen wan des closters lu̍t und husgenossen. So
                <lb/>ist des hofes recht, das man dem keller git zuͦ winaͤchten dru̍ fuͦder
@@ -164,7 +164,7 @@
                <lb/>winter und sumer, das dem dorf nu̍tze sige. Wer den cleinen zechenden haut
                <lb/>des closters, der sol ain zug schwin han. So sol man uf dem keln hofe
                <lb/>ain wider han. Der hirt sol ainen boche han. Es sol nieman zuͦ
-               <placeName ref="47.64059_8.67430">Ruͦdelfing<lb break="no"/>en</placeName> noch ze <sic><placeName ref="LOC_47.66868_8.74821">Basendndingen</placeName></sic> noch dhain des closters lu̍t ferku̍mren
+               <placeName ref="LOC_47.64059_8.6743">Ruͦdelfing<lb break="no"/>en</placeName> noch ze <sic><placeName ref="LOC_47.66868_8.74821">Basendndingen</placeName></sic> noch dhain des closters lu̍t ferku̍mren
                <lb/>noch versetzen sin erbe, wann in die genossami. Wil ainer sin erb verkoffen,
                <lb/>so sol er es sinen nechsten erben bieten. Ist, das si des kofes nit u̍ber ain
                <lb/>mogent komen, so sond der husgenossen dry dar gon und sond uff
