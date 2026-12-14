@@ -16,7 +16,7 @@
             </titleStmt>
             <publicationStmt>
                 <publisher>Staatsarchiv des Kantons Zürich</publisher>
-                <date type="electronic" when="2026-10-01"/>
+                <date type="electronic" when="2026-12-17"/>
             </publicationStmt>
             <seriesStmt>
                 <title>Quellen zur Zürcher Geschichte</title>
@@ -85,7 +85,7 @@
             <text>
                 <body>
                    <div>
-                       <pb n="1"/>
+                       <pb n="1" facs="A_66__Nr__3__S__1_.tif"/>
                        <p>
                            <lb/>Nach demme mein <choice><abbr>gn</abbr><expan>gnädigen</expan></choice> herren räth und burger, bei anlaaß
                            <lb/>der in der cantzley vacierend stehender statt- und underschreiber<lb break="no"/>stellen
@@ -123,7 +123,7 @@
                            <lb/>selbige seige, <del rend="blackened" quantity="1.9" unit="cm"><gap/></del><add place="above">haben solle</add>. <seg>Und weilen innzwüschent die ver<lb break="no"/>ordnete
                            herren in der hoffnung stehen, daß die wahl auff eine
                            <lb/>wolqualificierte persohn fallen werde, hielten dieselbe
-                       <pb n="2"/>
+                       <pb n="2" facs="A_66__Nr__3__S__2_.tif"/>
                            <lb/>darfür, daß sollichen fahls dem erwehlten die ergetzlichkeit
                            <lb/>der competenz von <choice><abbr>ao</abbr><expan>anno</expan></choice> <date when="1634">1634</date> in ansehung diser sechsjährigen
                            <lb/>verbindtlichkeit wol gedeyen, darbei aber meinen <choice><abbr>gn</abbr><expan>gnädigen</expan></choice> herren
@@ -160,7 +160,7 @@
                            <lb/>zeüeben, des bißharigen einkommens und bestallung ver<lb break="no"/>nüegen
                            solten.
                        </p>
-                       <pb n="3"/>
+                       <pb n="3" facs="A_66__Nr__3__S__3_.tif"/>
                        <p>
                            <lb/>Viertens haben ehrengedachte herren ihre gedancken auff die
                            <lb/>dißmahlige anzahl der cantzlisten beider cantzleyen gerichtet
@@ -227,6 +227,7 @@
                            <lb/>stattschreiber <unclear>my</unclear>
                        </p>
                     </div>
+                    <pb n="4" facs="A_66__Nr__3__S__4_.tif"/>
                        <div>
                            <ab type="dorsal">
                             <lb/>Rathschlag

@@ -16,7 +16,7 @@
             </titleStmt>
             <publicationStmt>
                 <publisher>Staatsarchiv des Kantons Zürich</publisher>
-                <date type="electronic" when="2026-10-01"/>
+                <date type="electronic" when="2026-12-17"/>
             </publicationStmt>
             <seriesStmt>
                 <title>Quellen zur Zürcher Geschichte</title>
@@ -83,7 +83,7 @@
             <text>
                 <body>
                     <div>
-                        <pb n="1"/>
+                        <pb n="1" facs="A_66__Nr__2__S__1_.tif"/>
                         <head>
                             <lb/>Satz- und ordnungen
                             <lb/>der
@@ -125,7 +125,7 @@
                             <lb/>sprüch, verträg und handlungen, zu disem dienst gehörende, in
                             <lb/>eine besonderbare trukhen der underschreiberey zu legen.
                         </p>
-                        <pb n="2"/>
+                        <pb n="2" facs="A_66__Nr__2__S__2_.tif"/>
                         <p n="5">
                             <lb/>Die <choice><abbr>hh</abbr><expan>herren</expan></choice> cantzlisten, so müessige zeit haben, sollen sich zu der
                             <lb/>registratur der manualen, der sprüchen und handlungen,
@@ -228,6 +228,7 @@
                                 </row>
                             </table>
                         </div>
+                    <pb n="3" facs="A_66__Nr__2__S__3_.tif"/>
                     <div>
                         <ab type="dorsal">
                             <lb/>Projectierte
