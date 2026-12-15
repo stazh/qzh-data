@@ -437,6 +437,9 @@
                         <desc xml:lang="deu">Militär</desc>
                         <gloss>Gesamtheit der Streitkräfte eines Landes</gloss>
                     </category>
+                    <category xml:id="key003016">
+                        <desc xml:lang="deu">Militär</desc>
+                    </category>
                     <category xml:id="key000112">
                         <desc xml:lang="deu">Morgengabe</desc>
                         <gloss>Geschenk an die Frau (oder an den Mann) am Morgen nach der Hochzeit</gloss>
