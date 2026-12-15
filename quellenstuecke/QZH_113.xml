@@ -159,7 +159,7 @@
                 burgermeister, die schultheissen, amman, raͤtte, burger, lanndtlütte und gemeinden
                 gemeinlich diser hienach gemeͣltten stetten und lenndern, namlich von <placeName
                     ref="LOC_47.36667_8.55">-Zürrich</placeName>, <placeName
-                    ref="_LOC_46.94809_7.44744">Bern</placeName>, <placeName
+                    ref="LOC_46.94809_7.44744">Bern</placeName>, <placeName
                     ref="LOC_47.05048_8.30635">Lutzern</placeName>, <placeName
                     ref="LOC_46.7847_8.64175">Ure</placeName>, <lb/><placeName
                     ref="LOC_47.02076_8.65414">Swytz</placeName>, <placeName
@@ -181,7 +181,7 @@
                 vereinbart und die zwüschent unns abgeredt, gelüttert und beslossen, wie hienach
                 volget und eigelich begriffen staut. <seg n="1">Des ersten, das unnder unns, den
                     vorgenanten acht ortten <placeName ref="LOC_47.36667_8.55">-Zürrich</placeName>,
-                        <placeName ref="_LOC_46.94809_7.44744">Bern</placeName>, <placeName
+                        <placeName ref="LOC_46.94809_7.44744">Bern</placeName>, <placeName
                         ref="LOC_47.05048_8.30635">Lutzern</placeName>, <placeName
                         ref="LOC_46.7847_8.64175">Ure</placeName>, <placeName
                         ref="LOC_47.02076_8.65414">Swytz</placeName>, <placeName
@@ -225,7 +225,7 @@
                     heimlich noch offennlich fürnemen noch thün sol one willen und erlouben siner
                     herren und obern, namlich <placeName ref="LOC_47.36667_8.55"
                         >-Zürrich</placeName> eins burgermeisters und der raͤtten, von <placeName
-                        ref="_LOC_46.94809_7.44744">Bern</placeName> des schultheissen und der
+                        ref="LOC_46.94809_7.44744">Bern</placeName> des schultheissen und der
                     raͤtten, von <lb/><placeName ref="LOC_47.05048_8.30635">Lutzern</placeName> eins
                     schultheissen, der raͤtten und hunndertten, von <placeName
                         ref="LOC_46.7847_8.64175">Ure</placeName>, <placeName
