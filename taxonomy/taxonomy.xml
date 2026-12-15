@@ -209,6 +209,9 @@
                         <desc xml:lang="deu">Friedbruch</desc>
                         <gloss>Bruch eines gebotenen Friedens</gloss>
                     </category>
+                    <category xml:id="key005386">
+                        <desc xml:lang="deu">Frömmigkeit</desc>
+                    </category>
                     <category xml:id="key000165">
                         <desc xml:lang="deu">Garten</desc>
                         <gloss>Gartenanlage zur Zierde oder zur Nutzung</gloss>
@@ -259,6 +262,9 @@
                     <category xml:id="key003037">
                         <desc xml:lang="deu">Gerichtsverfahren</desc>
                         <gloss>Rechtsstreit, der vor Gericht verhandelt wird</gloss>
+                    </category>
+                    <category xml:id="key001045">
+                        <desc xml:lang="deu">Geständnis</desc>
                     </category>
                     <category xml:id="key000715">
                         <desc xml:lang="deu">Gewässer</desc>
@@ -315,6 +321,9 @@
                     <category xml:id="key000755">
                         <desc xml:lang="deu">Juden</desc>
                         <gloss>Personen jüdischen Glaubens</gloss>
+                    </category>
+                    <category xml:id="key000383">
+                        <desc xml:lang="deu">Kanzlei</desc>
                     </category>
                     <category xml:id="key000369">
                         <desc xml:lang="deu">Kauf</desc>
@@ -460,6 +469,9 @@
                         <desc xml:lang="deu">Nutzungsrecht</desc>
                         <gloss>Recht an Nutzung natürlicher Ressourcen einer Gemeinschaft, Genossenschaft oder Nachbarschaft.</gloss>
                     </category>
+                    <category xml:id="key003233">
+                        <desc xml:lang="deu">Obrigkeit</desc>
+                    </category>
                     <category xml:id="key000012">
                         <desc xml:lang="deu">Offnung</desc>
                         <gloss>Aufzeichnung der Rechte und Pflichten der Angehörigen eines Grundherrn</gloss>
@@ -467,6 +479,9 @@
                     <category xml:id="key003732">
                         <desc xml:lang="deu">Orden</desc>
                         <gloss>Religiöse Vereinigung</gloss>
+                    </category>
+                    <category xml:id="key000341">
+                        <desc xml:lang="deu">Ordnung</desc>
                     </category>
                     <category xml:id="key000441">
                         <desc xml:lang="deu">Pfand</desc>
@@ -479,6 +494,9 @@
                     <category xml:id="key000301">
                         <desc xml:lang="deu">Pfarrer</desc>
                         <gloss>nach katholischem Kirchenrecht derjenige Geistliche, der das ausschliessliche Recht auf Ausübung der Seelsorge innerhalb seiner Pfarre besitzt und hierzu eine Pfarrpfründe verliehen bekommen hat, von der er gegebenenfalls seine Vertreter (Kaplan, Leutpriester) entlohnt und auf Grund deren er Zehntherr über die Laien seiner Pfarrei wie auch Gerichtsherr über die Pfarrbauern ist; nach protestantischem Kirchenrecht steht die Wahrnehmung des Predigtamtes (neben der Sakramentenverwaltung) im Mittelpunkt</gloss>
+                    </category>
+                    <category xml:id="key004540">
+                        <desc xml:lang="deu">Pranger</desc>
                     </category>
                     <category xml:id="key005421">
                         <desc xml:lang="deu">Prostitution</desc>
@@ -524,6 +542,9 @@
                         <desc xml:lang="deu">Schiedsspruch</desc>
                         <gloss>Schlichtung eines Konfliktes durch ein schiedsrichterliches Urteil</gloss>
                     </category>
+                    <category xml:id="key000051">
+                        <desc xml:lang="deu">Schreiber</desc>
+                    </category>
                     <category xml:id="key000471">
                         <desc xml:lang="deu">Schriftlichkeit</desc>
                         <gloss>Allgemein die geschriebene Sprache sowie die Schriftkultur, die Tradierung von schriftlicher Kommunikation und Informationsspeicherung</gloss>
@@ -551,13 +572,16 @@
                         <desc xml:lang="deu">Spital</desc>
                         <gloss>Spital, Kranken-, Armen- und Pfrundhaus</gloss>
                     </category>
-                    <category xml:id="key000273">
+                    <category xml:id="key000157">
                         <desc xml:lang="deu">Steuern</desc>
                         <gloss>Öffentliche Abgabe, Steuer, Zoll etc.</gloss>
                     </category>
                     <category xml:id="key003346">
                         <desc xml:lang="deu">Stift</desc>
                         <gloss>Gestiftete kirchliche Einrichtung</gloss>
+                    </category>
+                    <category xml:id="key000905">
+                        <desc xml:lang="deu">Strafvollzug</desc>
                     </category>
                     <category xml:id="key003408">
                         <desc xml:lang="deu">Taufe</desc>
@@ -690,6 +714,9 @@
                     <category xml:id="key000049">
                         <desc xml:lang="deu">Zehnten</desc>
                         <gloss>Abgabe des zehnten Teils wirtschaftlicher Erträge und Einkünfte</gloss>
+                    </category>
+                    <category xml:id="key000078">
+                        <desc xml:lang="deu">Zeugnis</desc>
                     </category>
                     <category xml:id="key000154">
                         <desc xml:lang="deu">Zinsen</desc>
