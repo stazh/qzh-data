@@ -40,7 +40,7 @@
                         <msItem>
                             <textLang>Deutsch</textLang>
                             <filiation type="current">Aufzeichnung</filiation>
-                            <filiation type="original"><origDate when="1680"/>
+                            <filiation type="original"><origDate from="1680-01-01" to="1680-12-31"/>
                             </filiation>
                         </msItem>
                     </msContents>
@@ -53,7 +53,7 @@
                         </objectDesc>
                     </physDesc>
                     <history>
-                        <origin><origDate when="1680"/></origin>
+                        <origin><origDate from="1680-01-01" to="1680-12-31"/></origin>
                     </history>
                 </msDesc>
             </sourceDesc>
