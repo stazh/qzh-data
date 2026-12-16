@@ -29,7 +29,7 @@
             <sourceDesc>
                 <msDesc>
                     <msIdentifier>
-                        <idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=5083509"
+                        <idno source="https://archivkatalog.ji.zh.ch/detail.aspx?ID=5083509"
                             >StAZH B IV 519, S. 191-192</idno>
                     </msIdentifier>
                     <head>Missive Zürichs an das Hochgericht Tamins betreffend Auslieferung von Kaspar Billeter
@@ -63,7 +63,7 @@
         <encodingDesc>
             <editorialDecl>
                 <p>
-                    <ref target="https://www.ssrq-sds-fds.ch/wiki/Transkriptionsrichtlinien"/>
+                    <ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
                 </p>
             </editorialDecl>
         </encodingDesc>
@@ -134,7 +134,7 @@
                         Eigenschaft als eidgenössischer (und reformierter) Vorort auch offizielle Schreiben im Namen der gesamten Eidgenossenschaft versandte, 
                         die über die Zürcher Geschichte hinaus von Bedeutung sind. Da oftmals im Rahmen einer Sitzung des Kleinen Rats die Abfassung einer
                         Missive beschlossen wurde, besteht eine enge inhaltliche Verbindung zwischen dieser Serie und den Ratsmanualen
-                        (<bibl><ref target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?id=243964">StAZH B II 6 – B II 1060</ref></bibl>). 
+                        (<bibl><ref target="https://archivkatalog.ji.zh.ch/detail.aspx?id=243964">StAZH B II 6 – B II 1060</ref></bibl>). 
                     </p>
                         <p>Die zwei festgenommenen Männer, <persName ref="GND_1033021792">Kaspar Billeter</persName> und
                                 <persName>Heinrich Wädensweiler</persName> waren am 5.

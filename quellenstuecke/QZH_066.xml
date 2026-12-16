@@ -29,7 +29,7 @@
             <sourceDesc>
                 <msDesc>
                     <msIdentifier>
-                        <idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=394000"
+                        <idno source="https://archivkatalog.ji.zh.ch/detail.aspx?ID=394000"
                             >StAZH C II 13, Nr. 456</idno>
                     </msIdentifier>
                     <head>Einwilligung in die Verpfändung des Kehlhofs in Oberdinhard als
@@ -79,7 +79,7 @@
         <encodingDesc>
             <editorialDecl>
                 <p>
-                    <ref target="https://www.ssrq-sds-fds.ch/wiki/Transkriptionsrichtlinien"/>
+                    <ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
                 </p>
             </editorialDecl>
         </encodingDesc>

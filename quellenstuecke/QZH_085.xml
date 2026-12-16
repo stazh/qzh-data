@@ -30,7 +30,7 @@
          <sourceDesc>
             <msDesc>
                <msIdentifier>
-                  <idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?id=735429">StAZH A
+                  <idno source="https://archivkatalog.ji.zh.ch/detail.aspx?id=735429">StAZH A
                      123.3, Nr. 36</idno>
                </msIdentifier>
                <head>Weisung in einem Streit vor dem Gericht in Uster um eine Ehrverletzung bezüglich gleichgeschlechtlichem Verkehr zweier Frauen</head>
@@ -61,7 +61,7 @@ Nachtrag von anderer Hand: Am 6. Februar 1572 urteilt das Zürcher Ratsgericht, 
       <encodingDesc>
          <editorialDecl>
             <p>
-               <ref target="https://www.ssrq-sds-fds.ch/wiki/Transkriptionsrichtlinien"/>
+               <ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
             </p>
          </editorialDecl>
       </encodingDesc>
@@ -306,7 +306,7 @@ Nachtrag von anderer Hand: Am 6. Februar 1572 urteilt das Zürcher Ratsgericht, 
                   <!--Urteil des Rats; chronologisch nach A 123.3, Nr. 37 (Kundschaft)-->
                   <p><seg><lb/>Nach verhörung der parthygen, klagen und zuͦ allenwylen <lb/>antworten,
                      ouch der ingenommen kundschafft,<note>Siehe <bibl><ref
-                           target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=735430">A
+                           target="https://archivkatalog.ji.zh.ch/detail.aspx?ID=735430">A
                         123.3, Nr. 37</ref>, Edition: <ref target="https://qzh.sources-online.org/quellenstuecke/QZH_086">QZH, Nr. 86</ref></bibl></note><lb/>ward erkhënt,
                      diewyl <persName>Rouber</persName> und syne <lb/>fünff mitthafften, von der
                         <persName>Kellerin</persName> und <persName>Schererin</persName>
@@ -351,15 +351,15 @@ Nachtrag von anderer Hand: Am 6. Februar 1572 urteilt das Zürcher Ratsgericht, 
                      kam infolge der Verpfändung durch <persName ref="GND_143972324">Friedrich VII.
                         von Toggenburg</persName> im Jahr 1402 in Zürcher Hände (Verpfändung:
                            <bibl><ref
-                           target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=365732"
+                           target="https://archivkatalog.ji.zh.ch/detail.aspx?ID=365732"
                            >StAZH C I, Nr. 2466</ref></bibl>, Edition: <bibl><ref
                            target="https://rechtsquellen.sources-online.org/ZH_NF_II_3/SSRQ_ZH_NF_II_3_007"
                            >SSRQ ZH NF II/3, Nr. 7</ref></bibl>; Erhöhung der Pfandsumme: <bibl><ref
-                           target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=365734"
+                           target="https://archivkatalog.ji.zh.ch/detail.aspx?ID=365734"
                            >StAZH C I, Nr. 2468</ref></bibl>, Edition: <bibl><ref
                            target="https://rechtsquellen.sources-online.org/ZH_NF_II_3/SSRQ_ZH_NF_II_3_010"
                            >SSRQ ZH NF II/3, Nr. 10</ref></bibl>; Abrechnung: <bibl><ref
-                           target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=393030"
+                           target="https://archivkatalog.ji.zh.ch/detail.aspx?ID=393030"
                            >StAZH C I, Nr. 2560</ref></bibl>, Edition: <bibl><ref
                            target="https://rechtsquellen.sources-online.org/ZH_NF_II_3/SSRQ_ZH_NF_II_3_014"
                            >SSRQ ZH NF II/3, Nr. 14</ref></bibl>). Dadurch wurde
@@ -370,7 +370,7 @@ Nachtrag von anderer Hand: Am 6. Februar 1572 urteilt das Zürcher Ratsgericht, 
                      erstmals urkundlich belegten <placeName ref="LOC_47.365051_8.675597">Burg
                         Greifensee</placeName> Residenzpflicht hatte (vgl. Besoldung des Vogts:
                            <bibl><ref
-                           target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=1399583"
+                           target="https://archivkatalog.ji.zh.ch/detail.aspx?ID=1399583"
                            >StAZH B II 2, fol. 111r</ref></bibl>, Edition: <bibl><ref
                            target="https://rechtsquellen.sources-online.org/ZH_NF_II_3/SSRQ_ZH_NF_II_3_008"
                            >SSRQ ZH NF II/3, Nr. 8</ref></bibl>). </p>
@@ -379,7 +379,7 @@ Nachtrag von anderer Hand: Am 6. Februar 1572 urteilt das Zürcher Ratsgericht, 
                         ref="LOC_47.36583_8.6789">Greifensee</placeName> blieb umstritten, bis sie
                      1498 dem Zürcher Rat unterstellt
                      wurde (<bibl><ref
-                           target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=887372"
+                           target="https://archivkatalog.ji.zh.ch/detail.aspx?ID=887372"
                            >StAZH B II 29, S. 40</ref></bibl>, Edition: <bibl><ref
                               target="https://rechtsquellen.sources-online.org/ZH_NF_II_3/SSRQ_ZH_NF_II_3_043">SSRQ ZH NF
                            II/3, Nr. 43</ref></bibl>). Die Gerichtsherrschaft über Teile von
@@ -390,22 +390,22 @@ Nachtrag von anderer Hand: Am 6. Februar 1572 urteilt das Zürcher Ratsgericht, 
                      den Besitz der Stadt <placeName ref="LOC_47.36667_8.55">Zürich</placeName>.
                      Einzelne weitere, freie Gerichte existierten in <placeName
                         ref="LOC_47.34088_8.72555">Nossikon</placeName> (Offnung: <bibl><ref
-                           target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=433968"
+                           target="https://archivkatalog.ji.zh.ch/detail.aspx?ID=433968"
                            >StAZH C I, Nr. 2561</ref></bibl>, Edition: <bibl><ref
                               target="https://rechtsquellen.sources-online.org/ZH_NF_II_3/SSRQ_ZH_NF_II_3_023">SSRQ ZH NF
                            II/3, Nr. 23</ref></bibl>; Erneuerung: <bibl><ref
-                           target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=661048"
+                           target="https://archivkatalog.ji.zh.ch/detail.aspx?ID=661048"
                            >StAZH F II a 180, fol. 624r-627r</ref></bibl>, Edition: <bibl><ref
                               target="https://rechtsquellen.sources-online.org/ZH_NF_II_3/SSRQ_ZH_NF_II_3_079">SSRQ ZH NF
                            II/3, Nr. 79</ref></bibl>) und <placeName ref="LOC_47.39227_8.66988"
                         >Hegnau</placeName> (zum dortigen Gericht vgl. <bibl><ref
-                           target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=250885"
+                           target="https://archivkatalog.ji.zh.ch/detail.aspx?ID=250885"
                            >StAZH C I, Nr. 2491</ref></bibl>, Edition: <bibl><ref
                               target="https://rechtsquellen.sources-online.org/ZH_NF_II_3/SSRQ_ZH_NF_II_3_073">SSRQ ZH NF
                            II/3, Nr. 73</ref></bibl>). Die niedere und mittlere Gerichtsbarkeit lag
                      bei der Vogtei <placeName ref="LOC_47.36583_8.6789">Greifensee</placeName>
                            (<bibl><ref
-                           target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=670505"
+                           target="https://archivkatalog.ji.zh.ch/detail.aspx?ID=670505"
                            >StAZH F II a 209, S: 7-24</ref></bibl>, Edition: <bibl><ref
                               target="https://rechtsquellen.sources-online.org/ZH_NF_II_3/SSRQ_ZH_NF_II_3_011">SSRQ ZH NF
                            II/3, Nr. 11</ref></bibl>); sie wurde vom Vogt im Namen der Stadt <placeName
@@ -423,7 +423,7 @@ Nachtrag von anderer Hand: Am 6. Februar 1572 urteilt das Zürcher Ratsgericht, 
                      Vogt war Stellvertreter der Stadt <placeName ref="LOC_47.36667_8.55"
                         >Zürich</placeName> und nahm somit unter anderem auch das Amt des Richters
                      ein (<bibl><ref
-                           target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=254357"
+                           target="https://archivkatalog.ji.zh.ch/detail.aspx?ID=254357"
                            >StAZH B III 37</ref></bibl>, Edition: <bibl><ref
                               target="https://rechtsquellen.sources-online.org/ZH_NF_II_3/SSRQ_ZH_NF_II_3_103">SSRQ ZH NF
                            II/3, Nr. 103</ref></bibl>). Untervögte stammten aus der lokalen
@@ -435,7 +435,7 @@ Nachtrag von anderer Hand: Am 6. Februar 1572 urteilt das Zürcher Ratsgericht, 
                         ref="LOC_47.35316_8.72156">Uster</placeName>, <placeName
                         ref="LOC_47.37169_8.63869">Fällanden</placeName> und <placeName
                         ref="LOC_47.33609_8.65996">Maur</placeName> zuständig waren (<bibl><ref
-                           target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=936578"
+                           target="https://archivkatalog.ji.zh.ch/detail.aspx?ID=936578"
                            >StAZH A 123.4, Nr. 63</ref></bibl>, Edition: <bibl><ref
                               target="https://rechtsquellen.sources-online.org/ZH_NF_II_3/SSRQ_ZH_NF_II_3_093">SSRQ ZH NF
                            II/3, Nr. 93</ref></bibl>). Das in dieser Quelle genannte Gericht in
@@ -451,7 +451,7 @@ Nachtrag von anderer Hand: Am 6. Februar 1572 urteilt das Zürcher Ratsgericht, 
                         <placeName>Rosengarten</placeName> des <placeName
                         ref="LOC_47.365051_8.675597">Schlosses Greifensee</placeName> tagte. Beide
                      sollten alle drei Wochen stattfinden (<bibl><ref
-                           target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=731855"
+                           target="https://archivkatalog.ji.zh.ch/detail.aspx?ID=731855"
                            >StAZH A 123.3, Nr. 6</ref></bibl>, Edition: <bibl><ref
                               target="https://rechtsquellen.sources-online.org/ZH_NF_II_3/SSRQ_ZH_NF_II_3_082">SSRQ ZH NF
                            II/3, Nr. 82</ref></bibl>), was sie von den übrigen Gerichten in der
@@ -471,7 +471,7 @@ Nachtrag von anderer Hand: Am 6. Februar 1572 urteilt das Zürcher Ratsgericht, 
                      Fall an das <placeName ref="LOC_47.36667_8.55">Zürcher</placeName> Ratsgericht,
                      die nächsthöhere Instanz, weiter. Der zweite Teil findet sich dementsprechend
                      in der von ihm eingeleiteten Kundschaft (<bibl><ref
-                           target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?id=735430"
+                           target="https://archivkatalog.ji.zh.ch/detail.aspx?id=735430"
                         >StAZH A 123.3, Nr. 37</ref></bibl>, Edition: <bibl><ref target="https://qzh.sources-online.org/quellenstuecke/QZH_086">QZH, Nr. 86
                         <!-- mur: Nr. und link einfügen; Verweis so richtig? --></ref></bibl>), in welcher
                      weitere, von <persName>Hans Wyss</persName> eingeladene Zeugen in <placeName

@@ -30,7 +30,7 @@
          <sourceDesc>
             <msDesc>
                   <msIdentifier>
-                     <idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=5124356"
+                     <idno source="https://archivkatalog.ji.zh.ch/detail.aspx?ID=5124356"
                         >StAZH A 124.1, Nr. 15</idno>
                   </msIdentifier>
                <head>Zeugenaussagen (Kundschaften) betreffend die Blutsgerichtsbarkeit in der
@@ -63,7 +63,7 @@
       <encodingDesc>
          <editorialDecl>
             <p>
-               <ref target="https://www.ssrq-sds-fds.ch/wiki/Transkriptionsrichtlinien"/>
+               <ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
             </p>
          </editorialDecl>
       </encodingDesc>
@@ -124,7 +124,7 @@
                   Hûndler</persName>, <lb/>alle von <placeName ref="LOC_47.28125_8.77341"
                   >Itzikon</placeName>.</p>
             <p><lb/><persName>Ruodolff, der alt, Kindenman</persName> von <placeName
-                  ref="LOC_47.29269, 8.77025">Kindenmans Mûle</placeName>.</p>
+                  ref="LOC_47.29269_8.77025">Kindenmans Mûle</placeName>.</p>
             <p>
                <lb/>Item <persName>Ruodolff Usserman</persName>, <lb/><persName>Johanns
                   Hartman</persName>, <lb/><persName>Ruedger Wisso</persName>, <lb/>von <placeName
@@ -229,7 +229,7 @@
                   <persName>Hermann</persName> und <persName>Wilhelm Gessler</persName> an
                Bürgermeister, Räte und Bürger der Stadt <placeName ref="LOC_47.36667_8.55"
                   >Zürich</placeName> (vgl. <bibl><ref
-                     target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=365725">StAZH C I,
+                     target="https://archivkatalog.ji.zh.ch/detail.aspx?ID=365725">StAZH C I,
                      Nr. 2361</ref></bibl>).</p>
             <p>Obwohl <placeName ref="LOC_47.28333_8.75">Grüningen</placeName> offiziell nach der
                Verpfändung weiterhin zum habsburgischen Herrschaftsbereich gehörte, baute <placeName
@@ -237,9 +237,9 @@
                aus, z. B. verlieh König <persName ref="GND_118614185">Sigismund</persName> 1431 <placeName
                   ref="LOC_47.36667_8.55">Zürich</placeName> das Blutgericht über <placeName
                   ref="LOC_47.28333_8.75">Grüningen</placeName> (<bibl><ref
-                     target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=433876">StAZH C I,
+                     target="https://archivkatalog.ji.zh.ch/detail.aspx?ID=433876">StAZH C I,
                      Nr. 2368</ref></bibl>). Erst 1474 in der Ewigen Richtung (<bibl><ref
-                     target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=249892">StAZH C I,
+                     target="https://archivkatalog.ji.zh.ch/detail.aspx?ID=249892">StAZH C I,
                         Nr. 446</ref></bibl>) verzichtete <persName ref="GND_118544233">Habsburg-Österreich</persName>
                offiziell auf ihre verpfändeten Rechte, wodurch <placeName ref="LOC_47.28333_8.75"
                   >Grüningen</placeName> definitiv an <placeName ref="LOC_47.36667_8.55"
@@ -267,7 +267,7 @@
                      target="https://qzh.sources-online.org/quellenstuecke/QZH_047">QZH, Nr.
                      47</ref></bibl>). Somit lassen sich auch obrigkeitliche Abläufe des <q>making</q>,
                <q>using</q> und <q>keeping</q> von herrschaftssichernden Dokumenten genauer analysieren.</p> 
-            <p>Zu den Grüninger Kundschaften siehe: <bibl><ref target="https://qzh.sources-online.org/exist/apps/qzh/literaturverzeichnis.html">Dändliker 2022</ref></bibl>; <bibl><ref target="https://qzh.sources-online.org/exist/apps/qzh/literaturverzeichnis.html">Gasser 2022</ref></bibl>; zu <persName ref="LOC_47.28333_8.75">Grüningen</persName> im Spätmittelalter vgl. <bibl><ref target="https://qzh.sources-online.org/exist/apps/qzh/literaturverzeichnis.html">Brühlmeier 2008</ref></bibl>; 
+            <p>Zu den Grüninger Kundschaften siehe: <bibl><ref target="https://qzh.sources-online.org/exist/apps/qzh/literaturverzeichnis.html">Dändliker 2022</ref></bibl>; <bibl><ref target="https://qzh.sources-online.org/exist/apps/qzh/literaturverzeichnis.html">Gasser 2022</ref></bibl>; zu <placeName ref="LOC_47.28333_8.75">Grüningen</placeName> im Spätmittelalter vgl. <bibl><ref target="https://qzh.sources-online.org/exist/apps/qzh/literaturverzeichnis.html">Brühlmeier 2008</ref></bibl>; 
                <bibl><ref target="https://qzh.sources-online.org/exist/apps/qzh/literaturverzeichnis.html">Eugster 1995b</ref></bibl>;
                zu Kundschaften im Allgemeinen siehe: <bibl><ref target="https://qzh.sources-online.org/exist/apps/qzh/literaturverzeichnis.html">Dilcher 2021</ref></bibl>; <bibl><ref target="https://qzh.sources-online.org/exist/apps/qzh/literaturverzeichnis.html">Teuscher 2007</ref></bibl>; <bibl><ref target="https://qzh.sources-online.org/exist/apps/qzh/literaturverzeichnis.html">Algazi 1996</ref></bibl>; 
            zu Raumvorstellungen und Grenzen im

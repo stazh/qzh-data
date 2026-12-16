@@ -29,7 +29,7 @@
             <sourceDesc>
                 <msDesc>
                     <msIdentifier>
-                        <idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=272468"
+                        <idno source="https://archivkatalog.ji.zh.ch/detail.aspx?ID=272468"
                             >StAZH C I, Nr. 3290.7</idno>
                     </msIdentifier>
                     <head>Zusicherung an die Stadt Zürich von Hermann von Landenberg und Rudolf von
@@ -96,7 +96,7 @@
         <encodingDesc>
             <editorialDecl>
                 <p>
-                    <ref target="https://www.ssrq-sds-fds.ch/wiki/Transkriptionsrichtlinien"/>
+                    <ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
                 </p>
             </editorialDecl>
         </encodingDesc>
@@ -210,7 +210,7 @@
                     in der Stadt Zürich mitunter parallel oder komplementär dazu auch in den
                     sogenannten Gemächtbüchern, in denen der Rat Testamente beziehungsweise
                     Verfügungen von Todes wegen amtlich beglaubigte (<bibl><ref
-                            target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID= 263256"
+                            target="https://archivkatalog.ji.zh.ch/detail.aspx?ID=263256"
                             >StAZH B VI 304-331</ref></bibl>). Diese Aufzeichnungen dienten
                     einerseits dazu, die Nutzung der betreffenden Güter durch die Eheleute zu
                     regeln. Andererseits sollten sie sicherstellen, dass eine Frau beim Tod oder
@@ -246,7 +246,7 @@
                     Rechtsverhältnissen zwischen Eheleuten auch <bibl><ref
                         target="https://qzh.sources-online.org/exist/apps/qzh/literaturverzeichnis.html"
                         >Rippmann 2014, S. 385-399</ref></bibl>; <bibl>HLS, <ref
-                            target="https://hls-dhs-dss.ch/de/articles/ 007975">Ehe</ref></bibl>;
+                            target="https://hls-dhs-dss.ch/de/articles/007975">Ehe</ref></bibl>;
                         <bibl>HLS, <ref target="https://hls-dhs-dss.ch/de/articles/009608"
                             >Eherecht</ref></bibl>; <bibl>HLS, <ref
                             target="https://hls-dhs-dss.ch/de/articles/009609"

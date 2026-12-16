@@ -31,7 +31,7 @@
 			<sourceDesc>
 				<msDesc>
 					<msIdentifier>
-						<idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=4980821">StAZH A 27.93, Nr. 77</idno>
+						<idno source="https://archivkatalog.ji.zh.ch/detail.aspx?ID=4980821">StAZH A 27.93 (50.4.4)</idno>
 					</msIdentifier>
 					<head>Untersuchung gegen Anna Oberholz wegen Verdachts auf Kindstötung</head>
 					<msContents>
@@ -81,7 +81,7 @@
 		<encodingDesc>
 			<editorialDecl>
 				<p>
-					<ref target="https://www.ssrq-sds-fds.ch/wiki/Transkriptionsrichtlinien"/>
+					<ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
 				</p>
 			</editorialDecl>
 		</encodingDesc>
@@ -571,15 +571,15 @@
 							ledige Frauen, deren Säuglinge vor, während oder kurz nach der Geburt
 							verstorben waren und denen der Versuch nachgesagt worden war, ihre
 							Schwangerschaft zu verheimlichen.</p> <p>In der Archivabteilung Criminalia
-								findet sich unter der Signatur <bibl><ref target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=3543055">StAZH A 16</ref></bibl> 
+								findet sich unter der Signatur <bibl><ref target="https://archivkatalog.ji.zh.ch/detail.aspx?ID=3543055">StAZH A 16</ref></bibl> 
 								eine unvollständige, im späten 19.
 							Jahrhundert erstellte Zusammenstellung von 30 derartigen Verfahren aus
 							dem Zürcher Herrschaftsgebiet. Weitere ähnliche Dossiers
-							finden sich aber insbesondere im Bestand <bibl><ref target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?id=13169">StAZH A 27</ref></bibl> (Kundschaften und
+							finden sich aber insbesondere im Bestand <bibl><ref target="https://archivkatalog.ji.zh.ch/detail.aspx?id=13169">StAZH A 27</ref></bibl> (Kundschaften und
 							Nachgänge) sowie in den die Vogteien betreffenden Aktenbeständen. Relevant für die Thematik sind auch die Akten und Manuale der Wundgschau,
-							da sie medizinische Gutachten zur Todesursache in Fällen vermuteter Kindstötung enthalten (<bibl><ref target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?id=319559">StAZH H I 321-H I 334</ref></bibl>; 
-								<bibl><ref target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?id=323028">H I 335-H I 401</ref></bibl>;
-								<bibl><ref target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?id=322312">H II 23</ref></bibl>).</p> 
+							da sie medizinische Gutachten zur Todesursache in Fällen vermuteter Kindstötung enthalten (<bibl><ref target="https://archivkatalog.ji.zh.ch/detail.aspx?id=319559">StAZH H I 321-H I 334</ref></bibl>; 
+								<bibl><ref target="https://archivkatalog.ji.zh.ch/detail.aspx?id=323028">H I 335-H I 401</ref></bibl>;
+								<bibl><ref target="https://archivkatalog.ji.zh.ch/detail.aspx?id=322312">H II 23</ref></bibl>).</p> 
 						<p>Wurde eine Kindstötung durch die Mutter als erwiesen angesehen, verhängte das
 							Zürcher Blutgericht in der Regel die Todesstrafe durch Enthauptung. Im
 							vorliegenden Fall lag die richterliche Kompetenz jedoch nicht beim

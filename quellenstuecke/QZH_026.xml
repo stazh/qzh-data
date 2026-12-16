@@ -31,7 +31,7 @@
    <sourceDesc>
     <msDesc>
      <msIdentifier>
-      <idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?id=4703943">StAZH A 27.11.6, Nr. 3</idno>
+      <idno source="https://archivkatalog.ji.zh.ch/detail.aspx?id=4703943">StAZH A 27.11.6, Nr. 3</idno>
      </msIdentifier>
      <head>Untersuchung gegen Elsbetha Mund wegen Verdachts auf Hexerei</head>
      <msContents>
@@ -67,7 +67,7 @@
   <encodingDesc>
    <editorialDecl>
     <p>
-     <ref target="https://www.ssrq-sds-fds.ch/wiki/Transkriptionsrichtlinien"/>
+     <ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
     </p>
    </editorialDecl>
   </encodingDesc>
@@ -175,8 +175,8 @@
     </body>
     <back>
      <div>
-      <p>Zum Fall der <persName>Elsbetha Mund</persName> sind weitere, chronologisch frühere Akten überliefert (<bibl><ref target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=4703934">StAZH A 27.11.5, Nr. 29</ref></bibl>; 
-       <bibl><ref target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?id=4708985">StAZH A 27.11.10, Nr. 6</ref></bibl>). 
+      <p>Zum Fall der <persName>Elsbetha Mund</persName> sind weitere, chronologisch frühere Akten überliefert (<bibl><ref target="https://archivkatalog.ji.zh.ch/detail.aspx?ID=4703934">StAZH A 27.11.5, Nr. 29</ref></bibl>; 
+       <bibl><ref target="https://archivkatalog.ji.zh.ch/detail.aspx?id=4708985">StAZH A 27.11.10, Nr. 6</ref></bibl>). 
        Im Zentrum stehen dabei Vorwürfe der Hexerei und spezifisch des Schadenszaubers im
        Rahmen durchgeführter medizinischer Behandlungen. Aus den Akten geht hervor, dass
        die Angeklagte aus <placeName ref="LOC_47.02076_8.65414">Schwyz</placeName> stammte. Ihrer eigenen Aussage zufolge war sie nach

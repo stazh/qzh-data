@@ -30,7 +30,7 @@
             <sourceDesc>
                 <msDesc>
                     <msIdentifier>
-                        <idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=4769618">C II 12, Nr. 1015</idno>
+                        <idno source="https://archivkatalog.ji.zh.ch/detail.aspx?ID=4769618">C II 12, Nr. 1015</idno>
                     </msIdentifier>
                     <head>Ordnung der Stadt Zürich betreffend Reorganisation der Verwaltung des Amts Rüti</head>
                     <msContents>
@@ -59,7 +59,7 @@
         <encodingDesc>
             <editorialDecl>
                 <p>
-                    <ref target="https://www.ssrq-sds-fds.ch/wiki/Transkriptionsrichtlinien"/>
+                    <ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
                 </p>
             </editorialDecl>
         </encodingDesc>
@@ -76,7 +76,7 @@
                     <term ref="key000212">Löhne</term>
                     <term ref="key000574">Rechnungswesen</term>
                     <term ref="key000187">Unterhalt</term>
-                    <term ref="key000204 ">Verwaltung</term>
+                    <term ref="key000204">Verwaltung</term>
                 </keywords>
             </textClass>
         </profileDesc>
@@ -437,7 +437,7 @@
                                     >QZH, Nr. 16</ref></bibl>).</p>
          <p>Die Amtleute waren gegenüber der Obrigkeit zur Rechenschaft verpflichtet und schickten
                             jährliche Abrechnungen nach Zürich (vgl. <bibl><ref
-                                    target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=324387"
+                                    target="https://archivkatalog.ji.zh.ch/detail.aspx?ID=324387"
                                     >StAZH F III 28</ref></bibl>). Dennoch war ihre
                             Verwaltungstätigkeit auch immer wieder Gegenstand von Untersuchungen
                             seitens des Rates. In einigen Fällen kam es auch zu Sanktionierungen

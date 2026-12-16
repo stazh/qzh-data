@@ -30,7 +30,7 @@
          <sourceDesc>
             <msDesc>
                <msIdentifier>
-                  <idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=735430">StAZH A
+                  <idno source="https://archivkatalog.ji.zh.ch/detail.aspx?ID=735430">StAZH A
                      123, Nr. 37</idno>
                </msIdentifier>
                <head>Kundschaft in einem Streit vor dem Gericht in Uster um eine Ehrverletzung bezüglich gleichgeschlechtlichem Verkehr zweier Frauen</head>
@@ -60,7 +60,7 @@
       <encodingDesc>
          <editorialDecl>
             <p>
-               <ref target="https://www.ssrq-sds-fds.ch/wiki/Transkriptionsrichtlinien"/>
+               <ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
             </p>
          </editorialDecl>
       </encodingDesc>

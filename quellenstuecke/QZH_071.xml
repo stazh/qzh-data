@@ -30,7 +30,7 @@
             <sourceDesc>
                 <msDesc>
                     <msIdentifier>
-                        <idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=4769467"
+                        <idno source="https://archivkatalog.ji.zh.ch/detail.aspx?ID=4769467"
                             >STAZH A 142.4, Nr. 36</idno>
                     </msIdentifier>
                     <head>Ordnung der Stadt Zürich betreffend Reformation des Klosters Rüti</head>
@@ -67,7 +67,7 @@
         <encodingDesc>
             <editorialDecl>
                 <p>
-                    <ref target="https://www.ssrq-sds-fds.ch/wiki/Transkriptionsrichtlinien"/>
+                    <ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
                 </p>
             </editorialDecl>
         </encodingDesc>
@@ -221,7 +221,7 @@
                                     target="https://qzh.sources-online.org/exist/apps/qzh/literaturverzeichnis.html"
                                     >Niederhäuser 2020</ref>, S. 60</bibl>). Von der Ordnung ist ein
                             früherer Entwurf mit Überarbeitungsspuren überliefert (<bibl><ref
-                                    target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=1880520"
+                                    target="https://archivkatalog.ji.zh.ch/detail.aspx?ID=1880520"
                                     >StAZH E I 1.1, Nr. 28</ref></bibl>).</p>
          <p>Kurze Zeit vor Verabschiedung der vorliegenden Ordnung war der letzte Abt,
                                 <persName>Felix Klauser</persName>, ins nahe <placeName

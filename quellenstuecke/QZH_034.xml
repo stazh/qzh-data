@@ -30,7 +30,7 @@
             <sourceDesc>
                 <msDesc>
                     <msIdentifier>
-                        <idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?id=346307">StAZH C II 7, Nr. 1045, fol. 23r-25r</idno>
+                        <idno source="https://archivkatalog.ji.zh.ch/detail.aspx?id=346307">StAZH C II 7, Nr. 1045, fol. 23r-25r</idno>
                     </msIdentifier>
                     <head>Offnung der Gotteshausleute des Stiftes Embrach</head>
                     <msContents>
@@ -76,7 +76,7 @@
         <encodingDesc>
             <editorialDecl>
                 <p>
-                    <ref target="https://www.ssrq-sds-fds.ch/wiki/Transkriptionsrichtlinien"/>
+                    <ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
                 </p>
             </editorialDecl>
         </encodingDesc>
@@ -444,9 +444,9 @@
          <placeName ref="LOC_47.50849_8.59755">Embrach</placeName>, <placeName ref="LOC_47.56228_8.59305">Berg am Irchel</placeName>, <placeName ref="LOC_47.50716_8.77057">Hegi</placeName> und <placeName ref="LOC_47.46039_8.66268">Breite</placeName> regelte.</p>
          <p>In der vorliegenden ersten Fassung der Embracher Offnung sind verschiedene Hände zu erkennen, deren zeitliches Verhältnis zueinander nicht immer klar
              zu bestimmen ist. Ein Teil einer Seite wurde durch nachträgliche Beschneidung entfernt. Zudem existiert eine spätere, um 1400 entstandene Abschrift, deren Varianten für die Edition berücksichtigt wurden (zur Datierung vgl. <bibl><ref target="https://qzh.sources-online.org/exist/apps/qzh/literaturverzeichnis.html">Dändliker 1908-1912</ref>, Bd. 1, S. 383, Anm. 31</bibl>). Im 16. Jahrhundert wurde der
-             Text der Offnung mehrfach überarbeitet und erweitert (vgl. zum Beispiel <bibl><ref target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=608765">StAZH A 97, Nr. 5</ref></bibl>).</p>
+             Text der Offnung mehrfach überarbeitet und erweitert (vgl. zum Beispiel <bibl><ref target="https://archivkatalog.ji.zh.ch/detail.aspx?ID=608765">StAZH A 97, Nr. 5</ref></bibl>).</p>
          <p>Zu Offnungen im Allgemeinen vgl. <bibl>HLS, <ref target="https://hls-dhs-dss.ch/de/articles/008946/2011-11-02">Offnungen</ref></bibl>; <bibl><ref target="https://qzh.sources-online.org/exist/apps/qzh/literaturverzeichnis.html">Teuscher 2001</ref></bibl>; 
-             zur Editionssituation der Zürcher Offnungen vgl. <bibl><ref target="https://suche.staatsarchiv.djiktzh.ch/Dateien/304/D1523837.pdf">StAZH A 97</ref></bibl>; zur Geschichte Embrachs und des Stifts St. Peter vgl. <bibl>HLS, <ref target="https://hls-dhs-dss.ch/de/articles/000044/2005-11-14/">Embrach</ref></bibl>;
+             zur Editionssituation der Zürcher Offnungen vgl. <bibl><ref target="https://archivkatalog.ji.zh.ch/Dateien/304/D1523837.pdf">StAZH A 97</ref></bibl>; zur Geschichte Embrachs und des Stifts St. Peter vgl. <bibl>HLS, <ref target="https://hls-dhs-dss.ch/de/articles/000044/2005-11-14/">Embrach</ref></bibl>;
              <bibl><ref target="https://qzh.sources-online.org/exist/apps/qzh/literaturverzeichnis.html">Baer 1994</ref></bibl>;
              <bibl><ref target="https://qzh.sources-online.org/exist/apps/qzh/literaturverzeichnis.html">HS II/2</ref>, S. 246-258</bibl>.</p>
         

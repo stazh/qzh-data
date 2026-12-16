@@ -29,7 +29,7 @@
 			<sourceDesc>
 				<msDesc>
 					<msIdentifier>
-						<idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?id=608438">StAZH A 97.3, Nr. 3</idno>
+						<idno source="https://archivkatalog.ji.zh.ch/detail.aspx?id=608438">StAZH A 97.3, Nr. 3</idno>
 					</msIdentifier>
 					<head>Offnung von Ellikon an der Thur</head> 
 					<msContents>
@@ -73,7 +73,7 @@
 		<encodingDesc>
 			<editorialDecl>
 				<p>
-					<ref target="https://www.ssrq-sds-fds.ch/wiki/Transkriptionsrichtlinien"/>
+					<ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
 				</p>
 			</editorialDecl>
 		</encodingDesc>
@@ -297,14 +297,14 @@
                     	Nutzungsberechtigten zu umgehen. Dabei kombinierten die Verfasser wohl lokales Brauchtum und Gewohnheitsrecht mit Verträgen, Urteilen, 
                     	Privilegien und Satzungsrechten. Meist existieren mehrere Offnungen für die einzelnen Gemeinden, das verschriftlichte Recht erfuhr 
                     	nach mehreren Jahrzehnten gewisse Überarbeitungen. So ist auch für <placeName ref="LOC_47.56307_8.82418">Ellikon an der Thur</placeName> 
-                		eine weitere Fassung überliefert, die auf das Jahr 1572 datiert wird (<ref target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=608711">StAZH A 97.3, Nr. 4</ref>). Diese greift jedoch kaum den Inhalt der Offnung der 15. Jahrhunderts 
+                		eine weitere Fassung überliefert, die auf das Jahr 1572 datiert wird (<ref target="https://archivkatalog.ji.zh.ch/detail.aspx?ID=608711">StAZH A 97.3, Nr. 4</ref>). Diese greift jedoch kaum den Inhalt der Offnung der 15. Jahrhunderts 
                     	auf, sondern beschäftigt sich hauptsächlich mit Zins- und Steuerfragen. Auch die Entstehung dieser späteren Fassung
                     	ist vermutlich im Zusammenhang mit einem Herrschaftswechsel zu sehen, da 1569 nach der hohen auch die niedere Gerichtsbarkeit und die Vogtei von den Herren von Goldenberg an <placeName ref="LOC_47.36667_8.55" >Zürich</placeName> überging.</p>
                 	
                 	<p>Zu Offnungen im Allgemeinen vgl. <bibl><ref target="https://hls-dhs-dss.ch/de/articles/008946/2011-11-02">HLS, Offnungen</ref></bibl>; <bibl><ref target="https://qzh.sources-online.org/exist/apps/qzh/literaturverzeichnis.html">Teuscher 2001</ref></bibl><!-- Teuscher, Simon:  Kompilation und Mündlichkeit: Herrschaftskultur und Gebrauch von Weistümern im Raum Zürich (14.-15. Jahrhundert) -->;
                 		zur Ortsgeschichte von <placeName ref="LOC_47.56307_8.82418">Ellikon</placeName> vgl. <bibl><ref target="https://hls-dhs-dss.ch/de/articles/000145/2015-11-19/">HLS, Ellikon an der Thur</ref></bibl>; <bibl><ref target="https://qzh.sources-online.org/exist/apps/qzh/literaturverzeichnis.html">Schneider 1989</ref></bibl>; 
                 		<bibl><ref target="https://qzh.sources-online.org/exist/apps/qzh/literaturverzeichnis.html">Stauber 1894</ref></bibl><!-- Stauber, Emli: Geschichte der Gemeinde Ellikon an der Thur -->; zur Editionssituation 
-                		der Zürcher Offnungen im Allgemeinen vgl. <bibl><ref target="https://suche.staatsarchiv.djiktzh.ch/Dateien/304/D1523837.pdf">StAZH A 97</ref></bibl>.</p>
+                		der Zürcher Offnungen im Allgemeinen vgl. <bibl><ref target="https://archivkatalog.ji.zh.ch/Dateien/304/D1523837.pdf">StAZH A 97</ref></bibl>.</p>
                 	
                 	</div>
                 </back>

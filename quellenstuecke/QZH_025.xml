@@ -31,7 +31,7 @@
    <sourceDesc>
     <msDesc>
      <msIdentifier>
-      <idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=4708823">StAZH A 27.11.8, Nr. 4</idno>
+      <idno source="https://archivkatalog.ji.zh.ch/detail.aspx?ID=4708823">StAZH A 27.11.8, Nr. 4</idno>
      </msIdentifier>
      <head>Untersuchung gegen Heinrich Frymann wegen des Verdachts auf Diebstahl</head>
      <msContents>
@@ -67,7 +67,7 @@
   <encodingDesc>
    <editorialDecl>
     <p>
-     <ref target="https://www.ssrq-sds-fds.ch/wiki/Transkriptionsrichtlinien"/>
+     <ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
     </p>
    </editorialDecl>
   </encodingDesc>

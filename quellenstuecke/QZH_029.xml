@@ -31,7 +31,7 @@
    <sourceDesc>
     <msDesc>
      <msIdentifier>
-      <idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=4634188">StAZH A 27.18.11, Nr. 32</idno>
+      <idno source="https://archivkatalog.ji.zh.ch/detail.aspx?ID=4634188">StAZH A 27.18.11, Nr. 32</idno>
      </msIdentifier>
      <head>Untersuchung gegen Jacob Grob betreffend den Verdacht auf Diebstahl</head>
      <msContents>
@@ -64,7 +64,7 @@
   <encodingDesc>
    <editorialDecl>
     <p>
-     <ref target="https://www.ssrq-sds-fds.ch/wiki/Transkriptionsrichtlinien"/>
+     <ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
     </p>
    </editorialDecl>
   </encodingDesc>
@@ -80,7 +80,7 @@
      <term ref="key111112">Körperliche Behinderung</term>
      <term ref="key003394">Körperverletzung</term>
      <term ref="key000480">Urfehde</term>
-     <term ref="key000078">Verhör</term>
+     <term ref="key000078">Zeugnis</term>
     </keywords>
    </textClass>
    <particDesc default="false"/>

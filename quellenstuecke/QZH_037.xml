@@ -30,7 +30,7 @@
             <sourceDesc>
                 <msDesc>
                     <msIdentifier>
-                        <idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?id=5088954"
+                        <idno source="https://archivkatalog.ji.zh.ch/detail.aspx?id=5088954"
                             >StAZH A 16, Nr. 25.8</idno>
                     </msIdentifier>
                     <head>Bericht von Georg Christoph Tobler und Hans Heinrich Vögeli, Geistliche 
@@ -73,7 +73,7 @@
         <encodingDesc>
             <editorialDecl>
                 <p>
-                    <ref target="https://www.ssrq-sds-fds.ch/wiki/Transkriptionsrichtlinien"/>
+                    <ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
                 </p>
             </editorialDecl>
         </encodingDesc>
@@ -82,7 +82,7 @@
             <textClass default="false">
                 <keywords scheme="http://www.ssrq-sds-fds.ch/taxonomie">
                     <term ref="key005343">Ausserehelicher Geschlechtsverkehr</term>
-                    <term ref="key0005333">Schwangerschaft</term>
+                    <term ref="key005333">Schwangerschaft</term>
                     <term ref="key005447">Uneheliche Geburt</term>
                     <term ref="key111114">Kindstötung</term>
                     <term ref="key000334">Gefängnis</term>

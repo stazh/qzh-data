@@ -31,7 +31,7 @@
    <sourceDesc>
     <msDesc>
      <msIdentifier>
-      <idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=4650985">StAZH A 27.17.5, Nr. 12</idno>
+      <idno source="https://archivkatalog.ji.zh.ch/detail.aspx?ID=4650985">StAZH A 27.17.5, Nr. 12</idno>
      </msIdentifier>
      <head>Untersuchung gegen Barbara Mettler wegen Verdachts auf Diebstahl und geäusserten Drohungen</head>
      <msContents>
@@ -72,7 +72,7 @@
   <encodingDesc>
    <editorialDecl>
     <p>
-     <ref target="https://www.ssrq-sds-fds.ch/wiki/Transkriptionsrichtlinien"/>
+     <ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
     </p>
    </editorialDecl>
   </encodingDesc>
@@ -89,7 +89,7 @@
      <term ref="key005473">Nachgang</term>
      <term ref="key111117">Psychische Krankheit</term>
      <term ref="key003559">Spital</term>
-     <term ref="key000078">Verhör</term>
+     <term ref="key000078">Zeugnis</term>
     </keywords>
    </textClass>
    <particDesc default="false"/>

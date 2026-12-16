@@ -29,7 +29,7 @@
             <sourceDesc>
                 <msDesc>
                     <msIdentifier>
-                        <idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=4654370"
+                        <idno source="https://archivkatalog.ji.zh.ch/detail.aspx?ID=4654370"
                             >StAZH C II 6, Nr. 995</idno>
                     </msIdentifier>
                     <head>Verleihung eines Grundstücks in Leimbach durch die Zürcher Äbtissin an das
@@ -100,7 +100,7 @@
         <encodingDesc>
             <editorialDecl>
                 <p>
-                    <ref target="https://www.ssrq-sds-fds.ch/wiki/Transkriptionsrichtlinien"/>
+                    <ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
                 </p>
             </editorialDecl>
         </encodingDesc>
@@ -326,7 +326,7 @@
                 <p>Den Kirchensatz von Dinhard, also das Recht, den dortigen Pfarrer einzusetzen,
                     besassen die Freiherren von Klingen, die ihn im 14. Jahrhundert an Winterthurer
                     Bürger verliehen. 1427 kam er an das Chorherrenstift Embrach, 1524 an Zürich.
-                        (<bibl>HLS, <ref target=" https://hls-dhs-dss.ch/de/articles/000143"
+                        (<bibl>HLS, <ref target="https://hls-dhs-dss.ch/de/articles/000143"
                             >Dinhard</ref></bibl>).</p>
             </div>
         </back>

@@ -31,7 +31,7 @@
             <sourceDesc>
                 <msDesc>
                     <msIdentifier>
-                        <idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=4703855">StAZH A 27.11.4, Nr. 23</idno>
+                        <idno source="https://archivkatalog.ji.zh.ch/detail.aspx?ID=4703855">StAZH A 27.11.4, Nr. 23</idno>
                     </msIdentifier>
                     <head>Nachgang betreffend eine Auseinandersetzung zwischen Felix Brunner und seinem Vater</head>
                     <msContents>
@@ -67,7 +67,7 @@
         <encodingDesc>
             <editorialDecl>
                 <p>
-                    <ref target="https://www.ssrq-sds-fds.ch/wiki/Transkriptionsrichtlinien"/>
+                    <ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
                 </p>
             </editorialDecl>
         </encodingDesc>

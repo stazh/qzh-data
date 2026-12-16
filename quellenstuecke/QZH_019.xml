@@ -32,7 +32,7 @@
    <sourceDesc>
     <msDesc>
      <msIdentifier>
-      <idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=3950934">StAZH E I 5.2, Nr. 21</idno>
+      <idno source="https://archivkatalog.ji.zh.ch/detail.aspx?ID=3950934">StAZH E I 5.2, Nr. 21</idno>
      </msIdentifier>
      <head>Gutachten der Zürcher Geistlichen zu Sexualdelikten</head>
      <msContents>
@@ -57,7 +57,7 @@
   <encodingDesc>
    <editorialDecl>
     <p>
-     <ref target="https://www.ssrq-sds-fds.ch/wiki/Transkriptionsrichtlinien"/>
+     <ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
     </p>
    </editorialDecl>
   </encodingDesc>

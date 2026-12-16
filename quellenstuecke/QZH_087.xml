@@ -30,7 +30,7 @@
             <sourceDesc>
                 <msDesc>
                     <msIdentifier>
-                        <idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?id=5113927"
+                        <idno source="https://archivkatalog.ji.zh.ch/detail.aspx?id=5113927"
                             >StAZH A 231, Nr. 3</idno>
                     </msIdentifier>
                     <head>Defensionale für zwei Fähnlein von insgesamt 500 Mann aus Stadt und Landschaft Zürich für Verteidigung und Grenzsicherung an den Grenzen von Basel und Bern zu Frankreich im Konflikt zwischen König Heinrich III. und der katholischen Liga unter den Guisen</head>
@@ -82,7 +82,7 @@
         <encodingDesc>
             <editorialDecl>
                 <p>
-                    <ref target="https://www.ssrq-sds-fds.ch/wiki/Transkriptionsrichtlinien"/>
+                    <ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
                 </p>
             </editorialDecl>
         </encodingDesc>
@@ -116,7 +116,7 @@
                                 erkennen.</note></p>
                         <pb n="2"/>
                         <pb n="3" facs="A_231__Nr__3__fol__02_r_.tif"/>
-                        <p><lb/>Als der beiden hertzogen <persName ref="GND_102478996 "><!-- Henri I. de Lorraine, duc de Guise in ref (mur) -->Guyßen</persName> unnd 
+                        <p><lb/>Als der beiden hertzogen <persName ref="GND_102478996"><!-- Henri I. de Lorraine, duc de Guise in ref (mur) -->Guyßen</persName> unnd 
                             <lb/><persName ref="GND_120082268"><!-- Karl III. von Lothringen in ref (mur) -->Lotringen</persName> kriegsvolck sich uff
                             die front<lb break="no"/>ieren und gränntzen einer <placeName ref="LOC_47.00016_8.01427"><!-- Schweiz in ref (mur) -->Eydtgnosschafft</placeName> <lb/>
                             ußher gelaßen, und der ënnden sich etwas <lb/>zyths verhallten und
@@ -205,7 +205,7 @@
                         <pb n="6" facs="A_231__Nr__3__fol__03_v_.tif"/>
                         <p><lb/>Nammlich er, der houptman selb dritt, <lb/>das ist sampt einem dienner
                             unnd bůben, <lb/>so er synes gefallens nemmen mag,</p>
-                        <p><lb/>Junker <persName ref="GND_119464632 "><!-- Zuordnung GND unsicher (mur) -->Lienhart Holtzhalb</persName>, lütinant, selb annder,
+                        <p><lb/>Junker <persName ref="GND_119464632"><!-- Zuordnung GND unsicher (mur) -->Lienhart Holtzhalb</persName>, lütinant, selb annder,
                       <lb/><abbr>m.</abbr> <persName>Heinrich Wunderlich</persName>, fenndrich, selb annder,
                        <lb/><subst><add place="inline"><persName>Andreas Volkhert</persName></add><del><persName>Jacob Müller</persName></del></subst>,
                             müllers zů <placeName ref="LOC_47.4931_8.49879">Niderglatt</placeName>, son, <lb/>vor fennderich.</p>
@@ -694,7 +694,7 @@
                     <pb n="11r" facs="A_231__Nr__3__fol__11_r_.tif"/>
                     <div>
                         <head type="subsubtitle"><placeName ref="LOC_47.39227_8.66988">Hegnouw</placeName> <num value="2">ij</num> man</head>
-                        <p><lb/><persName>Jacob Rütlinger</persName>, ein halbarten>,
+                        <p><lb/><persName>Jacob Rütlinger</persName>, ein halbarten,
                             <lb/><persName>Jacob Hegnouwer</persName>, wagner, ein ax</p>
                     </div>
                     <div>
@@ -1211,7 +1211,7 @@
                             <p><lb/><persName>Hanns Petter</persName> von <placeName ref="LOC_47.46447_8.84682">Oberschlatt</placeName>, ein spieß</p>
                         </div>
                         <div>
-                            <head type="subtitle"><placeName ref="LOC_LOC_47.41182_8.64516"><!-- Wangen bei Brüttisellen in ref (mur) -->Wanngen</placeName> <num value="1">j</num> man</head>
+                            <head type="subtitle"><placeName ref="LOC_47.41182_8.64516"><!-- Wangen bei Brüttisellen in ref (mur) -->Wanngen</placeName> <num value="1">j</num> man</head>
                             <p><lb/><persName>Hanns Boßhart</persName>, ein harnast und spieß
                             </p>
                            </div>

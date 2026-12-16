@@ -29,7 +29,7 @@
          <sourceDesc>
             <msDesc>
                <msIdentifier>
-                  <idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=5125022"
+                  <idno source="https://archivkatalog.ji.zh.ch/detail.aspx?ID=5125022"
                      >StAZH A 124.1, Nr. 22</idno>
                </msIdentifier>
                <head>Zeugenaussagen (Kundschaften) betreffend die Zugehörigkeit des Hofs Im Geheisch zur Herrschaft Grüningen
@@ -59,7 +59,7 @@
       <encodingDesc>
          <editorialDecl>
             <p>
-               <ref target="https://www.ssrq-sds-fds.ch/wiki/Transkriptionsrichtlinien"/>
+               <ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
             </p>
          </editorialDecl>
       </encodingDesc>

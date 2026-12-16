@@ -29,7 +29,7 @@
             <sourceDesc>
                 <msDesc>
                     <msIdentifier>
-                        <idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=5242851">TAI 3.79; BGE Ctg 2758</idno>
+                        <idno source="https://archivkatalog.ji.zh.ch/detail.aspx?ID=5242851">TAI 3.79; BGE Ctg 2758</idno>
                     </msIdentifier>
                     <head>Psalmen Davids: Nach Frantzösischer Melodey unnd Reymen art, in Teütsche reymen verständtlich und deutlich gebracht, durch Ambrosium Lobwasser, doctor.</head>
                     <msContents>
@@ -56,7 +56,7 @@
         <encodingDesc>
             <editorialDecl>
                 <p>
-                    <ref target="https://www.ssrq-sds-fds.ch/wiki/Transkriptionsrichtlinien"/>
+                    <ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
                 </p>
             </editorialDecl>
         </encodingDesc>
@@ -74,7 +74,7 @@
   <group>
    <text>
     <body corresp="Sigle1">
-     <div><p><ref target="https://suche.staatsarchiv.djiktzh.ch/Dateien/320/D1603059.mp3">Eine Vertonung des Kirchengesangs kann hier abgerufen werden</ref>.</p></div>
+     <div><p><ref target="https://archivkatalog.ji.zh.ch/Dateien/320/D1603059.mp3">Eine Vertonung des Kirchengesangs kann hier abgerufen werden</ref>.</p></div>
     </body>
     
     

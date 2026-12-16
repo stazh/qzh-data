@@ -30,7 +30,7 @@
             <sourceDesc>
                 <msDesc>
                     <msIdentifier>
-                        <idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=5115294"
+                        <idno source="https://archivkatalog.ji.zh.ch/detail.aspx?ID=5115294"
                             >STAZH F III 4 (1542, Beilage)</idno>
                     </msIdentifier>
                     <head>Rechnung des Bauamts der Stadt Zürich über den Wiederaufbau von Regensberg
@@ -66,7 +66,7 @@
         <encodingDesc>
             <editorialDecl>
                 <p>
-                    <ref target="https://www.ssrq-sds-fds.ch/wiki/Transkriptionsrichtlinien"/>
+                    <ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
                 </p>
             </editorialDecl>
         </encodingDesc>
@@ -82,7 +82,7 @@
                     <term ref="key000212">Löhne</term>
                     <term ref="key000574">Rechnungswesen</term>
                     <term ref="key000187">Unterhalt</term>
-                    <term ref="key000204 ">Verwaltung</term>
+                    <term ref="key000204">Verwaltung</term>
                 </keywords>
             </textClass>
         </profileDesc>
@@ -847,16 +847,16 @@
                             1302 an die <persName ref="GND_118544233">Habsburger</persName>
                             übergingen, welche sie 1409 an <placeName ref="LOC_47.36667_8.55"
                                 >Zürich</placeName> verpfändeten (<bibl><ref
-                                    target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=365749"
+                                    target="https://archivkatalog.ji.zh.ch/detail.aspx?ID=365749"
                                     >StAZH C I, Nr. 2671</ref></bibl>). Ein Stadtrecht hatte
                                 <placeName ref="LOC_47.47812_8.42878">Regensberg</placeName> nicht
                             und auch das Marktrecht erhielt das Städtchen erst 1694 (<bibl><ref
-                                    target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?id=189021"
+                                    target="https://archivkatalog.ji.zh.ch/detail.aspx?id=189021"
                                     >StAZH A 139.6</ref>, Nr. 215</bibl>), jedoch sind ab 1362
                             Privilegien und steuerliche Freiheiten belegt, darunter auch das Recht,
                             dass Bürger nur vor das eigene Schultheissengericht gezogen werden
                             durften (<bibl><ref
-                                    target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?id=346739"
+                                    target="https://archivkatalog.ji.zh.ch/detail.aspx?id=346739"
                                     >StAZH C IV 1.7.3, Nr. 3</ref></bibl>). Im Zürcher Stadtstaat
                             wurde <placeName ref="LOC_47.47812_8.42878">Regensberg</placeName> zum
                             Gerichts- und Verwaltungszentrum der gleichnamigen Landvogtei und
@@ -888,7 +888,7 @@
                             1542 bei. Eine vergleichbare separate Abrechnung zum Wiederaufbau von
                             Regensberg ist bereits für das Vorjahr überliefert. </p>
                         <p>Bei den Bauamtsrechnungen (<bibl><ref
-                                    target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?id=324002"
+                                    target="https://archivkatalog.ji.zh.ch/detail.aspx?id=324002"
                                     >StAZH F III 4</ref></bibl>) handelt es sich um eine zentrale
                             vormoderne Rechnungsserie, deren Einzelbände jeweils ein Jahr – vom 1.
                             August bis zum 31. Juli – dokumentieren und circa 150 bis 230 Seiten
@@ -913,7 +913,7 @@
                             des Bauamtes summarisch im Kontext der übrigen Einnahmen und Ausgaben
                             der Stadt <placeName ref="LOC_47.36667_8.55">Zürich</placeName> auf
                                     (<bibl><ref
-                                    target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?id=324410"
+                                    target="https://archivkatalog.ji.zh.ch/detail.aspx?id=324410"
                                     >StAZH F III 32</ref></bibl>). </p>
                         <p>Die grösste Aussagekraft haben die Bauamtsrechnungen im Bereich der
                             Baugeschichte, aber auch zu einzelnen Handwerkern und dem Handwerk

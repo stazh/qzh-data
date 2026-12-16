@@ -32,7 +32,7 @@
    <sourceDesc>
     <msDesc>
      <msIdentifier>
-      <idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=4899937">StAZH A 27.125, Nr. 52</idno>
+      <idno source="https://archivkatalog.ji.zh.ch/detail.aspx?ID=4899937">StAZH A 27.125, Nr. 52</idno>
      </msIdentifier>
      <head>Bericht des Diakons Johannes Ott betreffend Mustapha Caffa oder Carra</head>
      <msContents>
@@ -59,7 +59,7 @@
   <encodingDesc>
    <editorialDecl>
     <p>
-     <ref target="https://www.ssrq-sds-fds.ch/wiki/Transkriptionsrichtlinien"/>
+     <ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
     </p>
    </editorialDecl>
   </encodingDesc>

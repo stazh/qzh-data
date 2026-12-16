@@ -52,7 +52,7 @@
                     <geo>47.5823 8.69148</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.30934_8.52127" n="Adliswil, Adlischwyl, Adlischwyls, Adlischweil, Adlischwyler, Adleschwil">
+            <place xml:id="LOC_47.30934_8.52127" n="Adliswil, Adleschwil, Adlischwyl, Adlischwyls, Adlischweil, Adlischwyler">
                 <placeName type="main">Adlischweil</placeName>
                 <placeName type="main">Adliswil</placeName>
                 <placeName type="main">Adlischwyler</placeName>
@@ -89,9 +89,9 @@
                     <geo>47.5026 8.80792</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.33544_8.43302" n="Ësch ënnet dem Albis, Aasch, Esch, Äsch, Aesch bei Birmensdorf, Aesch">
-                <placeName type="main">Aesch</placeName>
+            <place xml:id="LOC_47.33544_8.43302" n="Aesch, Esch, Aasch, Aesch bei Birmensdorf, Äsch, Ësch ënnet dem Albis">
                 <placeName type="main">Aesch bei Birmensdorf</placeName>
+                <placeName type="main">Aesch</placeName>
                 <placeName type="main">Esch</placeName>
                 <placeName type="main">Aasch</placeName>
                 <placeName type="main">Ësch ënnet dem Albis</placeName>
@@ -100,7 +100,7 @@
                     <geo>47.33544 8.43302</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.41814_8.5122" n="Affoltern, Affholtern, Affholteren, Afholtern">
+            <place xml:id="LOC_47.41814_8.5122" n="Affoltern, Affholtern, Afholtern, Affholteren">
                 <placeName type="main">Affholteren</placeName>
                 <placeName type="main">Affholtern</placeName>
                 <placeName type="main">Afholtern</placeName>
@@ -109,19 +109,19 @@
                     <geo>47.41814 8.5122</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.28167_8.45023" n="Affoltern am Albis, Affollteren, Affholtern, Affolteren, Bremgarten, Affholteren, Affhollteren, Aoffholteren, Affoltheren, Affhollternn, Affhholteren, Affholtheren, Affholternn">
+            <place xml:id="LOC_47.28167_8.45023" n="Affoltern am Albis, Affholteren, Affholtern, Affoltheren, Affhollteren, Affhollternn, Affholternn, Affhholteren, Affolteren, Aoffholteren, Affollteren, Bremgarten, Affholtheren">
                 <placeName type="main">Affholteren</placeName>
                 <placeName type="main">Affollteren</placeName>
                 <placeName type="main">Affholtheren</placeName>
                 <placeName type="main">Aoffholteren</placeName>
-                <placeName type="main">Affhollteren</placeName>
                 <placeName type="main">Bremgarten</placeName>
+                <placeName type="main">Affhollteren</placeName>
                 <placeName type="main">Affholtern</placeName>
                 <placeName type="main">Affoltern am Albis</placeName>
                 <placeName type="main">Affoltheren</placeName>
                 <placeName type="main">Affhollternn</placeName>
-                <placeName type="main">Affholternn</placeName>
                 <placeName type="main">Affolteren</placeName>
+                <placeName type="main">Affholternn</placeName>
                 <placeName type="main">Affhholteren</placeName>
                 <location>
                     <geo>47.28167 8.45023</geo>
@@ -141,11 +141,11 @@
                     <geo>47.26825 8.52651</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.37398_8.49007" n="Albisrieden, Rieden am Albis, Rieden, Albiß">
+            <place xml:id="LOC_47.37398_8.49007" n="Albisrieden, Albiß, Rieden, Rieden am Albis">
                 <placeName type="main">Albisrieden</placeName>
-                <placeName type="main">Albiß</placeName>
-                <placeName type="main">Rieden</placeName>
                 <placeName type="main">Rieden am Albis</placeName>
+                <placeName type="main">Rieden</placeName>
+                <placeName type="main">Albiß</placeName>
                 <location>
                     <geo>47.37398 8.49007</geo>
                 </location>
@@ -156,15 +156,15 @@
                     <geo>31.20176 29.91582</geo>
                 </location>
             </place>
-            <place xml:id="LOC_36.73225_3.08746" n="Algiers, Algers, Algier">
-                <placeName type="main">Algier</placeName>
+            <place xml:id="LOC_36.73225_3.08746" n="Algiers, Algier, Algers">
                 <placeName type="main">Algers</placeName>
+                <placeName type="main">Algier</placeName>
                 <placeName type="main">Algiers</placeName>
                 <location>
                     <geo>36.73225 3.08746</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.58333_10.16667" n="Algoüw, Algöüw">
+            <place xml:id="LOC_47.58333_10.16667" n="Algöüw, Algoüw">
                 <placeName type="main">Algoüw</placeName>
                 <placeName type="main">Algöüw</placeName>
                 <location>
@@ -174,8 +174,12 @@
             <place xml:id="QZH_045_25" n="Alltertingen">
                 <placeName type="main">Alltertingen</placeName>
             </place>
-            <place xml:id="LOC_47.305989_8.682064" n="Alt Oetenbach">
+            <place xml:id="QZH_109_7" n="Alt Kornhausplatz">
+                <placeName type="main">Alt Kornhausplatz</placeName>
+            </place>
+            <place xml:id="LOC_47.305989_8.682064" n="Öttenbach, Alt Oetenbach">
                 <placeName type="main">Alt Oetenbach</placeName>
+                <placeName type="main">Öttenbach</placeName>
                 <location>
                     <geo>47.305989 8.682064</geo>
                 </location>
@@ -216,7 +220,7 @@
                     <geo>47.57731 8.78412</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.31279_8.72325" n="Mönchaltorf, Altdorff, Altorffen, Altorff">
+            <place xml:id="LOC_47.31279_8.72325" n="Mönchaltorf, Altorff, Altorffen, Altdorff">
                 <placeName type="main">Altorffen</placeName>
                 <placeName type="main">Altdorff</placeName>
                 <placeName type="main">Altorff</placeName>
@@ -225,7 +229,7 @@
                     <geo>47.31279 8.72325</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.38946_8.48533" n="Altstetten, Aldtsteten, Altsteten, Alltstetten, Alstetten, Allstetten">
+            <place xml:id="LOC_47.38946_8.48533" n="Altstetten, Alstetten, Aldtsteten, Alltstetten, Altsteten, Allstetten">
                 <placeName type="main">Altsteten</placeName>
                 <placeName type="main">Alltstetten</placeName>
                 <placeName type="main">Alstetten</placeName>
@@ -236,7 +240,7 @@
                     <geo>47.38946 8.48533</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.59284_8.67544" n="Anndelfingen, Andelfingen">
+            <place xml:id="LOC_47.59284_8.67544" n="Andelfingen, Anndelfingen">
                 <placeName type="main">Anndelfingen</placeName>
                 <placeName type="main">Andelfingen</placeName>
                 <location>
@@ -257,7 +261,7 @@
                     <geo>47.31262 9.40562</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.23613_8.61814" n="Arnj, Arne, Arrne, Arnne">
+            <place xml:id="LOC_47.23613_8.61814" n="Arne, Arnne, Arnj, Arrne">
                 <placeName type="main">Arnj</placeName>
                 <placeName type="main">Arne</placeName>
                 <placeName type="main">Arnne</placeName>
@@ -278,9 +282,9 @@
             <place xml:id="QZH_036_36" n="Aspacker">
                 <placeName type="main">Aspacker</placeName>
             </place>
-            <place xml:id="LOC_47.473590_8.600935" n="Augwil, Augwyl">
-                <placeName type="main">Augwyl</placeName>
+            <place xml:id="LOC_47.473590_8.600935" n="Augwyl, Augwil">
                 <placeName type="main">Augwil</placeName>
+                <placeName type="main">Augwyl</placeName>
                 <location>
                     <geo>47.473590 8.600935</geo>
                 </location>
@@ -291,6 +295,18 @@
                     <geo>49.15340972377752 16.87653214712046</geo>
                 </location>
             </place>
+            <place xml:id="LOC_47.26703_8.48539" n="Aügst">
+                <placeName type="main">Aügst</placeName>
+                <location>
+                    <geo>47.26703 8.48539</geo>
+                </location>
+            </place>
+            <place xml:id="QZH_108_2" n="Aügst">
+                <placeName type="main">Aügst</placeName>
+            </place>
+            <place xml:id="QZH_106_6" n="Aügst">
+                <placeName type="main">Aügst</placeName>
+            </place>
             <place xml:id="LOC_47.19544_8.53701" n="Notikon, Baar, Norticken">
                 <placeName type="main">Baar</placeName>
                 <placeName type="main">Notikon</placeName>
@@ -299,7 +315,7 @@
                     <geo>47.19544 8.53701</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.21566_8.57354" n="Sylbrugg, Babenwäg, Babenwägg, Babenwag, Silbrug, Babenwagg, Bebenwag">
+            <place xml:id="LOC_47.21566_8.57354" n="Babenwag, Sylbrugg, Babenwäg, Babenwagg, Silbrug, Babenwägg, Bebenwag">
                 <placeName type="main">Babenwägg</placeName>
                 <placeName type="main">Bebenwag</placeName>
                 <placeName type="main">Silbrug</placeName>
@@ -339,7 +355,7 @@
                     <geo>47.46513 8.28964</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.43067_8.64136" n="Balthenschwyl, Baltenstchwyl">
+            <place xml:id="LOC_47.43067_8.64136" n="Baltenstchwyl, Balthenschwyl">
                 <placeName type="main">Balthenschwyl</placeName>
                 <placeName type="main">Baltenstchwyl</placeName>
                 <location>
@@ -363,7 +379,15 @@
                     <geo>47.372049353099015 8.546852866330669</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.55839_7.57327" n="Basell, Baslerischen, Basel">
+            <place xml:id="LOC_47.66868_8.74821" n="Bassendingen, Basendingen, Basendndingen">
+                <placeName type="main">Basendingen</placeName>
+                <placeName type="main">Basendndingen</placeName>
+                <placeName type="main">Bassendingen</placeName>
+                <location>
+                    <geo>47.66868 8.74821</geo>
+                </location>
+            </place>
+            <place xml:id="LOC_47.55839_7.57327" n="Basel, Basell, Baslerischen">
                 <placeName type="main">Baslerischen</placeName>
                 <placeName type="main">Basel</placeName>
                 <placeName type="main">Basell</placeName>
@@ -378,7 +402,7 @@
                     <geo>47.44037 8.63043</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.65412_8.65391" n="Benken, Benncken, Bencken">
+            <place xml:id="LOC_47.65412_8.65391" n="Benken, Bencken, Benncken">
                 <placeName type="main">Benncken</placeName>
                 <placeName type="main">Bencken</placeName>
                 <placeName type="main">Benken</placeName>
@@ -399,21 +423,15 @@
                     <geo>47.25093 8.79766</geo>
                 </location>
             </place>
-            <place xml:id="LOC_46.94809_7.44744" n="Bern (Kanton), Bern, Bern piet, Berner-gebiett, piet, Bernbiet, Bernpiet, Bernn">
+            <place xml:id="LOC_46.94809_7.44744" n="Bern (Kanton), Bern, Bernbiet, Bernn, Berner-gebiett, Bern piet, piet, Bernpiet">
                 <placeName type="main">Bern</placeName>
-                <placeName type="main">Bernbiet</placeName>
                 <placeName type="main">piet</placeName>
+                <placeName type="main">Bernbiet</placeName>
                 <placeName type="main">Bern piet</placeName>
                 <placeName type="main">Berner-gebiett</placeName>
                 <placeName type="main">Bernpiet</placeName>
                 <placeName type="main">Bern (Kanton)</placeName>
                 <placeName type="main">Bernn</placeName>
-                <location>
-                    <geo>46.94809 7.44744</geo>
-                </location>
-            </place>
-            <place xml:id="_LOC_46.94809_7.44744" n="Bern">
-                <placeName type="main">Bern</placeName>
                 <location>
                     <geo>46.94809 7.44744</geo>
                 </location>
@@ -424,7 +442,14 @@
                     <geo>47.30385 8.86546</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.32023_8.75775" n="Bertschikon, Bertschicken">
+            <place xml:id="LOC_46.87251_7.59563" n="Bernergebiet, Bernergebiets">
+                <placeName type="main">Bernergebiets</placeName>
+                <placeName type="main">Bernergebiet</placeName>
+                <location>
+                    <geo>46.87251 7.59563</geo>
+                </location>
+            </place>
+            <place xml:id="LOC_47.32023_8.75775" n="Bertschicken, Bertschikon">
                 <placeName type="main">Bertschicken</placeName>
                 <placeName type="main">Bertschikon</placeName>
                 <location>
@@ -455,7 +480,7 @@
             <place xml:id="QZH_015_3" n="Bibersee">
                 <placeName type="main">Bibersee</placeName>
             </place>
-            <place xml:id="LOC_47.26943_8.42448" n="Bickwil, Bigkwyl, Bickwyl">
+            <place xml:id="LOC_47.26943_8.42448" n="Bickwil, Bickwyl, Bigkwyl">
                 <placeName type="main">Bickwyl</placeName>
                 <placeName type="main">Bickwil</placeName>
                 <placeName type="main">Bigkwyl</placeName>
@@ -466,7 +491,7 @@
             <place xml:id="QZH_068_5" n="Bilgrin">
                 <placeName type="main">Bilgrin</placeName>
             </place>
-            <place xml:id="LOC_47.27632_8.75851" n="Binzikon, Bintzikon, Bintzicken">
+            <place xml:id="LOC_47.27632_8.75851" n="Bintzikon, Binzikon, Bintzicken">
                 <placeName type="main">Bintzikon</placeName>
                 <placeName type="main">Bintzicken</placeName>
                 <placeName type="main">Binzikon</placeName>
@@ -546,7 +571,7 @@
                     <geo>47.31665 8.46625</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.47193_8.4069" n="Boppelßen, Boppelsen">
+            <place xml:id="LOC_47.47193_8.4069" n="Boppelsen, Boppelßen">
                 <placeName type="main">Boppelßen</placeName>
                 <placeName type="main">Boppelsen</placeName>
                 <location>
@@ -577,7 +602,7 @@
             <place xml:id="QZH_036_5" n="Bruggwis Bach">
                 <placeName type="main">Bruggwis Bach</placeName>
             </place>
-            <place xml:id="LOC_47.35346_8.32984" n="Bremgarten, Brangartten, Brämgarten, Brembgartenn, Bremgardten, Bremgartten, Bremgarter, Brämgartten">
+            <place xml:id="LOC_47.35346_8.32984" n="Brämgarten, Brangartten, Bremgarten, Bremgartten, Brembgartenn, Bremgarter, Bremgardten, Brämgartten">
                 <placeName type="main">Brämgartten</placeName>
                 <placeName type="main">Bremgarter</placeName>
                 <placeName type="main">Brembgartenn</placeName>
@@ -603,7 +628,7 @@
                     <geo>47.47482 8.6724</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.29614_8.50781" n="Bůchenegg, Egg, Buchenegg">
+            <place xml:id="LOC_47.29614_8.50781" n="Egg, Bůchenegg, Buchenegg">
                 <placeName type="main">Buchenegg</placeName>
                 <placeName type="main">Egg</placeName>
                 <placeName type="main">Bůchenegg</placeName>
@@ -627,7 +652,7 @@
             <place xml:id="QZH_085_49" n="Burghalde">
                 <placeName type="main">Burghalde</placeName>
             </place>
-            <place xml:id="LOC_47.52804_8.54071" n="Bülach, Bu̍llach, Bu̍lach, Bulach">
+            <place xml:id="LOC_47.52804_8.54071" n="Bu̍llach, Bu̍lach, Bülach, Bulach">
                 <placeName type="main">Bu̍lach</placeName>
                 <placeName type="main">Bülach</placeName>
                 <placeName type="main">Bu̍llach</placeName>
@@ -642,16 +667,16 @@
             <place xml:id="QZH_036_29" n="Bu̍rkilo">
                 <placeName type="main">Bu̍rkilo</placeName>
             </place>
-            <place xml:id="LOC_47.3377_8.87216" n="Berentschwyl, Bäretswil, Baͤrodtschwyl, Baͤrotschwyl, Berotschwyl, Bärentschwyl, Beretschwyl, Bäretschwyl, Bärotschwyl, Berentschvilensis">
+            <place xml:id="LOC_47.3377_8.87216" n="Berentschvilensis, Beretschwyl, Bärentschwyl, Baͤrotschwyl, Baͤrodtschwyl, Berotschwyl, Bäretswil, Berentschwyl, Bäretschwyl, Bärotschwyl">
                 <placeName type="main">Bäretschwyl</placeName>
                 <placeName type="main">Berentschvilensis</placeName>
                 <placeName type="main">Bärotschwyl</placeName>
                 <placeName type="main">Bärentschwyl</placeName>
                 <placeName type="main">Berotschwyl</placeName>
-                <placeName type="main">Beretschwyl</placeName>
                 <placeName type="main">Baͤrotschwyl</placeName>
-                <placeName type="main">Baͤrodtschwyl</placeName>
+                <placeName type="main">Beretschwyl</placeName>
                 <placeName type="main">Bäretswil</placeName>
+                <placeName type="main">Baͤrodtschwyl</placeName>
                 <placeName type="main">Berentschwyl</placeName>
                 <location>
                     <geo>47.3377 8.87216</geo>
@@ -663,7 +688,7 @@
                     <geo>47.31279 8.34488</geo>
                 </location>
             </place>
-            <place xml:id="LOC_50_14.5" n="Böhmen, Behem, Behemischen, Pehaimb">
+            <place xml:id="LOC_50_14.5" n="Böhmen, Pehaimb, Behem, Behemischen">
                 <placeName type="main">Böhmen</placeName>
                 <placeName type="main">Pehaimb</placeName>
                 <placeName type="main">Behem</placeName>
@@ -672,7 +697,7 @@
                     <geo>50 14.5</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.26542_8.79663" n="Bùrg, Bürg, Bûrg">
+            <place xml:id="LOC_47.26542_8.79663" n="Bûrg, Bürg, Bùrg">
                 <placeName type="main">Bùrg</placeName>
                 <placeName type="main">Bûrg</placeName>
                 <placeName type="main">Bürg</placeName>
@@ -680,7 +705,7 @@
                     <geo>47.26542 8.79663</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.28795_8.76324" n="Büel, Buel, Buͤel">
+            <place xml:id="LOC_47.28795_8.76324" n="Büel, Buͤel, Buel">
                 <placeName type="main">Büel</placeName>
                 <placeName type="main">Buͤel</placeName>
                 <placeName type="main">Buel</placeName>
@@ -705,7 +730,7 @@
             <place xml:id="QZH_036_31" n="Bürkilo">
                 <placeName type="main">Bürkilo</placeName>
             </place>
-            <place xml:id="LOC_47.26648_8.80812" n="Bubikon, Buobiken, Buͦbikon, Buͦbykon, Buͦbikons, Bubikheim, Bùͦbikon, Bůbikon, Bůbickon, Bůbicken, Bubicken, Bůbigkens, Bůbicon, Bůbiken">
+            <place xml:id="LOC_47.26648_8.80812" n="Bubikon, Bůbiken, Bůbicken, Bůbicon, Buͦbikon, Bùͦbikon, Buͦbykon, Buͦbikons, Bubikheim, Bubicken, Bůbikon, Bůbigkens, Bůbickon, Buobiken">
                 <placeName type="main">Bůbikon</placeName>
                 <placeName type="main">Bubikheim</placeName>
                 <placeName type="main">Buͦbykon</placeName>
@@ -724,7 +749,7 @@
                     <geo>47.26648 8.80812</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.548_8.62744" n="Buech am Irchel, Buch am Irchel, Bůch, Irchell">
+            <place xml:id="LOC_47.548_8.62744" n="Buch am Irchel, Buech am Irchel, Bůch, Irchell">
                 <placeName type="main">Bůch</placeName>
                 <placeName type="main">Irchell</placeName>
                 <placeName type="main">Buch am Irchel</placeName>
@@ -736,7 +761,7 @@
             <place xml:id="QZH_499_9" n="Cana">
                 <placeName type="main">Cana</placeName>
             </place>
-            <place xml:id="LOC_47.22523_8.51104" n="Kappel, Cappell, Cappel, Capel">
+            <place xml:id="LOC_47.22523_8.51104" n="Kappel, Cappel, Capel, Cappell">
                 <placeName type="main">Cappell</placeName>
                 <placeName type="main">Cappel</placeName>
                 <placeName type="main">Capel</placeName>
@@ -796,7 +821,7 @@
                     <geo>47.47328218678655 9.494788542328712</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.45801_8.58528" n="Kloten, Clotten, Klotenn, Clotenn, Cloten, Clottenn, Klotten">
+            <place xml:id="LOC_47.45801_8.58528" n="Kloten, Klotenn, Clotenn, Clotten, Cloten, Clottenn, Klotten">
                 <placeName type="main">Clotten</placeName>
                 <placeName type="main">Klotten</placeName>
                 <placeName type="main">Clotenn</placeName>
@@ -827,17 +852,17 @@
                     <geo>37.94007 22.9513</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.66033_9.17582" n="Costentzer, Konstanz, Costentz, Cost Costenz, Costantz">
-                <placeName type="main">Cost Costenz</placeName>
+            <place xml:id="LOC_47.66033_9.17582" n="Costentz, Costenz, Costantz, Costentzer, Konstanz">
                 <placeName type="main">Costentzer</placeName>
-                <placeName type="main">Costentz</placeName>
+                <placeName type="main">Costenz</placeName>
                 <placeName type="main">Konstanz</placeName>
+                <placeName type="main">Costentz</placeName>
                 <placeName type="main">Costantz</placeName>
                 <location>
                     <geo>47.66033 9.17582</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.368945662841035_8.540299444207246" n="Kratzquartier, Kratz, Cratz">
+            <place xml:id="LOC_47.368945662841035_8.540299444207246" n="Kratz, Cratz, Kratzquartier">
                 <placeName type="main">Cratz</placeName>
                 <placeName type="main">Kratz</placeName>
                 <placeName type="main">Kratzquartier</placeName>
@@ -880,7 +905,7 @@
                     <geo>47.48146 8.4585</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.25708_8.93678" n="Diemburch, Dienbergin, Dienberg">
+            <place xml:id="LOC_47.25708_8.93678" n="Dienbergin, Dienberg, Diemburch">
                 <placeName type="main">Dienberg</placeName>
                 <placeName type="main">Diemburch</placeName>
                 <placeName type="main">Dienbergin</placeName>
@@ -888,17 +913,17 @@
                     <geo>47.25708 8.93678</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.40198_8.39824" n="Dietikon, Dietiken, Diettigkhonn, Deitigkhaim, Deuttighaim, Dieticken, Diettickhon, Dietigkhon, Diettigkhon, Dietlicken">
+            <place xml:id="LOC_47.40198_8.39824" n="Dietlicken, Deitigkhaim, Deuttighaim, Dietikon, Diettigkhonn, Dieticken, Diettickhon, Dietigkhon, Diettigkhon, Dietiken">
                 <placeName type="main">Dieticken</placeName>
-                <placeName type="main">Deitigkhaim</placeName>
                 <placeName type="main">Diettigkhonn</placeName>
+                <placeName type="main">Deitigkhaim</placeName>
                 <placeName type="main">Dietiken</placeName>
                 <placeName type="main">Diettickhon</placeName>
                 <placeName type="main">Dietigkhon</placeName>
                 <placeName type="main">Deuttighaim</placeName>
                 <placeName type="main">Diettigkhon</placeName>
-                <placeName type="main">Dietlicken</placeName>
                 <placeName type="main">Dietikon</placeName>
+                <placeName type="main">Dietlicken</placeName>
                 <location>
                     <geo>47.40198 8.39824</geo>
                 </location>
@@ -965,7 +990,7 @@
                     <geo>47.52493 8.6245</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.4789_8.70215" n="Töss, Töss, Kloster, Toͤsser, Tösser, Dös">
+            <place xml:id="LOC_47.4789_8.70215" n="Töss, Töss, Kloster, Dös, Toͤsser, Tösser">
                 <placeName type="main">Dös</placeName>
                 <placeName type="main">Töss, Kloster</placeName>
                 <placeName type="main">Toͤsser</placeName>
@@ -990,11 +1015,19 @@
                     <geo>47.22639 8.54962</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.34987_8.64013" n="Egmatingen, Ebmatingen">
+            <place xml:id="LOC_47.34987_8.64013" n="Ebmatingen, Egmatingen">
                 <placeName type="main">Ebmatingen</placeName>
                 <placeName type="main">Egmatingen</placeName>
                 <location>
                     <geo>47.34987 8.64013</geo>
+                </location>
+            </place>
+            <place xml:id="LOC_47.28584_8.84249" n="Eticken, Edigken, Edikon">
+                <placeName type="main">Edigken</placeName>
+                <placeName type="main">Eticken</placeName>
+                <placeName type="main">Edikon</placeName>
+                <location>
+                    <geo>47.28584 8.84249</geo>
                 </location>
             </place>
             <place xml:id="LOC_47.42575_8.69094" n="Effretikon, Eferetigken">
@@ -1033,7 +1066,7 @@
                     <geo>47.26392 8.95978</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.57335_8.52607" n="Eglisau, Eglisouw, Eglisou, Eglisow, Eglißow, Eglißauw">
+            <place xml:id="LOC_47.57335_8.52607" n="Eglisau, Eglisow, Eglißow, Eglisouw, Eglißauw, Eglisou">
                 <placeName type="main">Eglißow</placeName>
                 <placeName type="main">Eglisau</placeName>
                 <placeName type="main">Eglisouw</placeName>
@@ -1047,17 +1080,17 @@
             <place xml:id="QZH_030_2" n="Ehrli">
                 <placeName type="main">Ehrli</placeName>
             </place>
-            <place xml:id="LOC_47.12693_8.75345" n="Einsiedeln, Einsidellen, Einsideln, Einsidlen, Aux Eremite">
+            <place xml:id="LOC_47.12693_8.75345" n="Einsiedeln, Einsidlen, Aux Eremite, Einsideln, Einsidellen">
                 <placeName type="main">Einsiedeln</placeName>
-                <placeName type="main">Aux Eremite</placeName>
                 <placeName type="main">Einsideln</placeName>
-                <placeName type="main">Einsidlen</placeName>
+                <placeName type="main">Aux Eremite</placeName>
                 <placeName type="main">Einsidellen</placeName>
+                <placeName type="main">Einsidlen</placeName>
                 <location>
                     <geo>47.12693 8.75345</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.49138_8.86454" n="Ellgoüw, Ellgoüwer, Elgoͤw, Ellgg">
+            <place xml:id="LOC_47.49138_8.86454" n="Elgoͤw, Ellgg, Ellgoüw, Ellgoüwer">
                 <placeName type="main">Elgoͤw</placeName>
                 <placeName type="main">Ellgoüwer</placeName>
                 <placeName type="main">Ellgg</placeName>
@@ -1066,7 +1099,7 @@
                     <geo>47.49138 8.86454</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.56307_8.82418" n="Älliken, Ellikon an der Thur, Ellikon, Ellicken">
+            <place xml:id="LOC_47.56307_8.82418" n="Ellicken, Älliken, Ellikon an der Thur, Ellikon">
                 <placeName type="main">Ellikon an der Thur</placeName>
                 <placeName type="main">Ellicken</placeName>
                 <placeName type="main">Ellikon</placeName>
@@ -1088,7 +1121,7 @@
                     <geo>46.91922 7.77868</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.53071_8.29007" n="Endingen, Erndingen">
+            <place xml:id="LOC_47.53071_8.29007" n="Erndingen, Endingen">
                 <placeName type="main">Endingen</placeName>
                 <placeName type="main">Erndingen</placeName>
                 <location>
@@ -1104,7 +1137,7 @@
                     <geo>46.5 10</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.3605_8.53127" n="Engi, Enge">
+            <place xml:id="LOC_47.3605_8.53127" n="Enge, Engi">
                 <placeName type="main">Enge</placeName>
                 <placeName type="main">Engi</placeName>
                 <location>
@@ -1146,14 +1179,6 @@
             <place xml:id="QZH_036_47" n="Eselweg">
                 <placeName type="main">Eselweg</placeName>
             </place>
-            <place xml:id="LOC_47.28584_8.84249" n="Edikon, Edigken, Eticken">
-                <placeName type="main">Eticken</placeName>
-                <placeName type="main">Edigken</placeName>
-                <placeName type="main">Edikon</placeName>
-                <location>
-                    <geo>47.28584 8.84249</geo>
-                </location>
-            </place>
             <place xml:id="LOC_46.5_11.33333" n="Etschland, Etschlannd">
                 <placeName type="main">Etschlannd</placeName>
                 <placeName type="main">Etschland</placeName>
@@ -1174,7 +1199,7 @@
                     <geo>47.28325 8.71038</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.37169_8.63869" n="Vällannden, Fällanden, Vellanden, Fellanden">
+            <place xml:id="LOC_47.37169_8.63869" n="Vellanden, Fellanden, Fällanden, Vällannden">
                 <placeName type="main">Fellanden</placeName>
                 <placeName type="main">Fällanden</placeName>
                 <placeName type="main">Vellanden</placeName>
@@ -1194,6 +1219,13 @@
                 <placeName type="main">Felsberg</placeName>
                 <location>
                     <geo>46.84566 9.47588</geo>
+                </location>
+            </place>
+            <place xml:id="LOC_47.25559_8.85806" n="Verach, Ferrich">
+                <placeName type="main">Ferrich</placeName>
+                <placeName type="main">Verach</placeName>
+                <location>
+                    <geo>47.25559 8.85806</geo>
                 </location>
             </place>
             <place xml:id="LOC_47.69054_8.64357" n="Fhürtalen">
@@ -1270,7 +1302,7 @@
                     <geo>46 2</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.36966_8.54145" n="Fraumünster, Frowen Mu̍nster Zu̍rich sant Felix und sant Reglen, Frauwmünster">
+            <place xml:id="LOC_47.36966_8.54145" n="Fraumünster, Frauwmünster, Frowen Mu̍nster Zu̍rich sant Felix und sant Reglen">
                 <placeName type="main">Frauwmünster</placeName>
                 <placeName type="main">Frowen Mu̍nster Zu̍rich sant Felix und sant Reglen</placeName>
                 <placeName type="main">Fraumünster</placeName>
@@ -1311,15 +1343,15 @@
                     <geo>47.55803 8.89636</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.2820935_8.3312904" n="Freiamt, Frygampt, Frigen Ämptern, Frigampt, ampt, Fryampt, Frygenampt, Emptern, Empteren, Ämptteren, Fryampter, ampts, Fryenampt, Frygampts, Ampt">
+            <place xml:id="LOC_47.2820935_8.3312904" n="Freiamt, ampts, Fryenampt, Frygampts, Fryampt, Ampt, Frigampt, Fryampter, Frygampt, Frigen Ämptern, Ämptteren, ampt, Frygenampt, Emptern, Empteren">
                 <placeName type="main">Fryampter</placeName>
                 <placeName type="main">Frygenampt</placeName>
                 <placeName type="main">ampt</placeName>
                 <placeName type="main">Frygampt</placeName>
                 <placeName type="main">Fryenampt</placeName>
                 <placeName type="main">Frigampt</placeName>
-                <placeName type="main">ampts</placeName>
                 <placeName type="main">Empteren</placeName>
+                <placeName type="main">ampts</placeName>
                 <placeName type="main">Freiamt</placeName>
                 <placeName type="main">Frigen Ämptern</placeName>
                 <placeName type="main">Fryampt</placeName>
@@ -1349,7 +1381,7 @@
                     <geo>47.63975 9.17267</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.42214_9.37554" n="Sant Gallen, Gallen, Gallenn">
+            <place xml:id="LOC_47.42214_9.37554" n="Gallen, Gallenn, Sant Gallen">
                 <placeName type="main">Gallen</placeName>
                 <placeName type="main">Sant Gallen</placeName>
                 <placeName type="main">Gallenn</placeName>
@@ -1363,7 +1395,7 @@
                     <geo>47.46454 8.61509</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.29362_8.94768" n="Im Geheisch, Geheisch, Geheischt">
+            <place xml:id="LOC_47.29362_8.94768" n="Im Geheisch, Geheischt, Geheisch">
                 <placeName type="main">Geheisch</placeName>
                 <placeName type="main">Geheischt</placeName>
                 <placeName type="main">Im Geheisch</placeName>
@@ -1399,7 +1431,7 @@
             <place xml:id="QZH_050_34" n="Gipfwil">
                 <placeName type="main">Gipfwil</placeName>
             </place>
-            <place xml:id="LOC_47.21425_8.6469" n="Gisenrüti, Gißenrütj, Gißennrüthj, Gisenrütj, Gißenrüten">
+            <place xml:id="LOC_47.21425_8.6469" n="Gißenrütj, Gisenrüti, Gisenrütj, Gißenrüten, Gißennrüthj">
                 <placeName type="main">Gißenrüten</placeName>
                 <placeName type="main">Gißenrütj</placeName>
                 <placeName type="main">Gisenrütj</placeName>
@@ -1409,7 +1441,7 @@
                     <geo>47.21425 8.6469</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.04057_9.06804" n="Glarus, Glaruß, Glaruss, Glaris, Glarüss">
+            <place xml:id="LOC_47.04057_9.06804" n="Glarüss, Glarus, Glaruß, Glaris, Glaruss">
                 <placeName type="main">Glarüss</placeName>
                 <placeName type="main">Glarus</placeName>
                 <placeName type="main">Glaris</placeName>
@@ -1419,12 +1451,12 @@
                     <geo>47.04057 9.06804</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.56064_8.49635" n="Glattfëlden, Glattfelden, Glatfelden, Glattfällden, Glattfelder">
+            <place xml:id="LOC_47.56064_8.49635" n="Glattfelder, Glattfelden, Glattfällden, Glatfelden, Glattfëlden">
                 <placeName type="main">Glattfëlden</placeName>
                 <placeName type="main">Glatfelden</placeName>
                 <placeName type="main">Glattfelden</placeName>
-                <placeName type="main">Glattfelder</placeName>
                 <placeName type="main">Glattfällden</placeName>
+                <placeName type="main">Glattfelder</placeName>
                 <location>
                     <geo>47.56064 8.49635</geo>
                 </location>
@@ -1444,7 +1476,7 @@
             <place xml:id="QZH_019_2" n="Gomorrha">
                 <placeName type="main">Gomorrha</placeName>
             </place>
-            <place xml:id="LOC_47.30253_8.76864" n="Gossow, Goessöw, Goßouw, Gossoͧw, Gosow, Gosauw, Gossau, Goßow">
+            <place xml:id="LOC_47.30253_8.76864" n="Goßow, Gosauw, Gossau, Gosow, Gossoͧw, Goßouw, Goessöw, Gossow">
                 <placeName type="main">Goßow</placeName>
                 <placeName type="main">Gossau</placeName>
                 <placeName type="main">Goßouw</placeName>
@@ -1484,9 +1516,9 @@
                     <geo>47.62843 8.396</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.36583_8.6789" n="Gryffensee, Grifense, Gryffennsee, Greifensee, Grifensee">
-                <placeName type="main">Grifensee</placeName>
+            <place xml:id="LOC_47.36583_8.6789" n="Gryffensee, Greifensee, Gryffennsee, Grifensee, Grifense">
                 <placeName type="main">Grifense</placeName>
+                <placeName type="main">Grifensee</placeName>
                 <placeName type="main">Gryffennsee</placeName>
                 <placeName type="main">Gryffensee</placeName>
                 <placeName type="main">Greifensee</placeName>
@@ -1494,7 +1526,7 @@
                     <geo>47.36583 8.6789</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.3702_8.544" n="Großen Münster, Grossmünsters, Grossmünster">
+            <place xml:id="LOC_47.3702_8.544" n="Großen Münster, Grossmünster, Grossmünsters">
                 <placeName type="main">Grossmünsters</placeName>
                 <placeName type="main">Grossmünster</placeName>
                 <placeName type="main">Großen Münster</placeName>
@@ -1527,7 +1559,13 @@
                     <geo>47.63244 8.76851</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.38387_8.71763" n="Gůttetschwyl, Gutenswil">
+            <place xml:id="QZH_1466_8" n="Guphen">
+                <placeName type="main">Guphen</placeName>
+            </place>
+            <place xml:id="QZH_1466_14" n="Guphen">
+                <placeName type="main">Guphen</placeName>
+            </place>
+            <place xml:id="LOC_47.38387_8.71763" n="Gutenswil, Gůttetschwyl">
                 <placeName type="main">Gutenswil</placeName>
                 <placeName type="main">Gůttetschwyl</placeName>
                 <location>
@@ -1540,7 +1578,7 @@
                     <geo>47.588109 8.734242</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.261_8.91057" n="Gúntersperg, Gùntersperg, Gûntersperg">
+            <place xml:id="LOC_47.261_8.91057" n="Gûntersperg, Gùntersperg, Gúntersperg">
                 <placeName type="main">Gûntersperg</placeName>
                 <placeName type="main">Gùntersperg</placeName>
                 <placeName type="main">Gúntersperg</placeName>
@@ -1548,14 +1586,14 @@
                     <geo>47.261 8.91057</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.58827_8.73281" n="Güetighußen, Guͤtigkhußen">
+            <place xml:id="LOC_47.58827_8.73281" n="Guͤtigkhußen, Güetighußen">
                 <placeName type="main">Güetighußen</placeName>
                 <placeName type="main">Guͤtigkhußen</placeName>
                 <location>
                     <geo>47.58827 8.73281</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.2875_8.85719" n="Hadlinkon, Hadlikon, Hadlicken, Haldicken, Hadtlicon, Hadlicon, Hatlicken">
+            <place xml:id="LOC_47.2875_8.85719" n="Hadlicon, Hatlicken, Hadlicken, Hadtlicon, Hadlikon, Haldicken, Hadlinkon">
                 <placeName type="main">Hadlicon</placeName>
                 <placeName type="main">Hadlinkon</placeName>
                 <placeName type="main">Haldicken</placeName>
@@ -1573,26 +1611,26 @@
                     <geo>47.5164 8.87552</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.28405_8.91997" n="Haltpärg, Haltberg, Halberg, Haltperrg, Hallperg, Halbbaͤrg, Haltperg, Haltpurg, Halbpärg, Haldtberg">
-                <placeName type="main">Halbpärg</placeName>
+            <place xml:id="LOC_47.70047_8.44315" n="Halow, Hallow">
+                <placeName type="main">Hallow</placeName>
+                <placeName type="main">Halow</placeName>
+                <location>
+                    <geo>47.70047 8.44315</geo>
+                </location>
+            </place>
+            <place xml:id="LOC_47.28405_8.91997" n="Haltpurg, Haltpärg, Haltberg, Haldtberg, Haltperrg, Halbbaͤrg, Halbpärg, Haltperg, Halberg, Hallperg">
                 <placeName type="main">Hallperg</placeName>
+                <placeName type="main">Halbpärg</placeName>
                 <placeName type="main">Halbbaͤrg</placeName>
                 <placeName type="main">Haltberg</placeName>
-                <placeName type="main">Haltpurg</placeName>
                 <placeName type="main">Haltperg</placeName>
+                <placeName type="main">Haltpurg</placeName>
                 <placeName type="main">Halberg</placeName>
                 <placeName type="main">Haltpärg</placeName>
                 <placeName type="main">Haldtberg</placeName>
                 <placeName type="main">Haltperrg</placeName>
                 <location>
                     <geo>47.28405 8.91997</geo>
-                </location>
-            </place>
-            <place xml:id="LOC_47.70047_8.44315" n="Halow, Hallow">
-                <placeName type="main">Hallow</placeName>
-                <placeName type="main">Halow</placeName>
-                <location>
-                    <geo>47.70047 8.44315</geo>
                 </location>
             </place>
             <place xml:id="LOC_47.45103_8.65954" n="Hapchen">
@@ -1627,7 +1665,7 @@
                     <geo>47.37029 8.54133</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.346284_8.864490" n="Greifenberg, Hauses Greifenberg, Gryffenberg">
+            <place xml:id="LOC_47.346284_8.864490" n="Greifenberg, Gryffenberg, Hauses Greifenberg">
                 <placeName type="main">Hauses Greifenberg</placeName>
                 <placeName type="main">Greifenberg</placeName>
                 <placeName type="main">Gryffenberg</placeName>
@@ -1648,6 +1686,12 @@
                     <geo>47.30147 8.45094</geo>
                 </location>
             </place>
+            <place xml:id="LOC_47.29794_8.4483" n="Hedingen">
+                <placeName type="main">Hedingen</placeName>
+                <location>
+                    <geo>47.29794 8.4483</geo>
+                </location>
+            </place>
             <place xml:id="LOC_47.27671_8.92281" n="Hefferen">
                 <placeName type="main">Hefferen</placeName>
                 <location>
@@ -1666,7 +1710,16 @@
                     <geo>47.50716 8.77057</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.39227_8.66988" n="Hegnouw, Hegnau, Hegnow">
+            <place xml:id="LOC_47.38998_8.25828" n="Hägglingen, Häglingen, Rüthj, Heglingen">
+                <placeName type="main">Heglingen</placeName>
+                <placeName type="main">Hägglingen</placeName>
+                <placeName type="main">Häglingen</placeName>
+                <placeName type="main">Rüthj</placeName>
+                <location>
+                    <geo>47.38998 8.25828</geo>
+                </location>
+            </place>
+            <place xml:id="LOC_47.39227_8.66988" n="Hegnow, Hegnau, Hegnouw">
                 <placeName type="main">Hegnouw</placeName>
                 <placeName type="main">Hegnow</placeName>
                 <placeName type="main">Hegnau</placeName>
@@ -1686,8 +1739,11 @@
             <place xml:id="QZH_047_33" n="Heist">
                 <placeName type="main">Heist</placeName>
             </place>
-            <place xml:id="47.87468_7.65721" n="Heitersheim">
+            <place xml:id="LOC_47.87468_7.65721" n="Heitersheim">
                 <placeName type="main">Heitersheim</placeName>
+                <location>
+                    <geo>47.87468 7.65721</geo>
+                </location>
             </place>
             <place xml:id="QZH_036_13" n="Helgen Bu̍ntt">
                 <placeName type="main">Helgen Bu̍ntt</placeName>
@@ -1698,7 +1754,7 @@
                     <geo>47.56246 8.68368</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.25015_8.53023" n="Hengst, Henngst, Hänngst, Henst, Heisch, Hängst">
+            <place xml:id="LOC_47.25015_8.53023" n="Hengst, Hänngst, Heisch, Henst, Hängst, Henngst">
                 <placeName type="main">Henngst</placeName>
                 <placeName type="main">Heisch</placeName>
                 <placeName type="main">Henst</placeName>
@@ -1715,7 +1771,7 @@
                     <geo>48.0631 9.4301</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.28482_8.79991" n="Herbstmettlen, Herschmetlen">
+            <place xml:id="LOC_47.28482_8.79991" n="Herschmetlen, Herbstmettlen">
                 <placeName type="main">Herbstmettlen</placeName>
                 <placeName type="main">Herschmetlen</placeName>
                 <location>
@@ -1767,7 +1823,7 @@
                     <geo>47.22402 8.55923</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.210708_8.600892" n="Boden, Hirzel">
+            <place xml:id="LOC_47.210708_8.600892" n="Hirzel, Boden">
                 <placeName type="main">Hirzel</placeName>
                 <placeName type="main">Boden</placeName>
                 <location>
@@ -1841,7 +1897,7 @@
                     <geo>28.539667678990856 33.97495178938602</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.24867_8.58482" n="Horgen, Horgenn, Horggen, Horger">
+            <place xml:id="LOC_47.24867_8.58482" n="Horgen, Horger, Horggen, Horgenn">
                 <placeName type="main">Horggen</placeName>
                 <placeName type="main">Horger</placeName>
                 <placeName type="main">Horgenn</placeName>
@@ -1850,11 +1906,11 @@
                     <geo>47.24867 8.58482</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.28996_8.88374" n="Orn, Ohren, Ohrn, Horn">
+            <place xml:id="LOC_47.28996_8.88374" n="Horn, Ohren, Orn, Ohrn">
                 <placeName type="main">Horn</placeName>
                 <placeName type="main">Ohrn</placeName>
-                <placeName type="main">Ohren</placeName>
                 <placeName type="main">Orn</placeName>
+                <placeName type="main">Ohren</placeName>
                 <location>
                     <geo>47.28996 8.88374</geo>
                 </location>
@@ -1889,7 +1945,7 @@
             <place xml:id="QZH_047_3" n="Hus">
                 <placeName type="main">Hus</placeName>
             </place>
-            <place xml:id="LOC_47.24435_8.53664" n="Hussen, Hußen, Husen">
+            <place xml:id="LOC_47.24435_8.53664" n="Husen, Hußen, Hussen">
                 <placeName type="main">Husen</placeName>
                 <placeName type="main">Hußen</placeName>
                 <placeName type="main">Hussen</placeName>
@@ -1901,15 +1957,6 @@
                 <placeName type="main">Hägelen</placeName>
                 <location>
                     <geo>47.54625 8.40794</geo>
-                </location>
-            </place>
-            <place xml:id="LOC_47.38998_8.25828" n="Heglingen, Häglingen, Hägglingen, Rüthj">
-                <placeName type="main">Hägglingen</placeName>
-                <placeName type="main">Heglingen</placeName>
-                <placeName type="main">Häglingen</placeName>
-                <placeName type="main">Rüthj</placeName>
-                <location>
-                    <geo>47.38998 8.25828</geo>
                 </location>
             </place>
             <place xml:id="LOC_47.369639_8.543194" n="Hällmhuß, Helmhaus">
@@ -1925,7 +1972,7 @@
                     <geo>47.48128 8.4372</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.40313_8.4971" n="Hönngg, Höngg, Höng, Hönng, Hongg">
+            <place xml:id="LOC_47.40313_8.4971" n="Höngg, Höng, Hönng, Hönngg, Hongg">
                 <placeName type="main">Hönng</placeName>
                 <placeName type="main">Höng</placeName>
                 <placeName type="main">Hönngg</placeName>
@@ -1941,11 +1988,11 @@
                     <geo>47.50799 8.51203</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.5075_8.50244" n="Höri, Hörj, Küchelhöri, Küchelhörj, Kilchhörj">
+            <place xml:id="LOC_47.5075_8.50244" n="Höri, Hörj, Kilchhörj, Küchelhörj, Küchelhöri">
                 <placeName type="main">Höri</placeName>
                 <placeName type="main">Hörj</placeName>
-                <placeName type="main">Kilchhörj</placeName>
                 <placeName type="main">Küchelhöri</placeName>
+                <placeName type="main">Kilchhörj</placeName>
                 <placeName type="main">Küchelhörj</placeName>
                 <location>
                     <geo>47.5075 8.50244</geo>
@@ -1971,11 +2018,11 @@
                     <geo>47.19127 8.41962</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.30149_8.85275" n="Hinwil, Hùmvel, Hinwyl, Hu̍nwil, Hünnwyl, Hinnwyl, Hinwyler">
+            <place xml:id="LOC_47.30149_8.85275" n="Hinwil, Hinwyler, Hu̍nwil, Hinwyl, Hünnwyl, Hinnwyl, Hùmvel">
                 <placeName type="main">Hünnwyl</placeName>
                 <placeName type="main">Hu̍nwil</placeName>
-                <placeName type="main">Hinwyler</placeName>
                 <placeName type="main">Hinwyl</placeName>
+                <placeName type="main">Hinwyler</placeName>
                 <placeName type="main">Hinwil</placeName>
                 <placeName type="main">Hùmvel</placeName>
                 <placeName type="main">Hinnwyl</placeName>
@@ -1983,7 +2030,7 @@
                     <geo>47.30149 8.85275</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.5919_8.49845" n="Hündtwanngen, Hüntwangen">
+            <place xml:id="LOC_47.5919_8.49845" n="Hüntwangen, Hündtwanngen">
                 <placeName type="main">Hüntwangen</placeName>
                 <placeName type="main">Hündtwanngen</placeName>
                 <location>
@@ -2009,6 +2056,15 @@
                 <placeName type="main">Illnouwer</placeName>
                 <location>
                     <geo>47.4113 8.72125</geo>
+                </location>
+            </place>
+            <place xml:id="LOC_47.28125_8.77341" n="Itzikon, Yzikon, Intzikon, Ytzicken">
+                <placeName type="main">Intzikon</placeName>
+                <placeName type="main">Yzikon</placeName>
+                <placeName type="main">Ytzicken</placeName>
+                <placeName type="main">Itzikon</placeName>
+                <location>
+                    <geo>47.28125 8.77341</geo>
                 </location>
             </place>
             <place xml:id="LOC_47.54039_8.60676" n="Irchel">
@@ -2037,9 +2093,6 @@
                     <geo>48.12375 7.47578</geo>
                 </location>
             </place>
-            <place xml:id="Jona" n="Jonen">
-                <placeName type="main">Jonen</placeName>
-            </place>
             <place xml:id="LOC_47.29968_8.40219" n="Jonen, Jonnen">
                 <placeName type="main">Jonen</placeName>
                 <placeName type="main">Jonnen</placeName>
@@ -2047,7 +2100,7 @@
                     <geo>47.29968 8.40219</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.22983_8.83884" n="Jonengrund, Jonnengrund, Jonnen grund, Jonen">
+            <place xml:id="LOC_47.22983_8.83884" n="Jonen, Jonnengrund, Jonengrund, Jonnen grund">
                 <placeName type="main">Jonnen grund</placeName>
                 <placeName type="main">Jonen</placeName>
                 <placeName type="main">Jonnengrund</placeName>
@@ -2056,7 +2109,7 @@
                     <geo>47.22983 8.83884</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.32335_8.44119" n="Yflisperg, Yslisperg, Jsslisperg">
+            <place xml:id="LOC_47.32335_8.44119" n="Yflisperg, Jsslisperg, Yslisperg">
                 <placeName type="main">Jsslisperg</placeName>
                 <placeName type="main">Yflisperg</placeName>
                 <placeName type="main">Yslisperg</placeName>
@@ -2070,7 +2123,7 @@
                     <geo>47.29359 8.74442</geo>
                 </location>
             </place>
-            <place xml:id="LOC_48.38724_9.66389" n="Justingen, Justiga">
+            <place xml:id="LOC_48.38724_9.66389" n="Justiga, Justingen">
                 <placeName type="main">Justingen</placeName>
                 <placeName type="main">Justiga</placeName>
                 <location>
@@ -2102,11 +2155,7 @@
                     <geo>47.54888 8.83073</geo>
                 </location>
             </place>
-            <place xml:id="Kelleramt" n="Kellerampt">
-                <placeName type="main">Kellerampt</placeName>
-                <placeName type="main"/>
-            </place>
-            <place xml:id="LOC_47.33319_8.80982" n="Kempten, Cempten, Kembten">
+            <place xml:id="LOC_47.33319_8.80982" n="Kembten, Cempten, Kempten">
                 <placeName type="main">Kembten</placeName>
                 <placeName type="main">Cempten</placeName>
                 <placeName type="main">Kempten</placeName>
@@ -2114,7 +2163,7 @@
                     <geo>47.33319 8.80982</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.4472_8.70443" n="Kempten, Kembten">
+            <place xml:id="LOC_47.4472_8.70443" n="Kembten, Kempten">
                 <placeName type="main">Kembten</placeName>
                 <placeName type="main">Kempten</placeName>
                 <location>
@@ -2140,18 +2189,18 @@
                     <geo>46.75 13.83333</geo>
                 </location>
             </place>
-            <place xml:id="LOC_7.56767_8.41902" n="Keyserstul, Keyßerstůl, Keyserstůll, Keysertůl, Keyserstůl, Keißerstůl">
+            <place xml:id="LOC_47.56767_8.41902" n="Keyßerstůl, Keißerstůl, Keyserstůl, Keyserstul, Keyserstůll, Keysertůl">
                 <placeName type="main">Keysertůl</placeName>
                 <placeName type="main">Keißerstůl</placeName>
-                <placeName type="main">Keyserstůl</placeName>
                 <placeName type="main">Keyserstůll</placeName>
+                <placeName type="main">Keyserstůl</placeName>
                 <placeName type="main">Keyserstul</placeName>
                 <placeName type="main">Keyßerstůl</placeName>
                 <location>
-                    <geo>7.56767 8.41902</geo>
+                    <geo>47.56767 8.41902</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.45249_8.7485" n="Kyburch, Kyburg, Kiburg, Kybrug">
+            <place xml:id="LOC_47.45249_8.7485" n="Kyburg, Kiburg, Kybrug, Kyburch">
                 <placeName type="main">Kiburg</placeName>
                 <placeName type="main">Kyburg</placeName>
                 <placeName type="main">Kyburch</placeName>
@@ -2169,7 +2218,7 @@
             <place xml:id="QZH_036_27" n="Kilchgassen">
                 <placeName type="main">Kilchgassen</placeName>
             </place>
-            <place xml:id="LOC_47.50118_8.57917" n="Kimenhofen, Kymenhoff, Kymenhof, hoff">
+            <place xml:id="LOC_47.50118_8.57917" n="Kymenhof, Kymenhoff, hoff, Kimenhofen">
                 <placeName type="main">Kimenhofen</placeName>
                 <placeName type="main">Kymenhoff</placeName>
                 <placeName type="main">hoff</placeName>
@@ -2178,8 +2227,11 @@
                     <geo>47.50118 8.57917</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.29269, 8.77025" n="Kindenmans Mûle">
+            <place xml:id="LOC_47.29269_8.77025" n="Kindenmans Mûle">
                 <placeName type="main">Kindenmans Mûle</placeName>
+                <location>
+                    <geo>47.29269 8.77025</geo>
+                </location>
             </place>
             <place xml:id="LOC_47.49659_8.27537" n="Kirchdorf">
                 <placeName type="main">Kirchdorf</placeName>
@@ -2193,7 +2245,7 @@
                     <geo>47.3456 8.7123</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.32253_8.90169" n="Kleinbärentschwyl, Kleinbäretswil">
+            <place xml:id="LOC_47.32253_8.90169" n="Kleinbäretswil, Kleinbärentschwyl">
                 <placeName type="main">Kleinbäretswil</placeName>
                 <placeName type="main">Kleinbärentschwyl</placeName>
                 <location>
@@ -2206,14 +2258,14 @@
                     <geo>47.387139 8.57533</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.22446_8.46262" n="Knonau, Knonauw, Knonaueramt, Knonouw, Knonow, Knonower, Konouw, Knonowe, Kononouw, Konow">
+            <place xml:id="LOC_47.22446_8.46262" n="Knonau, Knonouw, Konouw, Knonow, Konow, Knonauw, Kononouw, Knonowe, Knonaueramt, Knonower">
                 <placeName type="main">Knonaueramt</placeName>
                 <placeName type="main">Knonowe</placeName>
                 <placeName type="main">Konow</placeName>
                 <placeName type="main">Knonow</placeName>
                 <placeName type="main">Knonouw</placeName>
-                <placeName type="main">Kononouw</placeName>
                 <placeName type="main">Knonower</placeName>
+                <placeName type="main">Kononouw</placeName>
                 <placeName type="main">Knonauw</placeName>
                 <placeName type="main">Knonau</placeName>
                 <placeName type="main">Konouw</placeName>
@@ -2240,7 +2292,7 @@
             <place xml:id="QZH_034_9" n="Ku̍nges Wingarten">
                 <placeName type="main">Ku̍nges Wingarten</placeName>
             </place>
-            <place xml:id="LOC_47.31768368701712_8.401017170545497" n="Kellerampt, Kelleramptte, Källerampt, Kelleramptt, Kellerammpt">
+            <place xml:id="LOC_47.31768368701712_8.401017170545497" n="Kellerampt, Kelleramptte, Kellerammpt, Kelleramptt, Källerampt">
                 <placeName type="main">Källerampt</placeName>
                 <placeName type="main">Kellerammpt</placeName>
                 <placeName type="main">Kelleramptt</placeName>
@@ -2256,7 +2308,7 @@
                     <geo>47.45039 8.71954</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.428819_8.541892" n="rütj, Köschenrüthj">
+            <place xml:id="LOC_47.428819_8.541892" n="Köschenrüthj, rütj">
                 <placeName type="main">Köschenrüthj</placeName>
                 <placeName type="main">rütj</placeName>
                 <location>
@@ -2282,7 +2334,7 @@
                     <geo>47.59612 8.3262</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.31971_8.61219" n="Küsnacht, Küßnacht, berg, Küsßnacht">
+            <place xml:id="LOC_47.31971_8.61219" n="Küsnacht, Küsßnacht, Küßnacht, berg">
                 <placeName type="main">Küßnacht</placeName>
                 <placeName type="main">berg</placeName>
                 <placeName type="main">Küsnacht</placeName>
@@ -2304,6 +2356,14 @@
                     <geo>47.37209 8.86816</geo>
                 </location>
             </place>
+            <place xml:id="LOC_47.35285_8.4621" n="Lantikon, Landicken, Landtricken">
+                <placeName type="main">Landicken</placeName>
+                <placeName type="main">Lantikon</placeName>
+                <placeName type="main">Landtricken</placeName>
+                <location>
+                    <geo>47.35285 8.4621</geo>
+                </location>
+            </place>
             <place xml:id="QZH_044_37" n="Landoltzaker">
                 <placeName type="main">Landoltzaker</placeName>
             </place>
@@ -2323,14 +2383,6 @@
                     <geo>47.68399 8.66086</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.35285_8.4621" n="Landicken, Landtricken, Lantikon">
-                <placeName type="main">Lantikon</placeName>
-                <placeName type="main">Landicken</placeName>
-                <placeName type="main">Landtricken</placeName>
-                <location>
-                    <geo>47.35285 8.4621</geo>
-                </location>
-            </place>
             <place xml:id="LOC_47.41017_7.49014" n="Lauffenn">
                 <placeName type="main">Lauffenn</placeName>
                 <location>
@@ -2346,7 +2398,7 @@
             <place xml:id="QZH_016_34" n="Leggen">
                 <placeName type="main">Leggen</placeName>
             </place>
-            <place xml:id="LOC_47.3312_8.5144" n="Leinbach, Leimbach, Leymbach">
+            <place xml:id="LOC_47.3312_8.5144" n="Leymbach, Leinbach, Leimbach">
                 <placeName type="main">Leinbach</placeName>
                 <placeName type="main">Leymbach</placeName>
                 <placeName type="main">Leimbach</placeName>
@@ -2381,10 +2433,10 @@
                     <geo>47.49401 8.2449</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.44299_8.67362" n="Lindouw, Lindau, Lindoew">
+            <place xml:id="LOC_47.44299_8.67362" n="Lindoew, Lindau, Lindouw">
                 <placeName type="main">Lindau</placeName>
-                <placeName type="main">Lindoew</placeName>
                 <placeName type="main">Lindouw</placeName>
+                <placeName type="main">Lindoew</placeName>
                 <location>
                     <geo>47.44299 8.67362</geo>
                 </location>
@@ -2394,6 +2446,9 @@
             </place>
             <place xml:id="QZH_050_13" n="Linden">
                 <placeName type="main">Linden</placeName>
+            </place>
+            <place xml:id="QZH_109_3" n="Lindenthor">
+                <placeName type="main">Lindenthor</placeName>
             </place>
             <place xml:id="LOC_47.57765_9.69199" n="Lindow">
                 <placeName type="main">Lindow</placeName>
@@ -2407,16 +2462,16 @@
             <place xml:id="QZH_036_45" n="Losgassen">
                 <placeName type="main">Losgassen</placeName>
             </place>
-            <place xml:id="LOC_47.265_8.92851" n="Laupen, Louppen, Lopen, Loupen">
+            <place xml:id="LOC_47.265_8.92851" n="Loupen, Lopen, Louppen, Laupen">
                 <placeName type="main">Louppen</placeName>
                 <placeName type="main">Loupen</placeName>
-                <placeName type="main">Lopen</placeName>
                 <placeName type="main">Laupen</placeName>
+                <placeName type="main">Lopen</placeName>
                 <location>
                     <geo>47.265 8.92851</geo>
                 </location>
             </place>
-            <place xml:id="LOC_46.516_6.63282" n="Lausanne, Lausanna, Loßanen, Lůsana">
+            <place xml:id="LOC_46.516_6.63282" n="Lausanne, Loßanen, Lausanna, Lůsana">
                 <placeName type="main">Loßanen</placeName>
                 <placeName type="main">Lausanne</placeName>
                 <placeName type="main">Lůsana</placeName>
@@ -2450,7 +2505,7 @@
                     <geo>47.3125 8.39765</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.05048_8.30635" n="Luzern, Lucernn, Lutzern, Lutzernn, Lucern">
+            <place xml:id="LOC_47.05048_8.30635" n="Luzern, Lutzern, Lutzernn, Lucernn, Lucern">
                 <placeName type="main">Lutzernn</placeName>
                 <placeName type="main">Lucernn</placeName>
                 <placeName type="main">Luzern</placeName>
@@ -2460,7 +2515,7 @@
                     <geo>47.05048 8.30635</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.4_8.53333" n="Letten, Lätten, Läten">
+            <place xml:id="LOC_47.4_8.53333" n="Läten, Lätten, Letten">
                 <placeName type="main">Lätten</placeName>
                 <placeName type="main">Letten</placeName>
                 <placeName type="main">Läten</placeName>
@@ -2474,7 +2529,7 @@
                     <geo>47.25839 8.77829</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.26217_8.41262" n="Luneren, Lůnneren, Lunneren, Lůneren, Lunern, Lunnern">
+            <place xml:id="LOC_47.26217_8.41262" n="Lunnern, Luneren, Lůnneren, Lůneren, Lunern, Lunneren">
                 <placeName type="main">Lůnneren</placeName>
                 <placeName type="main">Luneren</placeName>
                 <placeName type="main">Lunnern</placeName>
@@ -2485,7 +2540,7 @@
                     <geo>47.26217 8.41262</geo>
                 </location>
             </place>
-            <place xml:id="LOC_50.13083_8.66361" n="Mäin, Main">
+            <place xml:id="LOC_50.13083_8.66361" n="Main, Mäin">
                 <placeName type="main">Main</placeName>
                 <placeName type="main">Mäin</placeName>
                 <location>
@@ -2498,21 +2553,21 @@
                     <geo>47.481045 8.585452</geo>
                 </location>
             </place>
-            <place xml:id="LOC_43.29695_5.38107" n="Marseille, Marsilien">
+            <place xml:id="LOC_43.29695_5.38107" n="Marsilien, Marseille">
                 <placeName type="main">Marseille</placeName>
                 <placeName type="main">Marsilien</placeName>
                 <location>
                     <geo>43.29695 5.38107</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.61821_8.63816" n="Marthelen, Marthalen">
+            <place xml:id="LOC_47.61821_8.63816" n="Marthalen, Marthelen">
                 <placeName type="main">Marthalen</placeName>
                 <placeName type="main">Marthelen</placeName>
                 <location>
                     <geo>47.61821 8.63816</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.23479_8.42916" n="Maschwannden, Maschwanden">
+            <place xml:id="LOC_47.23479_8.42916" n="Maschwanden, Maschwannden">
                 <placeName type="main">Maschwannden</placeName>
                 <placeName type="main">Maschwanden</placeName>
                 <location>
@@ -2531,25 +2586,25 @@
             <place xml:id="QZH_064_7" n="Maͤningen">
                 <placeName type="main">Maͤningen</placeName>
             </place>
-            <place xml:id="LOC_45.46416_9.19199" n="Mailand, Meiland">
+            <place xml:id="LOC_45.46416_9.19199" n="Meiland, Mailand">
                 <placeName type="main">Meiland</placeName>
                 <placeName type="main">Mailand</placeName>
                 <location>
                     <geo>45.46416 9.19199</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.27232_8.64617" n="Meylen, Meilen, Undermeilen, Meyllen, Meiler-Veld, Meylenn">
+            <place xml:id="LOC_47.27232_8.64617" n="Meylen, Meilen, Meylenn, Undermeilen, Meyllen, Meiler-Veld">
                 <placeName type="main">Meilen</placeName>
-                <placeName type="main">Meylenn</placeName>
                 <placeName type="main">Meyllen</placeName>
                 <placeName type="main">Undermeilen</placeName>
+                <placeName type="main">Meylenn</placeName>
                 <placeName type="main">Meylen</placeName>
                 <placeName type="main">Meiler-Veld</placeName>
                 <location>
                     <geo>47.27232 8.64617</geo>
                 </location>
             </place>
-            <place xml:id="Zürich, Zunfthaus zur Meisen" n="Meißen, Meyßen, Meissen">
+            <place xml:id="Zürich, Zunfthaus zur Meisen" n="Meissen, Meißen, Meyßen">
                 <placeName type="main">Meißen</placeName>
                 <placeName type="main">Meyßen</placeName>
                 <placeName type="main">Meissen</placeName>
@@ -2566,7 +2621,7 @@
                     <geo>48.0463 9.3309</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.25965_8.69981" n="Männedorf, Mänidorff, Menidorf, Menidorfer, Maͤnendorff, Mänidorf, Mänedorf">
+            <place xml:id="LOC_47.25965_8.69981" n="Männedorf, Mänedorf, Maͤnendorff, Menidorf, Menidorfer, Mänidorf, Mänidorff">
                 <placeName type="main">Menidorfer</placeName>
                 <placeName type="main">Mänidorf</placeName>
                 <placeName type="main">Mänidorff</placeName>
@@ -2578,31 +2633,31 @@
                     <geo>47.25965 8.69981</geo>
                 </location>
             </place>
-            <place xml:id="LOC_49.5_17" n="Mähren, landt, Meherherren, Merhern, Meerheren, land, Meerherrn, lannd, Mehrernland, Merherenn, Meerherren, Meerhernlandt, Merrhern, Märhern, Merhernn, Merheren, Merherrenn, Mehrern, Merrheren, niderlanddt, Merherren, Merrherrn, Mehrhern, Mehrherrn, Moravia, Mercheren, Mehren, Meerhern, Mehrherren, Merherrn, Meehrerren, Merherrnland, Merhen, Mehrheren, Mehrerren, Meerherrenland, Märenland, Maͤrhern, Mehreren, Mährern, Merrherrenlanndt, Merhem, Meherern, Merrhen, Merrhenland">
+            <place xml:id="LOC_49.5_17" n="Mähren, Moravia, Mehrherren, Merrhern, land, Merhern, Mehrerren, Meerhern, Merrhen, Merrhenland, Meerherren, Mehren, Mercheren, Meherherren, Merrherrn, Maͤrhern, Merherrenn, Merheren, Meherern, Merherren, lannd, Merherenn, Meerheren, Merhernn, landt, Mehrhern, Merrherrenlanndt, Mehrern, Merherrn, Merhen, Mehrherrn, niderlanddt, Märhern, Mehrernland, Meerhernlandt, Merrheren, Meerherrenland, Märenland, Mehrheren, Mehreren, Merherrnland, Meehrerren, Mährern, Merhem, Meerherrn">
                 <placeName type="main">Merrheren</placeName>
-                <placeName type="main">Moravia</placeName>
                 <placeName type="main">niderlanddt</placeName>
                 <placeName type="main">Merhern</placeName>
+                <placeName type="main">Moravia</placeName>
                 <placeName type="main">Meerherrenland</placeName>
-                <placeName type="main">Merrhenland</placeName>
                 <placeName type="main">Maͤrhern</placeName>
+                <placeName type="main">Merrhenland</placeName>
                 <placeName type="main">Meerhernlandt</placeName>
                 <placeName type="main">Meherherren</placeName>
                 <placeName type="main">Mehreren</placeName>
                 <placeName type="main">Mehrherrn</placeName>
-                <placeName type="main">Meherern</placeName>
                 <placeName type="main">Märenland</placeName>
+                <placeName type="main">Meherern</placeName>
                 <placeName type="main">Merherren</placeName>
                 <placeName type="main">Mehrherren</placeName>
                 <placeName type="main">Meehrerren</placeName>
-                <placeName type="main">Merherrenn</placeName>
                 <placeName type="main">landt</placeName>
+                <placeName type="main">Merherrenn</placeName>
                 <placeName type="main">Meerherrn</placeName>
                 <placeName type="main">Meerherren</placeName>
                 <placeName type="main">Merhem</placeName>
                 <placeName type="main">Merrherrn</placeName>
-                <placeName type="main">Meerhern</placeName>
                 <placeName type="main">Mehrernland</placeName>
+                <placeName type="main">Meerhern</placeName>
                 <placeName type="main">Merhen</placeName>
                 <placeName type="main">Mercheren</placeName>
                 <placeName type="main">Merrhern</placeName>
@@ -2621,20 +2676,20 @@
                 <placeName type="main">Merherrn</placeName>
                 <placeName type="main">Merrherrenlanndt</placeName>
                 <placeName type="main">land</placeName>
-                <placeName type="main">Merhernn</placeName>
                 <placeName type="main">Märhern</placeName>
+                <placeName type="main">Merhernn</placeName>
                 <placeName type="main">Mehrheren</placeName>
                 <location>
                     <geo>49.5 17</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.24779_8.46399" n="Mettmenstetten, Metmenstetten, Mettmastetten, Mätmensteten, Mätmenstetten, Obermettmenstetten, Mättmenstetten">
+            <place xml:id="LOC_47.24779_8.46399" n="Mettmenstetten, Mättmenstetten, Mätmensteten, Mettmastetten, Metmenstetten, Obermettmenstetten, Mätmenstetten">
                 <placeName type="main">Mettmastetten</placeName>
                 <placeName type="main">Obermettmenstetten</placeName>
                 <placeName type="main">Metmenstetten</placeName>
                 <placeName type="main">Mätmensteten</placeName>
-                <placeName type="main">Mättmenstetten</placeName>
                 <placeName type="main">Mätmenstetten</placeName>
+                <placeName type="main">Mättmenstetten</placeName>
                 <placeName type="main">Mettmenstetten</placeName>
                 <location>
                     <geo>47.24779 8.46399</geo>
@@ -2643,7 +2698,7 @@
             <place xml:id="Zürich, Haus zur Meissen" n="Meyßen">
                 <placeName type="main">Meyßen</placeName>
             </place>
-            <place xml:id="LOC_47.33609_8.65996" n="Maur, Mure, Mur, Mhur">
+            <place xml:id="LOC_47.33609_8.65996" n="Maur, Mhur, Mur, Mure">
                 <placeName type="main">Mhur</placeName>
                 <placeName type="main">Maur</placeName>
                 <placeName type="main">Mur</placeName>
@@ -2658,8 +2713,11 @@
             <place xml:id="QZH_040_11" n="Mieß">
                 <placeName type="main">Mieß</placeName>
             </place>
-            <place xml:id="47.1975_-0.21111" n="Montfort">
+            <place xml:id="LOC_47.32913_9.64471" n="Montfort">
                 <placeName type="main">Montfort</placeName>
+                <location>
+                    <geo>47.32913 9.64471</geo>
+                </location>
             </place>
             <place xml:id="LOC_47.42142_8.69151" n="Moßberg">
                 <placeName type="main">Moßberg</placeName>
@@ -2696,28 +2754,31 @@
                     <geo>51.96236 7.62571</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.249850_8.633586" n="Naglickenn, Nagliken">
+            <place xml:id="QZH_109_6" n="Münsterhoff">
+                <placeName type="main">Münsterhoff</placeName>
+            </place>
+            <place xml:id="LOC_47.249850_8.633586" n="Nagliken, Naglickenn">
                 <placeName type="main">Naglickenn</placeName>
                 <placeName type="main">Nagliken</placeName>
                 <location>
                     <geo>47.249850 8.633586</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.46675_8.46899" n="Nassenwyl, Naßenwyl">
+            <place xml:id="LOC_47.46675_8.46899" n="Naßenwyl, Nassenwyl">
                 <placeName type="main">Nassenwyl</placeName>
                 <placeName type="main">Naßenwyl</placeName>
                 <location>
                     <geo>47.46675 8.46899</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.50988_8.4754" n="Nerach, Neerach">
+            <place xml:id="LOC_47.50988_8.4754" n="Neerach, Nerach">
                 <placeName type="main">Nerach</placeName>
                 <placeName type="main">Neerach</placeName>
                 <location>
                     <geo>47.50988 8.4754</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.49518_8.49472" n="Nöschicken, Neschigken">
+            <place xml:id="LOC_47.49518_8.49472" n="Neschigken, Nöschicken">
                 <placeName type="main">Neschigken</placeName>
                 <placeName type="main">Nöschicken</placeName>
                 <location>
@@ -2758,6 +2819,9 @@
                     <geo>47.3733 8.545</geo>
                 </location>
             </place>
+            <place xml:id="QZH_109_2" n="Niderdorff">
+                <placeName type="main">Niderdorff</placeName>
+            </place>
             <place xml:id="LOC_47.51527_8.5324" n="Niderflachs">
                 <placeName type="main">Niderflachs</placeName>
                 <location>
@@ -2778,7 +2842,7 @@
                     <geo>47.2841 8.93148</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.26426_8.409" n="Niderluneren, Niderlunnern, Lunern">
+            <place xml:id="LOC_47.26426_8.409" n="Niderluneren, Lunern, Niderlunnern">
                 <placeName type="main">Niderlunnern</placeName>
                 <placeName type="main">Niderluneren</placeName>
                 <placeName type="main">Lunern</placeName>
@@ -2789,8 +2853,9 @@
             <place xml:id="QZH_087_145" n="Niderschlatt">
                 <placeName type="main">Niderschlatt</placeName>
             </place>
-            <place xml:id="LOC_47.6418_8.79396" n="Niderstammheim, Niderstamheim">
+            <place xml:id="LOC_47.6418_8.79396" n="Stamhain, Niderstamheim, Niderstammheim">
                 <placeName type="main">Niderstamheim</placeName>
+                <placeName type="main">Stamhain</placeName>
                 <placeName type="main">Niderstammheim</placeName>
                 <location>
                     <geo>47.6418 8.79396</geo>
@@ -2842,7 +2907,7 @@
                     <geo>47.5308 8.55546</geo>
                 </location>
             </place>
-            <place xml:id="LOC_49.43083_11.08528" n="Nuͤremberg, Nürenberg">
+            <place xml:id="LOC_49.43083_11.08528" n="Nürenberg, Nuͤremberg">
                 <placeName type="main">Nuͤremberg</placeName>
                 <placeName type="main">Nürenberg</placeName>
                 <location>
@@ -2855,7 +2920,7 @@
                     <geo>47.09775 9.06361</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.53754_8.66653" n="Neftenbach, Nefftenbach, Näfftenbach, Näfftennbach">
+            <place xml:id="LOC_47.53754_8.66653" n="Neftenbach, Näfftennbach, Nefftenbach, Näfftenbach">
                 <placeName type="main">Näfftenbach</placeName>
                 <placeName type="main">Neftenbach</placeName>
                 <placeName type="main">Nefftenbach</placeName>
@@ -2864,12 +2929,15 @@
                     <geo>47.53754 8.66653</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.36975_8.68894" n="Nännicken, Nänicken">
+            <place xml:id="LOC_47.36975_8.68894" n="Nänicken, Nännicken">
                 <placeName type="main">Nänicken</placeName>
                 <placeName type="main">Nännicken</placeName>
                 <location>
                     <geo>47.36975 8.68894</geo>
                 </location>
+            </place>
+            <place xml:id="QZH_109_4" n="Nöüwmarckt">
+                <placeName type="main">Nöüwmarckt</placeName>
             </place>
             <place xml:id="LOC_47.44814_8.64908" n="Nüerenstorff">
                 <placeName type="main">Nüerenstorff</placeName>
@@ -2883,13 +2951,16 @@
                     <geo>47.20192 8.58053</geo>
                 </location>
             </place>
-            <place xml:id="LOC_48.85769_16.73018" n="Mlýny, Nüw Mülly, Nüwmüli">
+            <place xml:id="LOC_48.85769_16.73018" n="Nüwmüli, Mlýny, Nüw Mülly">
                 <placeName type="main">Nüw Mülly</placeName>
-                <placeName type="main">Nüwmüli</placeName>
                 <placeName type="main">Mlýny</placeName>
+                <placeName type="main">Nüwmüli</placeName>
                 <location>
                     <geo>48.85769 16.73018</geo>
                 </location>
+            </place>
+            <place xml:id="Zürich, Neuenturm" n="Nüwenthurn">
+                <placeName type="main">Nüwenthurn</placeName>
             </place>
             <place xml:id="LOC_47.68203_8.51187" n="Nüwkilch">
                 <placeName type="main">Nüwkilch</placeName>
@@ -2903,7 +2974,7 @@
                     <geo>47.22281 8.90886</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.27942_8.86162" n="Oberdürnten, Obertûnnroten, Oberdúrnten, Oberdúnertten, Oberdierntten, Ober Du̍rten, Ober Dunroten, Ober Duͤrten, Ober Duͦrten, Oberdürntens, Ober Tûnnroten, Oberdu̍nraͧten">
+            <place xml:id="LOC_47.27942_8.86162" n="Oberdürnten, Oberdu̍nraͧten, Ober Tûnnroten, Ober Du̍rten, Ober Dunroten, Ober Duͤrten, Ober Duͦrten, Oberdürntens, Oberdúrnten, Oberdúnertten, Oberdierntten, Obertûnnroten">
                 <placeName type="main">Ober Duͦrten</placeName>
                 <placeName type="main">Oberdúrnten</placeName>
                 <placeName type="main">Ober Tûnnroten</placeName>
@@ -2984,7 +3055,7 @@
             <place xml:id="QZH_036_2" n="Oberholtz">
                 <placeName type="main">Oberholtz</placeName>
             </place>
-            <place xml:id="LOC_47.242222_8.7225" n="Oberhusen, Oberhußen">
+            <place xml:id="LOC_47.242222_8.7225" n="Oberhußen, Oberhusen">
                 <placeName type="main">Oberhusen</placeName>
                 <placeName type="main">Oberhußen</placeName>
                 <location>
@@ -3031,7 +3102,7 @@
                     <geo>47.63244 8.79963</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.37984_8.42242" n="Urdorff, Uhdroff, Oberurdorff">
+            <place xml:id="LOC_47.37984_8.42242" n="Uhdroff, Oberurdorff, Urdorff">
                 <placeName type="main">Oberurdorff</placeName>
                 <placeName type="main">Urdorff</placeName>
                 <placeName type="main">Uhdroff</placeName>
@@ -3039,7 +3110,7 @@
                     <geo>47.37984 8.42242</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.34422_8.73166" n="Ober Uster, Oberuster">
+            <place xml:id="LOC_47.34422_8.73166" n="Oberuster, Ober Uster">
                 <placeName type="main">Oberuster</placeName>
                 <placeName type="main">Ober Uster</placeName>
                 <location>
@@ -3061,13 +3132,16 @@
             <place xml:id="QZH_003_29" n="Ochssen">
                 <placeName type="main">Ochssen</placeName>
             </place>
+            <place xml:id="QZH_108_4" n="Oetenbach">
+                <placeName type="main">Oetenbach</placeName>
+            </place>
             <place xml:id="LOC_47.23925_8.72314" n="Oetikon">
                 <placeName type="main">Oetikon</placeName>
                 <location>
                     <geo>47.23925 8.72314</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.43016_8.5719" n="Opficken, Opffigkon, Opfiken">
+            <place xml:id="LOC_47.43016_8.5719" n="Opffigkon, Opfiken, Opficken">
                 <placeName type="main">Opfiken</placeName>
                 <placeName type="main">Opffigkon</placeName>
                 <placeName type="main">Opficken</placeName>
@@ -3075,23 +3149,23 @@
                     <geo>47.43016 8.5719</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.2946_8.78194" n="Ottikon, Optikon, Optinkon, Ottigcken, Opptikon">
+            <place xml:id="LOC_47.2946_8.78194" n="Ottikon, Opptikon, Ottigcken, Optinkon, Optikon">
                 <placeName type="main">Optinkon</placeName>
-                <placeName type="main">Opptikon</placeName>
                 <placeName type="main">Optikon</placeName>
+                <placeName type="main">Opptikon</placeName>
                 <placeName type="main">Ottigcken</placeName>
                 <placeName type="main">Ottikon</placeName>
                 <location>
                     <geo>47.2946 8.78194</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.33333_13.33333" n="Österreich, Österrich, Österych, Osterrich, Oͤsterrich, Oͤsterich, Österrych">
+            <place xml:id="LOC_47.33333_13.33333" n="Österreich, Oͤsterich, Österych, Oͤsterrich, Osterrich, Österrych, Österrich">
                 <placeName type="main">Osterrich</placeName>
                 <placeName type="main">Österych</placeName>
                 <placeName type="main">Oͤsterich</placeName>
                 <placeName type="main">Österreich</placeName>
-                <placeName type="main">Österrych</placeName>
                 <placeName type="main">Österrich</placeName>
+                <placeName type="main">Österrych</placeName>
                 <placeName type="main">Oͤsterrich</placeName>
                 <location>
                     <geo>47.33333 13.33333</geo>
@@ -3140,7 +3214,7 @@
             <place xml:id="QZH_036_26" n="Owbachwisli">
                 <placeName type="main">Owbachwisli</placeName>
             </place>
-            <place xml:id="LOC_47.319994_8.931344" n="Owrüttj, Aurüti">
+            <place xml:id="LOC_47.319994_8.931344" n="Aurüti, Owrüttj">
                 <placeName type="main">Owrüttj</placeName>
                 <placeName type="main">Aurüti</placeName>
                 <location>
@@ -3154,7 +3228,7 @@
                     <geo>47.61175 8.72781</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.27541_8.4897" n="Oügst, Oügsten">
+            <place xml:id="LOC_47.27541_8.4897" n="Oügsten, Oügst">
                 <placeName type="main">Oügsten</placeName>
                 <placeName type="main">Oügst</placeName>
                 <location>
@@ -3179,7 +3253,7 @@
                     <geo>39.12074 27.18052</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.3539_8.43463" n="Birmenstorff, Birmenstorf, Permeßdorff, Birmennstorff, Birmistorff, Birmensdorff">
+            <place xml:id="LOC_47.3539_8.43463" n="Birmenstorf, Birmenstorff, Permeßdorff, Birmensdorff, Birmistorff, Birmennstorff">
                 <placeName type="main">Permeßdorff</placeName>
                 <placeName type="main">Birmenstorf</placeName>
                 <placeName type="main">Birmennstorff</placeName>
@@ -3190,14 +3264,14 @@
                     <geo>47.3539 8.43463</geo>
                 </location>
             </place>
-            <place xml:id="LOC_46.99019_9.50201" n="Pfaͤfers, Pfefers">
+            <place xml:id="LOC_46.99019_9.50201" n="Pfefers, Pfaͤfers">
                 <placeName type="main">Pfefers</placeName>
                 <placeName type="main">Pfaͤfers</placeName>
                 <location>
                     <geo>46.99019 9.50201</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.36638_8.79372" n="Pfäffikon ZH, Pfäffikonner, Pfeffikon, Pfeffickhen, Pfëffickhen, pfëffickhen, Pfefficken, Pfëffikhen, Pfëfficken, Pfäffikon">
+            <place xml:id="LOC_47.36638_8.79372" n="Pfäffikon ZH, Pfefficken, Pfeffickhen, Pfëffickhen, pfëffickhen, Pfëffikhen, Pfëfficken, Pfäffikon, Pfeffikon, Pfäffikonner">
                 <placeName type="main">Pfeffikon</placeName>
                 <placeName type="main">Pfefficken</placeName>
                 <placeName type="main">Pfäffikon ZH</placeName>
@@ -3237,9 +3311,9 @@
                     <geo>41.01282 24.28672</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.37385_8.54523" n="Predigeren, Predigern, Predigerkirche">
-                <placeName type="main">Predigerkirche</placeName>
+            <place xml:id="LOC_47.37385_8.54523" n="Predigerkirche, Predigeren, Predigern">
                 <placeName type="main">Predigern</placeName>
+                <placeName type="main">Predigerkirche</placeName>
                 <placeName type="main">Predigeren</placeName>
                 <location>
                     <geo>47.37385 8.54523</geo>
@@ -3251,8 +3325,11 @@
                     <geo>48.97134 16.57248</geo>
                 </location>
             </place>
-            <place xml:id="LOC47.48096_8.20869" n="Prukk">
+            <place xml:id="LOC_47.48096_8.20869" n="Prukk">
                 <placeName type="main">Prukk</placeName>
+                <location>
+                    <geo>47.48096 8.20869</geo>
+                </location>
             </place>
             <place xml:id="LOC_47.61313_8.5435" n="Rafz, Raffts, Rafftz">
                 <placeName type="main">Rafftz</placeName>
@@ -3262,13 +3339,13 @@
                     <geo>47.61313 8.5435</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.22557_8.82228" n="Rapperwil, Rapreswil, Raperswile, Rapperschwil, Rapperswil, Raperßwil, Rapperschwyl, Rapperschwyl,, Rapperschwyll">
-                <placeName type="main">Rapperschwyl</placeName>
+            <place xml:id="LOC_47.22557_8.82228" n="Rapperwil, Rapperschwyl, Rapperschwyl,, Rapperswil, Raperßwil, Rapperschwil, Rapperschwyll, Raperswile, Rapreswil">
                 <placeName type="main">Rapperschwil</placeName>
+                <placeName type="main">Rapperschwyl</placeName>
                 <placeName type="main">Rapperswil</placeName>
                 <placeName type="main">Rapperschwyll</placeName>
-                <placeName type="main">Rapperschwyl,</placeName>
                 <placeName type="main">Raperßwil</placeName>
+                <placeName type="main">Rapperschwyl,</placeName>
                 <placeName type="main">Rapperwil</placeName>
                 <placeName type="main">Raperswile</placeName>
                 <placeName type="main">Rapreswil</placeName>
@@ -3276,7 +3353,7 @@
                     <geo>47.22557 8.82228</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.30605_8.92233" n="Rath, Raat, Radt">
+            <place xml:id="LOC_47.30605_8.92233" n="Raat, Rath, Radt">
                 <placeName type="main">Rath</placeName>
                 <placeName type="main">Raat</placeName>
                 <placeName type="main">Radt</placeName>
@@ -3284,15 +3361,24 @@
                     <geo>47.30605 8.92233</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.47812_8.42878" n="Regensperg, Regensberg, Regenspurg, Regesperg, Regensperger, Regennsperg, Rägensperg, Ragensperg, Rägennspärg, Rägenspurger, Regenstorff, Rägensperger">
+            <place xml:id="LOC_47.37161_8.54501" n="Rathaus Zürich, rahthus, Rathuß, rathhus">
+                <placeName type="main">Rathuß</placeName>
+                <placeName type="main">rahthus</placeName>
+                <placeName type="main">Rathaus Zürich</placeName>
+                <placeName type="main">rathhus</placeName>
+                <location>
+                    <geo>47.37161 8.54501</geo>
+                </location>
+            </place>
+            <place xml:id="LOC_47.47812_8.42878" n="Regensperg, Regensperger, Rägensperg, Regennsperg, Ragensperg, Rägenspurger, Regenstorff, Regensberg, Regenspurg, Rägensperger, Rägennspärg, Regesperg">
                 <placeName type="main">Regensberg</placeName>
                 <placeName type="main">Regensperger</placeName>
                 <placeName type="main">Rägensperger</placeName>
                 <placeName type="main">Regenstorff</placeName>
                 <placeName type="main">Ragensperg</placeName>
                 <placeName type="main">Rägensperg</placeName>
-                <placeName type="main">Rägennspärg</placeName>
                 <placeName type="main">Regesperg</placeName>
+                <placeName type="main">Rägennspärg</placeName>
                 <placeName type="main">Regenspurg</placeName>
                 <placeName type="main">Regensperg</placeName>
                 <placeName type="main">Rägenspurger</placeName>
@@ -3301,7 +3387,7 @@
                     <geo>47.47812 8.42878</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.43987_8.47133" n="Regensdorf, Regenstorff">
+            <place xml:id="LOC_47.43987_8.47133" n="Regenstorff, Regensdorf">
                 <placeName type="main">Regensdorf</placeName>
                 <placeName type="main">Regenstorff</placeName>
                 <location>
@@ -3314,13 +3400,16 @@
                     <geo>47.45141 8.43468</geo>
                 </location>
             </place>
-            <place xml:id="LOC_46.82704_9.4076" n="Reichenau in Graubünden, Richen Owe, Richenoͧw">
+            <place xml:id="LOC_46.82704_9.4076" n="Richen Owe, Richenoͧw, Reichenau in Graubünden">
                 <placeName type="main">Reichenau in Graubünden</placeName>
                 <placeName type="main">Richenoͧw</placeName>
                 <placeName type="main">Richen Owe</placeName>
                 <location>
                     <geo>46.82704 9.4076</geo>
                 </location>
+            </place>
+            <place xml:id="QZH_109_1" n="Rennweg">
+                <placeName type="main">Rennweg</placeName>
             </place>
             <place xml:id="LOC_47.52807_8.74843" n="Reütlingen, Reutlingen">
                 <placeName type="main">Reutlingen</placeName>
@@ -3385,15 +3474,6 @@
                     <geo>47.24502 8.49899</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.17632_9.48793" n="Rhein, Ryn, Rhin, Rin">
-                <placeName type="main">Rin</placeName>
-                <placeName type="main">Ryn</placeName>
-                <placeName type="main">Rhein</placeName>
-                <placeName type="main">Rhin</placeName>
-                <location>
-                    <geo>47.17632 9.48793</geo>
-                </location>
-            </place>
             <place xml:id="LOC_47.35832_8.47038" n="Ringlikon am Albis">
                 <placeName type="main">Ringlikon am Albis</placeName>
                 <location>
@@ -3426,7 +3506,7 @@
                     <geo>41.8925 12.48499</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.53414_8.56841" n="Rorbas, Rorbis, Rorbiß, Rorbaß">
+            <place xml:id="LOC_47.53414_8.56841" n="Rorbas, Rorbiß, Rorbis, Rorbaß">
                 <placeName type="main">Rorbas</placeName>
                 <placeName type="main">Rorbaß</placeName>
                 <placeName type="main">Rorbis</placeName>
@@ -3448,7 +3528,7 @@
             <place xml:id="QZH_087_135" n="Rotenblatt">
                 <placeName type="main">Rotenblatt</placeName>
             </place>
-            <place xml:id="LOC_47.28454_8.82428" n="Rotenstein, Rotten Stein">
+            <place xml:id="LOC_47.28454_8.82428" n="Rotten Stein, Rotenstein">
                 <placeName type="main">Rotenstein</placeName>
                 <placeName type="main">Rotten Stein</placeName>
                 <location>
@@ -3467,7 +3547,7 @@
                     <geo>47.46252 8.71408</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.44713_8.52938" n="Rümlang, Ru̍mlang, Rümlanng">
+            <place xml:id="LOC_47.44713_8.52938" n="Rümlang, Rümlanng, Ru̍mlang">
                 <placeName type="main">Ru̍mlang</placeName>
                 <placeName type="main">Rümlang</placeName>
                 <placeName type="main">Rümlanng</placeName>
@@ -3481,7 +3561,7 @@
                     <geo>47.58629 8.56815</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.38729_8.74995" n="Fehraltorf, Ruͤggiß Altdorff, Ruͤggißaltdorfft, Altdorff, Ruͤgis Altdorf">
+            <place xml:id="LOC_47.38729_8.74995" n="Ruͤggiß Altdorff, Ruͤggißaltdorfft, Altdorff, Ruͤgis Altdorf, Fehraltorf">
                 <placeName type="main">Ruͤggißaltdorfft</placeName>
                 <placeName type="main">Fehraltorf</placeName>
                 <placeName type="main">Altdorff</placeName>
@@ -3494,10 +3574,27 @@
             <place xml:id="QZH_036_21" n="Ruͤttwis">
                 <placeName type="main">Ruͤttwis</placeName>
             </place>
+            <place xml:id="LOC_47.64059_8.6743" n="Ruͦdelfingen, Ruͦdolfingen, Růdolffingen">
+                <placeName type="main">Ruͦdelfingen</placeName>
+                <placeName type="main">Růdolffingen</placeName>
+                <placeName type="main">Ruͦdolfingen</placeName>
+                <location>
+                    <geo>47.64059 8.6743</geo>
+                </location>
+            </place>
             <place xml:id="LOC_47.431679_8.686272" n="Ryken">
                 <placeName type="main">Ryken</placeName>
                 <location>
                     <geo>47.431679 8.686272</geo>
+                </location>
+            </place>
+            <place xml:id="LOC_47.17632_9.48793" n="Rhein, Rhin, Rin, Ryn">
+                <placeName type="main">Ryn</placeName>
+                <placeName type="main">Rin</placeName>
+                <placeName type="main">Rhein</placeName>
+                <placeName type="main">Rhin</placeName>
+                <location>
+                    <geo>47.17632 9.48793</geo>
                 </location>
             </place>
             <place xml:id="LOC_47.329345_8.453267" n="Räbstall">
@@ -3506,7 +3603,7 @@
                     <geo>47.329345 8.453267</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.49927_8.796" n="Reterschen, Rätterschen, Räterschen">
+            <place xml:id="LOC_47.49927_8.796" n="Räterschen, Reterschen, Rätterschen">
                 <placeName type="main">Räterschen</placeName>
                 <placeName type="main">Rätterschen</placeName>
                 <placeName type="main">Reterschen</placeName>
@@ -3520,7 +3617,10 @@
                     <geo>47.58822 9.61304</geo>
                 </location>
             </place>
-            <place xml:id="Zürich, Zum Weissen Rössli" n="Rößlj, Rösßlj">
+            <place xml:id="QZH_109_8" n="Rënnwäg">
+                <placeName type="main">Rënnwäg</placeName>
+            </place>
+            <place xml:id="Zürich, Zum Weissen Rössli" n="Rösßlj, Rößlj">
                 <placeName type="main">Rösßlj</placeName>
                 <placeName type="main">Rößlj</placeName>
             </place>
@@ -3530,7 +3630,7 @@
                     <geo>47.249556 8.811692</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.25828_8.8655" n="Rüty, Rüti, Ru̍ti, Rûty, Rüthi, Ru̍tis, Ruͤti, Kloster Rüti, Rütti, Ru̍ty, Rütj, Rütty, Rüthj, Rüttj">
+            <place xml:id="LOC_47.25828_8.8655" n="Rüthi, Rüti, Ru̍ty, Ru̍ti, Rüty, Rüttj, Rütty, Rütj, Rütti, Rüthj, Ru̍tis, Ruͤti, Kloster Rüti, Rûty">
                 <placeName type="main">Rûty</placeName>
                 <placeName type="main">Rüty</placeName>
                 <placeName type="main">Rüttj</placeName>
@@ -3568,12 +3668,6 @@
                     <geo>47.37101 8.38083</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.64059_8.6743" n="Růdolffingen">
-                <placeName type="main">Růdolffingen</placeName>
-                <location>
-                    <geo>47.64059 8.6743</geo>
-                </location>
-            </place>
             <place xml:id="LOC_48.24649_7.18385" n="Sainte-Marie-aux-Mines (Mariakirch) im Elsass">
                 <placeName type="main">Sainte-Marie-aux-Mines (Mariakirch) im Elsass</placeName>
                 <location>
@@ -3599,7 +3693,7 @@
                     <geo>51 13.25</geo>
                 </location>
             </place>
-            <place xml:id="Zürich, Zum Schaf" n="Schaff, Schaaff">
+            <place xml:id="Zürich, Zum Schaf" n="Schaaff, Schaff">
                 <placeName type="main">Schaaff</placeName>
                 <placeName type="main">Schaff</placeName>
             </place>
@@ -3609,7 +3703,7 @@
                     <geo>47.254400 8.799170</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.71034_8.63388" n="Schaffhausen, Schafhusen, Schaffhusen, Schaffhussen, Schafhußen, Schaffhußen">
+            <place xml:id="LOC_47.71034_8.63388" n="Schaffhausen, Schaffhussen, Schaffhusen, Schafhußen, Schaffhußen, Schafhusen">
                 <placeName type="main">Schafhußen</placeName>
                 <placeName type="main">Schaffhusen</placeName>
                 <placeName type="main">Schaffhußen</placeName>
@@ -3626,7 +3720,7 @@
                     <geo>49.00604 17.20512</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.15973_9.04546" n="Schaͤnnis, Schenis, Scheinis, Schenniß, Schennis, Schänis">
+            <place xml:id="LOC_47.15973_9.04546" n="Schennis, Schaͤnnis, Schenis, Scheinis, Schenniß, Schänis">
                 <placeName type="main">Schennis</placeName>
                 <placeName type="main">Schenis</placeName>
                 <placeName type="main">Schenniß</placeName>
@@ -3637,14 +3731,14 @@
                     <geo>47.15973 9.04546</geo>
                 </location>
             </place>
-            <place xml:id="LOC_48.08364_9.31703" n="Scheer, Scher">
+            <place xml:id="LOC_48.08364_9.31703" n="Scher, Scheer">
                 <placeName type="main">Scher</placeName>
                 <placeName type="main">Scheer</placeName>
                 <location>
                     <geo>48.08364 9.31703</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.03577_7.37466" n="Tschipfen, Schypfen, Schipffen">
+            <place xml:id="LOC_47.03577_7.37466" n="Schipffen, Schypfen, Tschipfen">
                 <placeName type="main">Schipffen</placeName>
                 <placeName type="main">Tschipfen</placeName>
                 <placeName type="main">Schypfen</placeName>
@@ -3689,7 +3783,7 @@
                     <geo>47.49815 8.3921</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.22538_8.94836" n="Schmeriken, Schmerikon">
+            <place xml:id="LOC_47.22538_8.94836" n="Schmerikon, Schmeriken">
                 <placeName type="main">Schmeriken</placeName>
                 <placeName type="main">Schmerikon</placeName>
                 <location>
@@ -3731,7 +3825,7 @@
                     <geo>48 9</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.4063_8.57242" n="Schwammendingen, Schwamendingen">
+            <place xml:id="LOC_47.4063_8.57242" n="Schwamendingen, Schwammendingen">
                 <placeName type="main">Schwamendingen</placeName>
                 <placeName type="main">Schwammendingen</placeName>
                 <location>
@@ -3759,7 +3853,7 @@
                     <geo>47.53844 8.46721</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.50369_8.41911" n="Schöfflistorff, Schöfflystorff, Schöffelstorff, Schöfflystörff">
+            <place xml:id="LOC_47.50369_8.41911" n="Schöffelstorff, Schöfflistorff, Schöfflystorff, Schöfflystörff">
                 <placeName type="main">Schöfflystorff</placeName>
                 <placeName type="main">Schöfflistorff</placeName>
                 <placeName type="main">Schöfflystörff</placeName>
@@ -3768,21 +3862,21 @@
                     <geo>47.50369 8.41911</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.42181_8.54779" n="Seebach, Sebach">
+            <place xml:id="LOC_47.42181_8.54779" n="Sebach, Seebach">
                 <placeName type="main">Sebach</placeName>
                 <placeName type="main">Seebach</placeName>
                 <location>
                     <geo>47.42181 8.54779</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.5539_7.9343" n="Seckingen, Sekingen">
+            <place xml:id="LOC_47.5539_7.9343" n="Sekingen, Seckingen">
                 <placeName type="main">Seckingen</placeName>
                 <placeName type="main">Sekingen</placeName>
                 <location>
                     <geo>47.5539 7.9343</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.34178_8.76767" n="Segreben, Seegreben, Seegräben">
+            <place xml:id="LOC_47.34178_8.76767" n="Seegreben, Segreben, Seegräben">
                 <placeName type="main">Seegreben</placeName>
                 <placeName type="main">Seegräben</placeName>
                 <placeName type="main">Segreben</placeName>
@@ -3802,7 +3896,7 @@
                     <geo>47.35462 8.55537</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.34361_8.48301" n="Sellenburen, Sellenbüren">
+            <place xml:id="LOC_47.34361_8.48301" n="Sellenbüren, Sellenburen">
                 <placeName type="main">Sellenbüren</placeName>
                 <placeName type="main">Sellenburen</placeName>
                 <location>
@@ -3888,7 +3982,7 @@
                     <geo>47.20791 7.53714</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.387264_8.540426" n="Spannweid, Spannweidt">
+            <place xml:id="LOC_47.387264_8.540426" n="Spannweidt, Spannweid">
                 <placeName type="main">Spannweid</placeName>
                 <placeName type="main">Spannweidt</placeName>
                 <location>
@@ -3936,14 +4030,23 @@
                     <geo>47.3666 8.54846</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.31864_8.49208" n="Stallicken, Stalicken">
+            <place xml:id="LOC_47.31864_8.49208" n="Stalicken, Stallicken">
                 <placeName type="main">Stalicken</placeName>
                 <placeName type="main">Stallicken</placeName>
                 <location>
                     <geo>47.31864 8.49208</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.24649_8.73372" n="Stäfa, Stäfas, Staͤffen, Stefen, Stäfen, Staͤfa, Stefa">
+            <place xml:id="LOC_47.64002_8.77932" n="Stamheim, Understamheym, Stamheym, Stammheim">
+                <placeName type="main">Stammheim</placeName>
+                <placeName type="main">Understamheym</placeName>
+                <placeName type="main">Stamheym</placeName>
+                <placeName type="main">Stamheim</placeName>
+                <location>
+                    <geo>47.64002 8.77932</geo>
+                </location>
+            </place>
+            <place xml:id="LOC_47.24649_8.73372" n="Stäfen, Stefa, Staͤfa, Stäfa, Stäfas, Staͤffen, Stefen">
                 <placeName type="main">Staͤfa</placeName>
                 <placeName type="main">Stäfa</placeName>
                 <placeName type="main">Stäfen</placeName>
@@ -3970,7 +4073,7 @@
                     <geo>47.65933 8.85964</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.52795_8.78209" n="Stainegge, Steinnegg, Stainegg, Steinegg, Steinegk">
+            <place xml:id="LOC_47.52795_8.78209" n="Steinegg, Stainegge, Steinnegg, Stainegg, Steinegk">
                 <placeName type="main">Steinegg</placeName>
                 <placeName type="main">Steinnegg</placeName>
                 <placeName type="main">Steinegk</placeName>
@@ -4084,16 +4187,16 @@
                     <geo>47.38016 8.08378</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.288369_8.046806" n="Surenthal, Surthal">
+            <place xml:id="LOC_47.288369_8.046806" n="Surthal, Surenthal">
                 <placeName type="main">Surthal</placeName>
                 <placeName type="main">Surenthal</placeName>
                 <location>
                     <geo>47.288369 8.046806</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.02076_8.65414" n="Schwyz, Switz, Schweitz, Schwytz, Swytz">
-                <placeName type="main">Swytz</placeName>
+            <place xml:id="LOC_47.02076_8.65414" n="Schwyz, Swytz, Schwytz, Schweitz, Switz">
                 <placeName type="main">Switz</placeName>
+                <placeName type="main">Swytz</placeName>
                 <placeName type="main">Schweitz</placeName>
                 <placeName type="main">Schwytz</placeName>
                 <placeName type="main">Schwyz</placeName>
@@ -4101,8 +4204,9 @@
                     <geo>47.02076 8.65414</geo>
                 </location>
             </place>
-            <place xml:id="LOC_46.55_7.4" n="Simmental, Sybental">
+            <place xml:id="LOC_46.55_7.4" n="Simmental, Sibenthal, Sybental">
                 <placeName type="main">Sybental</placeName>
+                <placeName type="main">Sibenthal</placeName>
                 <placeName type="main">Simmental</placeName>
                 <location>
                     <geo>46.55 7.4</geo>
@@ -4126,11 +4230,11 @@
                     <geo>35 38</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.49041_8.43694" n="Sünnigken, Sünnicken, Sunnicken, Sünyken">
+            <place xml:id="LOC_47.49041_8.43694" n="Sünnicken, Sunnicken, Sünyken, Sünnigken">
                 <placeName type="main">Sünnicken</placeName>
                 <placeName type="main">Sunnicken</placeName>
-                <placeName type="main">Sünyken</placeName>
                 <placeName type="main">Sünnigken</placeName>
+                <placeName type="main">Sünyken</placeName>
                 <location>
                     <geo>47.49041 8.43694</geo>
                 </location>
@@ -4141,7 +4245,7 @@
                     <geo>47.66515 8.6179</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.2751_8.82212" n="Tafelthen, Tafflatten, Taffelten">
+            <place xml:id="LOC_47.2751_8.82212" n="Tafflatten, Taffelten, Tafelthen">
                 <placeName type="main">Tafflatten</placeName>
                 <placeName type="main">Taffelten</placeName>
                 <placeName type="main">Tafelthen</placeName>
@@ -4161,7 +4265,7 @@
                     <geo>47.29175 8.56351</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.28749_8.55909" n="Dallwyl, Tallwyl">
+            <place xml:id="LOC_47.28749_8.55909" n="Tallwyl, Dallwyl">
                 <placeName type="main">Tallwyl</placeName>
                 <placeName type="main">Dallwyl</placeName>
                 <location>
@@ -4188,7 +4292,7 @@
                     <geo>47.26898 8.85024</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.29449_8.75548" n="Tägernau, Tegernow, Tägernauw">
+            <place xml:id="LOC_47.29449_8.75548" n="Tägernau, Tägernauw, Tegernow">
                 <placeName type="main">Tegernow</placeName>
                 <placeName type="main">Tägernau</placeName>
                 <placeName type="main">Tägernauw</placeName>
@@ -4227,11 +4331,11 @@
                     <geo>46.74658 7.62217</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.5562_9.07686" n="Thurgau, Thurgaus, Thurgoͤw, Turgöw, Turgow, Thurgöw, Turgouw, Turgoüw, Turgeüw, Turgeuw, Thurgöüw, Turgöüw">
-                <placeName type="main">Thurgöüw</placeName>
+            <place xml:id="LOC_47.5562_9.07686" n="Thurgau, Thurgöüw, Turgöw, Turgow, Turgeüw, Turgeuw, Turgouw, Turgöüw, Thurgöw, Thurgoͤw, Thurgaus, Turgoüw">
+                <placeName type="main">Thurgaus</placeName>
                 <placeName type="main">Turgeüw</placeName>
                 <placeName type="main">Turgow</placeName>
-                <placeName type="main">Thurgaus</placeName>
+                <placeName type="main">Thurgöüw</placeName>
                 <placeName type="main">Thurgau</placeName>
                 <placeName type="main">Turgöüw</placeName>
                 <placeName type="main">Thurgoͤw</placeName>
@@ -4263,7 +4367,7 @@
                     <geo>47.321842 8.629159</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.30614_8.96505" n="Toessstok, Tös Stok, Toeß Stok, Toes Stok, Toesstok">
+            <place xml:id="LOC_47.30614_8.96505" n="Toessstok, Toesstok, Tös Stok, Toeß Stok, Toes Stok">
                 <placeName type="main">Toes Stok</placeName>
                 <placeName type="main">Toessstok</placeName>
                 <placeName type="main">Toeß Stok</placeName>
@@ -4285,7 +4389,7 @@
                     <geo>47.57822 8.7512</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.5519_8.55398" n="Toß, Töß, Toess, Tösß">
+            <place xml:id="LOC_47.5519_8.55398" n="Tösß, Toess, Töß, Toß">
                 <placeName type="main">Toß</placeName>
                 <placeName type="main">Tösß</placeName>
                 <placeName type="main">Toess</placeName>
@@ -4369,14 +4473,14 @@
                     <geo>47.564813 8.544516</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.3002_8.70408" n="Túffental, Tûffental">
+            <place xml:id="LOC_47.3002_8.70408" n="Tûffental, Túffental">
                 <placeName type="main">Tûffental</placeName>
                 <placeName type="main">Túffental</placeName>
                 <location>
                     <geo>47.3002 8.70408</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.27572_8.85378" n="Dürnten, Du̍nroten, Dùrnten, Tùnnrothen, Du̍rnten, Tûnnroten, Türten, Türnten, Tünrati">
+            <place xml:id="LOC_47.27572_8.85378" n="Dürnten, Tûnnroten, Türnten, Türten, Du̍rnten, Tùnnrothen, Tünrati, Dùrnten, Du̍nroten">
                 <placeName type="main">Tûnnroten</placeName>
                 <placeName type="main">Türnten</placeName>
                 <placeName type="main">Dùrnten</placeName>
@@ -4396,7 +4500,7 @@
                     <geo>50.91667 11</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.2367_8.7573" n="Uerikon, Üriken, Ûrikon">
+            <place xml:id="LOC_47.2367_8.7573" n="Uerikon, Ûrikon, Üriken">
                 <placeName type="main">Uerikon</placeName>
                 <placeName type="main">Üriken</placeName>
                 <placeName type="main">Ûrikon</placeName>
@@ -4404,10 +4508,13 @@
                     <geo>47.2367 8.7573</geo>
                 </location>
             </place>
+            <place xml:id="QZH_109_5" n="Uff Dorff">
+                <placeName type="main">Uff Dorff</placeName>
+            </place>
             <place xml:id="QZH_056_36" n="Uff Dorff">
                 <placeName type="main">Uff Dorff</placeName>
             </place>
-            <place xml:id="LOC_47.67074_8.63542" n="Uhwiesen, Ůwißen, Uewißenn">
+            <place xml:id="LOC_47.67074_8.63542" n="Uhwiesen, Uewißenn, Ůwißen">
                 <placeName type="main">Uhwiesen</placeName>
                 <placeName type="main">Ůwißen</placeName>
                 <placeName type="main">Uewißenn</placeName>
@@ -4421,7 +4528,7 @@
                     <geo>48.39838 9.99159</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.35385_8.38375" n="Oberbergken, Niderbercken, Niderbergken, Underbercken, Niderbergkhen, Niderberckhen">
+            <place xml:id="LOC_47.35385_8.38375" n="Niderbergken, Niderbergkhen, Niderberckhen, Underbercken, Oberbergken, Niderbercken">
                 <placeName type="main">Underbercken</placeName>
                 <placeName type="main">Oberbergken</placeName>
                 <placeName type="main">Niderbergkhen</placeName>
@@ -4438,15 +4545,6 @@
             <place xml:id="QZH_050_27" n="Underholtz">
                 <placeName type="main">Underholtz</placeName>
             </place>
-            <place xml:id="LOC_47.64002_8.77932" n="Stammheim, Understamheym, Stamheym, Stamheim">
-                <placeName type="main">Understamheym</placeName>
-                <placeName type="main">Stammheim</placeName>
-                <placeName type="main">Stamheim</placeName>
-                <placeName type="main">Stamheym</placeName>
-                <location>
-                    <geo>47.64002 8.77932</geo>
-                </location>
-            </place>
             <place xml:id="LOC_46.92739_8.41028" n="Nidwalden, Underwalden, Unnderwalden">
                 <placeName type="main">Underwalden</placeName>
                 <placeName type="main">Unnderwalden</placeName>
@@ -4455,7 +4553,7 @@
                     <geo>46.92739 8.41028</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47_20" n="Ungarn, Ungern, Ungrischen, Hungern">
+            <place xml:id="LOC_47_20" n="Ungarn, Hungern, Ungern, Ungrischen">
                 <placeName type="main">Ungrischen</placeName>
                 <placeName type="main">Ungarn</placeName>
                 <placeName type="main">Ungern</placeName>
@@ -4471,7 +4569,7 @@
                     <geo>47.30954 8.87055</geo>
                 </location>
             </place>
-            <place xml:id="LOC_46.7847_8.64175" n="Uri, Urj, Ure">
+            <place xml:id="LOC_46.7847_8.64175" n="Ure, Uri, Urj">
                 <placeName type="main">Ure</placeName>
                 <placeName type="main">Uri</placeName>
                 <placeName type="main">Urj</placeName>
@@ -4576,13 +4674,6 @@
                     <geo>46.18333 9.91667</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.25559_8.85806" n="Ferrich, Verach">
-                <placeName type="main">Verach</placeName>
-                <placeName type="main">Ferrich</placeName>
-                <location>
-                    <geo>47.25559 8.85806</geo>
-                </location>
-            </place>
             <place xml:id="LOC_46.28382_6.16214" n="Versoy">
                 <placeName type="main">Versoy</placeName>
                 <location>
@@ -4592,26 +4683,26 @@
             <place xml:id="QZH_044_5" n="Vischbach">
                 <placeName type="main">Vischbach</placeName>
             </place>
-            <place xml:id="LOC_47.33663_8.94127" n="Vischental, Fischenthal, Fischental, Vischentaal, Vischenthal, Vischennthall, Fischendal, Fyschenthall, Vischenthalt, Vischenthall, Vischtenthal">
-                <placeName type="main">Vischenthalt</placeName>
-                <placeName type="main">Fischendal</placeName>
+            <place xml:id="LOC_47.33663_8.94127" n="Vischental, Vischenthalt, Vischenthal, Vischtenthal, Fischenthal, Fyschenthall, Vischenthall, Fischental, Fischendal, Vischentaal, Vischennthall">
                 <placeName type="main">Vischennthall</placeName>
+                <placeName type="main">Fischendal</placeName>
                 <placeName type="main">Fischental</placeName>
+                <placeName type="main">Vischenthalt</placeName>
                 <placeName type="main">Fyschenthall</placeName>
                 <placeName type="main">Vischenthal</placeName>
                 <placeName type="main">Vischental</placeName>
                 <placeName type="main">Vischenthall</placeName>
-                <placeName type="main">Vischtenthal</placeName>
                 <placeName type="main">Fischenthal</placeName>
+                <placeName type="main">Vischtenthal</placeName>
                 <placeName type="main">Vischentaal</placeName>
                 <location>
                     <geo>47.33663 8.94127</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.39259_8.68949" n="Volkentschwyl, Volcketschwyl, Volgketschwyl, Volketschwyl">
+            <place xml:id="LOC_47.39259_8.68949" n="Volcketschwyl, Volgketschwyl, Volketschwyl, Volkentschwyl">
                 <placeName type="main">Volketschwyl</placeName>
-                <placeName type="main">Volcketschwyl</placeName>
                 <placeName type="main">Volkentschwyl</placeName>
+                <placeName type="main">Volcketschwyl</placeName>
                 <placeName type="main">Volgketschwyl</placeName>
                 <location>
                     <geo>47.39259 8.68949</geo>
@@ -4644,14 +4735,14 @@
                     <geo>47.23245 8.8869</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.541302_8.404992" n="Waldhusen, Waldhußen">
+            <place xml:id="LOC_47.541302_8.404992" n="Waldhußen, Waldhusen">
                 <placeName type="main">Waldhußen</placeName>
                 <placeName type="main">Waldhusen</placeName>
                 <location>
                     <geo>47.541302 8.404992</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.28706_8.92092" n="Wald, Walds, Walld">
+            <place xml:id="LOC_47.28706_8.92092" n="Wald, Walld, Walds">
                 <placeName type="main">Walds</placeName>
                 <placeName type="main">Wald</placeName>
                 <placeName type="main">Walld</placeName>
@@ -4659,7 +4750,7 @@
                     <geo>47.28706 8.92092</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.62329_8.21674" n="Thüngen, Tuͤngen, Waldshůtt">
+            <place xml:id="LOC_47.62329_8.21674" n="Waldshůtt, Thüngen, Tuͤngen">
                 <placeName type="main">Waldshůtt</placeName>
                 <placeName type="main">Tuͤngen</placeName>
                 <placeName type="main">Thüngen</placeName>
@@ -4667,7 +4758,7 @@
                     <geo>47.62329 8.21674</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.23819_8.36609" n="Wallenwyl, Walleschwyl">
+            <place xml:id="LOC_47.23819_8.36609" n="Walleschwyl, Wallenwyl">
                 <placeName type="main">Wallenwyl</placeName>
                 <placeName type="main">Walleschwyl</placeName>
                 <location>
@@ -4692,16 +4783,14 @@
             <place xml:id="QZH_044_16" n="Wandfluo">
                 <placeName type="main">Wandfluo</placeName>
             </place>
-            <place xml:id="LOC_47.41182_8.64516" n="Wangen">
+            <place xml:id="LOC_47.41182_8.64516" n="Wangen, Wanngen">
+                <placeName type="main">Wanngen</placeName>
                 <placeName type="main">Wangen</placeName>
                 <location>
                     <geo>47.41182 8.64516</geo>
                 </location>
             </place>
-            <place xml:id="LOC_LOC_47.41182_8.64516" n="Wanngen">
-                <placeName type="main">Wanngen</placeName>
-            </place>
-            <place xml:id="LOC_47.19453_8.88974" n="Wanngen, Wangen">
+            <place xml:id="LOC_47.19453_8.88974" n="Wangen, Wanngen">
                 <placeName type="main">Wanngen</placeName>
                 <placeName type="main">Wangen</placeName>
                 <location>
@@ -4721,7 +4810,7 @@
                     <geo>47.44373 8.4817</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.36212_8.70093" n="Werrikon, Wericken, Waͤrikon">
+            <place xml:id="LOC_47.36212_8.70093" n="Werrikon, Waͤrikon, Wericken">
                 <placeName type="main">Waͤrikon</placeName>
                 <placeName type="main">Werrikon</placeName>
                 <placeName type="main">Wericken</placeName>
@@ -4732,15 +4821,15 @@
             <place xml:id="QZH_054_31" n="Wechsel">
                 <placeName type="main">Wechsel</placeName>
             </place>
-            <place xml:id="LOC_47.22493_8.65207" n="Wädenswil, Wedischwyl, Wättischweyl, Wedischwil, Wädischwyl, berg, Wedeschwil, Wedenschweil, Wedeschwyl, Wadischwyl, Wedeschwyler, Wadeschwyl, Waͤdischwyl, Wedjschwil, Wädeschwyl, Waͤdeschwyl, Berg, Wädyschwil">
+            <place xml:id="LOC_47.22493_8.65207" n="Wädenswil, Wedischwyl, Wedeschwyl, berg, Wädischwyl, Wadischwyl, Wädeschwyl, Waͤdischwyl, Wadeschwyl, Wedeschwil, Wedenschweil, Wedischwil, Wättischweyl, Wädyschwil, Waͤdeschwyl, Berg, Wedeschwyler, Wedjschwil">
                 <placeName type="main">Wedeschwyl</placeName>
                 <placeName type="main">Berg</placeName>
                 <placeName type="main">Wadischwyl</placeName>
                 <placeName type="main">Waͤdischwyl</placeName>
                 <placeName type="main">Wädeschwyl</placeName>
                 <placeName type="main">Waͤdeschwyl</placeName>
-                <placeName type="main">Wädischwyl</placeName>
                 <placeName type="main">Wedischwil</placeName>
+                <placeName type="main">Wädischwyl</placeName>
                 <placeName type="main">Wedenschweil</placeName>
                 <placeName type="main">Wedeschwil</placeName>
                 <placeName type="main">Wädyschwil</placeName>
@@ -4761,19 +4850,19 @@
                     <geo>47.28576 8.8392</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.42008_8.43033" n="Wyningen, Weiningen, Winingenn, Winingen, Wynnigen, Wyningenn, Wynigen">
+            <place xml:id="LOC_47.42008_8.43033" n="Winingenn, Wynnigen, Wynigen, Winingen, Wyningenn, Weiningen, Wyningen">
                 <placeName type="main">Weiningen</placeName>
                 <placeName type="main">Wynnigen</placeName>
                 <placeName type="main">Wynigen</placeName>
-                <placeName type="main">Wyningenn</placeName>
                 <placeName type="main">Wyningen</placeName>
+                <placeName type="main">Wyningenn</placeName>
                 <placeName type="main">Winingen</placeName>
                 <placeName type="main">Winingenn</placeName>
                 <location>
                     <geo>47.42008 8.43033</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.57599_8.94028" n="Wellhußen, Welhusen, Welhußen">
+            <place xml:id="LOC_47.57599_8.94028" n="Wellhußen, Welhußen, Welhusen">
                 <placeName type="main">Welhußen</placeName>
                 <placeName type="main">Welhusen</placeName>
                 <placeName type="main">Wellhußen</placeName>
@@ -4781,7 +4870,7 @@
                     <geo>47.57599 8.94028</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.368744_8.542639" n="Wellenberg, Wellennberg, Welenberg, Wellenbärg">
+            <place xml:id="LOC_47.368744_8.542639" n="Wellenberg, Welenberg, Wellenbärg, Wellennberg">
                 <placeName type="main">Wellenbärg</placeName>
                 <placeName type="main">Welenberg</placeName>
                 <placeName type="main">Wellenberg</placeName>
@@ -4803,7 +4892,7 @@
                     <geo>47.50885 8.40591</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.5029_8.37505" n="Weningen, Waͤningen, Niderweningenn, Niderwäningen, Niderweningen, Niderwenigen">
+            <place xml:id="LOC_47.5029_8.37505" n="Waͤningen, Niderweningen, Weningen, Niderwäningen, Niderweningenn, Niderwenigen">
                 <placeName type="main">Weningen</placeName>
                 <placeName type="main">Niderwenigen</placeName>
                 <placeName type="main">Waͤningen</placeName>
@@ -4827,10 +4916,10 @@
                     <geo>47.4668 8.34121</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.33727_8.46993" n="Wetteschweil, Wetzwyl, Wetteschwyl, Wettischwyl">
+            <place xml:id="LOC_47.33727_8.46993" n="Wetzwyl, Wettischwyl, Wetteschweil, Wetteschwyl">
                 <placeName type="main">Wettischwyl</placeName>
-                <placeName type="main">Wetzwyl</placeName>
                 <placeName type="main">Wetteschweil</placeName>
+                <placeName type="main">Wetzwyl</placeName>
                 <placeName type="main">Wetteschwyl</placeName>
                 <location>
                     <geo>47.33727 8.46993</geo>
@@ -4842,7 +4931,7 @@
                     <geo>47.34152 8.47149</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.32434_8.80465" n="Wetzikon, Wetzicken, Wetzikummer, Wetzikoner, Wetzikommer, Wetzigken">
+            <place xml:id="LOC_47.32434_8.80465" n="Wetzikommer, Wetzicken, Wetzigken, Wetzikummer, Wetzikon, Wetzikoner">
                 <placeName type="main">Wetzikon</placeName>
                 <placeName type="main">Wetzigken</placeName>
                 <placeName type="main">Wetzicken</placeName>
@@ -4916,7 +5005,7 @@
                     <geo>47.45652 8.69428</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.49675_8.73417" n="Winterthur, Wintherdur, Wintterthur, Winthertur, Wintherdurer, Winterthurer">
+            <place xml:id="LOC_47.49675_8.73417" n="Winterthur, Winterthurer, Wintherdur, Wintherdurer, Wintterthur, Winthertur">
                 <placeName type="main">Winthertur</placeName>
                 <placeName type="main">Wintherdur</placeName>
                 <placeName type="main">Winterthur</placeName>
@@ -4927,7 +5016,7 @@
                     <geo>47.49675 8.73417</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.39503_8.52529" n="Wipkingen, Wipchingenn, Wipkhinngen, Wiphkhinngen">
+            <place xml:id="LOC_47.39503_8.52529" n="Wipkingen, Wiphkhinngen, Wipkhinngen, Wipchingenn">
                 <placeName type="main">Wiphkhinngen</placeName>
                 <placeName type="main">Wipchingenn</placeName>
                 <placeName type="main">Wipkingen</placeName>
@@ -4936,10 +5025,13 @@
                     <geo>47.39503 8.52529</geo>
                 </location>
             </place>
-            <place xml:id="GND_118635514" n="Wirtenberg">
+            <place xml:id="LOC_48.50000_9.00000" n="Wirtenberg">
                 <placeName type="main">Wirtenberg</placeName>
+                <location>
+                    <geo>48.50000 9.00000</geo>
+                </location>
             </place>
-            <place xml:id="LOC_47.55367_8.36666" n="Wißlicken, Wißligken">
+            <place xml:id="LOC_47.55367_8.36666" n="Wißligken, Wißlicken">
                 <placeName type="main">Wißlicken</placeName>
                 <placeName type="main">Wißligken</placeName>
                 <location>
@@ -4988,7 +5080,7 @@
                     <geo>49.66306 8.33583</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.55612_8.43971" n="Wiach, Wyach">
+            <place xml:id="LOC_47.55612_8.43971" n="Wyach, Wiach">
                 <placeName type="main">Wyach</placeName>
                 <placeName type="main">Wiach</placeName>
                 <location>
@@ -5026,7 +5118,7 @@
                     <geo>47.30327 8.51918</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.52726_8.79806" n="Wysendangen, Wißendangen, Wyssendangen">
+            <place xml:id="LOC_47.52726_8.79806" n="Wißendangen, Wysendangen, Wyssendangen">
                 <placeName type="main">Wysendangen</placeName>
                 <placeName type="main">Wißendangen</placeName>
                 <placeName type="main">Wyssendangen</placeName>
@@ -5056,7 +5148,7 @@
                     <geo>47.08688 8.90547</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.51036_8.68333" n="Wülflingen, Wülfflingen, Würenlhos, Wüllfflingen, Wülfflingenn">
+            <place xml:id="LOC_47.51036_8.68333" n="Wülflingen, Wülfflingen, Würenlhos, Wülfflingenn, Wüllfflingen">
                 <placeName type="main">Wüllfflingen</placeName>
                 <placeName type="main">Wülfflingenn</placeName>
                 <placeName type="main">Wülfflingen</placeName>
@@ -5064,15 +5156,6 @@
                 <placeName type="main">Würenlhos</placeName>
                 <location>
                     <geo>47.51036 8.68333</geo>
-                </location>
-            </place>
-            <place xml:id="LOC_47.28125_8.77341" n="Itzikon, Ytzicken, Intzikon, Yzikon">
-                <placeName type="main">Yzikon</placeName>
-                <placeName type="main">Intzikon</placeName>
-                <placeName type="main">Ytzicken</placeName>
-                <placeName type="main">Itzikon</placeName>
-                <location>
-                    <geo>47.28125 8.77341</geo>
                 </location>
             </place>
             <place xml:id="LOC_45.81444_15.97798" n="Zagreb, Zagrabensis">
@@ -5092,12 +5175,12 @@
                     <geo>31.75 35</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.36667_8.55" n="Zürich, Zu̍rich, Zûrich, Zûricher, Zürichs, Zurich, Zúrich, Zürrich, Zürcher, Zürcher Herrschaftsgebiet, Zùrich, Thuricensis, Zirch, Zürych, Zürch, Zurych, Tiguri, -Zürrich">
+            <place xml:id="LOC_47.36667_8.55" n="Zürich, -Zürrich, Zu̍rich, Tiguri, Thuricensis, Zürichs, Zurich, Zúrich, Zûrich, Zùrich, Zürcher Herrschaftsgebiet, Zürch, Zürcher, Zürych, Zurych, Zürrich, Zûricher, Zirch">
                 <placeName type="main">Zirch</placeName>
                 <placeName type="main">Zùrich</placeName>
                 <placeName type="main">Zürych</placeName>
-                <placeName type="main">Thuricensis</placeName>
                 <placeName type="main">Zûrich</placeName>
+                <placeName type="main">Thuricensis</placeName>
                 <placeName type="main">Zu̍rich</placeName>
                 <placeName type="main">Zürcher</placeName>
                 <placeName type="main">Zurich</placeName>
@@ -5122,7 +5205,7 @@
                     <geo>47.28885 7.96329</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.34326_8.5947" n="Zollicken, Zollikon, Zolicken, Zoligken">
+            <place xml:id="LOC_47.34326_8.5947" n="Zollicken, Zolicken, Zoligken, Zollikon">
                 <placeName type="main">Zollicken</placeName>
                 <placeName type="main">Zollikon</placeName>
                 <placeName type="main">Zolicken</placeName>
@@ -5137,7 +5220,7 @@
                     <geo>47.17242 8.51745</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.15886_8.53866" n="Zuger piett, Zugerbiet">
+            <place xml:id="LOC_47.15886_8.53866" n="Zugerbiet, Zuger piett">
                 <placeName type="main">Zugerbiet</placeName>
                 <placeName type="main">Zuger piett</placeName>
                 <location>
@@ -5157,10 +5240,10 @@
                     <geo>47.58764 8.29365</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.23129_8.70336" n="Zûrichse, Zu̍richse, Zürichsee">
+            <place xml:id="LOC_47.23129_8.70336" n="Zürichsee, Zu̍richse, Zûrichse">
                 <placeName type="main">Zu̍richse</placeName>
-                <placeName type="main">Zürichsee</placeName>
                 <placeName type="main">Zûrichse</placeName>
+                <placeName type="main">Zürichsee</placeName>
                 <location>
                     <geo>47.23129 8.70336</geo>
                 </location>
@@ -5168,7 +5251,7 @@
             <place xml:id="QZH_016_18" n="Zwacken">
                 <placeName type="main">Zwacken</placeName>
             </place>
-            <place xml:id="LOC_47.28833_8.43124" n="Zwillicken, Zwillickon, Zwilicken, Zwilligken, Zwilligkon, Zwelligken">
+            <place xml:id="LOC_47.28833_8.43124" n="Zwillickon, Zwilligkon, Zwillicken, Zwilligken, Zwilicken, Zwelligken">
                 <placeName type="main">Zwelligken</placeName>
                 <placeName type="main">Zwillicken</placeName>
                 <placeName type="main">Zwilicken</placeName>
@@ -5177,6 +5260,12 @@
                 <placeName type="main">Zwilligkon</placeName>
                 <location>
                     <geo>47.28833 8.43124</geo>
+                </location>
+            </place>
+            <place xml:id="LOC_46.55539_7.37302" n="Zweysimmen">
+                <placeName type="main">Zweysimmen</placeName>
+                <location>
+                    <geo>46.55539 7.37302</geo>
                 </location>
             </place>
             <place xml:id="Zürich, Haus zum Zweifelstrick" n="Zwifelstrik">
@@ -5188,7 +5277,7 @@
                     <geo>47.38323 8.67608</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.33634_8.83327" n="Zürcher Oberland, Oberland">
+            <place xml:id="LOC_47.33634_8.83327" n="Oberland, Zürcher Oberland">
                 <placeName type="main">Zürcher Oberland</placeName>
                 <placeName type="main">Oberland</placeName>
                 <location>
@@ -5208,19 +5297,19 @@
                     <geo>47.38572 8.56687</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.28333_8.75" n="Grüningen, Gruͤningen, Gruͤnigen, Grüningens, Gruenigen, Grueningen, Grüningen, Grüeningen, Grüeninger, Gru̍ningen, Grueniger, Gru̍eningen, Grünigen, Grü[nin]gen, Gruningen, Gruͤninger, Grünningenn, Grüninngen, Gruͤnignen, ampt, Gröninger">
+            <place xml:id="LOC_47.28333_8.75" n="Grüningen, Gruͤningen, Grüeningen, Gru̍eningen, Grueningen, Gruͤnigen, Grueniger, Gröninger, ampt, Grünigen, Gruningen, Grü[nin]gen, Gruͤnignen, Gruͤninger, Gru̍ningen, Gruenigen, Grüeninger, Grüningen, Grüninngen, Grüningens, Grünningenn">
                 <placeName type="main">ampt</placeName>
                 <placeName type="main">Gruͤningen</placeName>
                 <placeName type="main">Grü[nin]gen</placeName>
                 <placeName type="main">Gröninger</placeName>
                 <placeName type="main">Gruͤninger</placeName>
                 <placeName type="main">Grünningenn</placeName>
-                <placeName type="main">Gruͤnignen</placeName>
-                <placeName type="main">Gru̍ningen</placeName>
                 <placeName type="main">Gruenigen</placeName>
+                <placeName type="main">Gru̍ningen</placeName>
+                <placeName type="main">Gruͤnignen</placeName>
                 <placeName type="main">Gruningen</placeName>
+                <placeName type="main">Grüningen</placeName>
                 <placeName type="main">Grueniger</placeName>
-                <placeName type="main">Grüningen</placeName>
                 <placeName type="main">Grüeninger</placeName>
                 <placeName type="main">Grueningen</placeName>
                 <placeName type="main">Grüeningen</placeName>
@@ -5234,19 +5323,19 @@
                     <geo>47.28333 8.75</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.502561593977106_8.499244491889575" n="Nüw Ampt, Nüwenampt, ampt, Nüwen Ampt, Nüwenambt, Neuamt, Nüwampt">
+            <place xml:id="LOC_47.502561593977106_8.499244491889575" n="Nüwampt, Nüwenampt, ampt, Nüwen Ampt, Neuamt, Nüw Ampt, Nüwenambt">
                 <placeName type="main">ampt</placeName>
                 <placeName type="main">Nüwenambt</placeName>
-                <placeName type="main">Neuamt</placeName>
                 <placeName type="main">Nüw Ampt</placeName>
+                <placeName type="main">Neuamt</placeName>
                 <placeName type="main">Nüwen Ampt</placeName>
-                <placeName type="main">Nüwampt</placeName>
                 <placeName type="main">Nüwenampt</placeName>
+                <placeName type="main">Nüwampt</placeName>
                 <location>
                     <geo>47.502561593977106 8.499244491889575</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.38878_8.04826" n="Aarau, Arauw, Arau, Arouw, arouwischen, Arow">
+            <place xml:id="LOC_47.38878_8.04826" n="Aarau, Arow, Arau, Arauw, Arouw, arouwischen">
                 <placeName type="main">arouwischen</placeName>
                 <placeName type="main">Aarau</placeName>
                 <placeName type="main">Arouw</placeName>
@@ -5264,7 +5353,7 @@
                     <geo>47.24847 8.5877</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.3953_8.53721" n="huß zu sannt Sebastian ann der Unndern straß, huß zů sannt Sebastian, Unnderenstraß, Unnderstraßen, huß zů sanct Sebstian, Sebastian">
+            <place xml:id="LOC_47.3953_8.53721" n="Sebastian, huß zu sannt Sebastian ann der Unndern straß, huß zů sannt Sebastian, Unnderenstraß, Unnderstraßen, huß zů sanct Sebstian">
                 <placeName type="main">huß zu sannt Sebastian ann der Unndern straß</placeName>
                 <placeName type="main">huß zů sannt Sebastian</placeName>
                 <placeName type="main">Sebastian</placeName>
@@ -5275,14 +5364,20 @@
                     <geo>47.3953 8.53721</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.3711_8.54083" n="Peter, kilchen">
+            <place xml:id="LOC_47.29034_8.48728" n="im Scheller">
+                <placeName type="main">im Scheller</placeName>
+                <location>
+                    <geo>47.29034 8.48728</geo>
+                </location>
+            </place>
+            <place xml:id="LOC_47.3711_8.54083" n="kilchen, Peter">
                 <placeName type="main">kilchen</placeName>
                 <placeName type="main">Peter</placeName>
                 <location>
                     <geo>47.3711 8.54083</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.50849_8.59755" n="Embrach, Emrach, kilchöri">
+            <place xml:id="LOC_47.50849_8.59755" n="Embrach, kilchöri, Emrach">
                 <placeName type="main">kilchöri</placeName>
                 <placeName type="main">Embrach</placeName>
                 <placeName type="main">Emrach</placeName>
@@ -5290,31 +5385,18 @@
                     <geo>47.50849 8.59755</geo>
                 </location>
             </place>
-            <place xml:id="Zürich, Ketzerturm" n="Kätzerthurn, kätzerthurn">
+            <place xml:id="Zürich, Ketzerturm" n="kätzerthurn, Kätzerthurn">
                 <placeName type="main">kätzerthurn</placeName>
                 <placeName type="main">Kätzerthurn</placeName>
             </place>
-            <place xml:id="Mähren" n="land">
-                <placeName type="main">land</placeName>
-                <placeName type="main"/>
-            </place>
-            <place xml:id="LOC_47.21993_8.57012" n="Weßenmadt, Weßenmat, Weßenmatt, Wessenmatt, matt">
+            <place xml:id="LOC_47.21993_8.57012" n="Wessenmatt, Weßenmat, Weßenmatt, matt, Weßenmadt">
                 <placeName type="main">matt</placeName>
                 <placeName type="main">Weßenmat</placeName>
                 <placeName type="main">Wessenmatt</placeName>
-                <placeName type="main">Weßenmatt</placeName>
                 <placeName type="main">Weßenmadt</placeName>
+                <placeName type="main">Weßenmatt</placeName>
                 <location>
                     <geo>47.21993 8.57012</geo>
-                </location>
-            </place>
-            <place xml:id="LOC_47.37161_8.54501" n="Rathaus Zürich, Rathuß, rahthus, rathhus">
-                <placeName type="main">rahthus</placeName>
-                <placeName type="main">Rathuß</placeName>
-                <placeName type="main">Rathaus Zürich</placeName>
-                <placeName type="main">rathhus</placeName>
-                <location>
-                    <geo>47.37161 8.54501</geo>
                 </location>
             </place>
             <place xml:id="Zürich, Chorherrenstube" n="stuben">
@@ -5327,7 +5409,7 @@
                     <geo>47.44725 8.36373</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.51663_8.56592" n="Äschenmoß, Eschenmoß">
+            <place xml:id="LOC_47.51663_8.56592" n="Eschenmoß, Äschenmoß">
                 <placeName type="main">Äschenmoß</placeName>
                 <placeName type="main">Eschenmoß</placeName>
                 <location>
@@ -5341,7 +5423,7 @@
                     <geo>48.28639 9.80315</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.40823_8.54258" n="Örligken, Örliken">
+            <place xml:id="LOC_47.40823_8.54258" n="Örliken, Örligken">
                 <placeName type="main">Örligken</placeName>
                 <placeName type="main">Örliken</placeName>
                 <location>
@@ -5354,7 +5436,7 @@
                     <geo>47.62492 8.67585</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.374444_8.541111" n="Oetenbach, Ötenbach, Öttenbach">
+            <place xml:id="LOC_47.374444_8.541111" n="Oetenbach, Öttenbach, Ötenbach">
                 <placeName type="main">Öttenbach</placeName>
                 <placeName type="main">Oetenbach</placeName>
                 <placeName type="main">Ötenbach</placeName>
@@ -5376,7 +5458,7 @@
                     <geo>47.32547 8.68413</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.2703_8.68171" n="Uetikon am See, Üetikon, Uetikon">
+            <place xml:id="LOC_47.2703_8.68171" n="Uetikon am See, Uetikon, Üetikon">
                 <placeName type="main">Üetikon</placeName>
                 <placeName type="main">Uetikon am See</placeName>
                 <placeName type="main">Uetikon</placeName>
@@ -5384,7 +5466,7 @@
                     <geo>47.2703 8.68171</geo>
                 </location>
             </place>
-            <place xml:id="LOC_47.2215_8.49812" n="Ürtzliken, Ürtzlicken, Ürtzligken, Urtzlicken, Urtzligken">
+            <place xml:id="LOC_47.2215_8.49812" n="Ürtzliken, Ürtzlicken, Ürtzligken, Urtzligken, Urtzlicken">
                 <placeName type="main">Ürtzliken</placeName>
                 <placeName type="main">Ürtzlicken</placeName>
                 <placeName type="main">Urtzligken</placeName>
@@ -5402,218 +5484,6 @@
                 <location>
                     <geo>47.36702 8.45903</geo>
                 </location>
-            </place>
-            <place xml:id="Egg" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Lausanne" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Bäretswil" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Elgg" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Weiningen" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Knonau" n="Konouw">
-                <placeName type="main"/>
-                <placeName type="main">Konouw</placeName>
-            </place>
-            <place xml:id="Landikon" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Südtirol" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Stará Břeclav" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Hinwil, Niderhus" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Baden" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Hirzel, Mosacher" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Rakvice" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Wirzweil" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Wernborn" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Rickenbach bei Wil" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Horgenberg" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Rudolfstetten" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Hinwil, Orn" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Hirzel, Boden" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Reppischtal" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Berikon" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Alexovice" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Fischenthal" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Podivín" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Bremgarten" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Thurgau" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Dolní Kounice" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Kyburg" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Šakvice" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Nöschikon" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Lunkofen" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Bauma, Felmis" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Wülflingen" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Ottenbach" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Wald, Aa" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Baum, Felmis" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Affoltern am Albis" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Birmensdorf" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Zürich, Wellenberg" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Schöfflisdorf" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Dürnten" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Hustopeče" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Slavkov u Brna" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Wädenswil" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Grüningen" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Mailad" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Nové Mlýny" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Zürich, Neuentumr" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Ried" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Oberschwändi" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Dietikon" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Hinwil" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Schüpfen" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Regensberg" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Buchenegg" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Wald" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Lunkhofen" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Neftenbach" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Räterschen" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Jonen" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Zürich, Neuenturm" n="Nüwenthurn">
-                <placeName type="main"/>
-                <placeName type="main">Nüwenthurn</placeName>
-            </place>
-            <place xml:id="Olbramovice" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Rümlang" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Aesch" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Hadlikon" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Niedernweningen" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Hedingen" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Wetzikon" n="">
-                <placeName type="main"/>
-            </place>
-            <place xml:id="Urdorf" n="">
-                <placeName type="main"/>
             </place>
         </listPlace>
     </standOff>

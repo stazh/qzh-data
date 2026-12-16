@@ -32,7 +32,7 @@
    <sourceDesc>
     <msDesc>
      <msIdentifier>
-      <idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=4903814">StAZH A 61.5, Nr. 28</idno>
+      <idno source="https://archivkatalog.ji.zh.ch/detail.aspx?ID=4903814">StAZH A 61.5, Nr. 28</idno>
      </msIdentifier>
      <head>Verzeichnis der Armen und der Almosenkasse der Gemeinde Grüningen</head>
      <msContents>
@@ -59,7 +59,7 @@
   <encodingDesc>
    <editorialDecl>
     <p>
-     <ref target="https://www.ssrq-sds-fds.ch/wiki/Transkriptionsrichtlinien"/>
+     <ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
     </p>
    </editorialDecl>
   </encodingDesc>

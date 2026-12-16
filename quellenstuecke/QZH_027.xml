@@ -31,7 +31,7 @@
       <sourceDesc>
         <msDesc>
           <msIdentifier>
-            <idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=4709042">StAZH A 27.11.11, Nr. 5</idno>
+            <idno source="https://archivkatalog.ji.zh.ch/detail.aspx?ID=4709042">StAZH A 27.11.11, Nr. 5</idno>
           </msIdentifier>
           <head>Nachgang zu Peter Hotz und seiner Ehefrau wegen Schulden, Bettel und weiterer Vergehen</head>
           <msContents>
@@ -71,7 +71,7 @@
     <encodingDesc>
       <editorialDecl>
         <p>
-          <ref target="https://www.ssrq-sds-fds.ch/wiki/Transkriptionsrichtlinien"/>
+          <ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
         </p>
       </editorialDecl>
     </encodingDesc>
@@ -96,7 +96,7 @@
           <term ref="key000480">Urfehde</term>
           <term ref="key000058">Schulden</term>
           <term ref="key000480">Urfehde</term>
-          <term ref="key000078">Verhör</term>
+          <term ref="key000078">Zeugnis</term>
           <term ref="key000758">Wirtshaus</term>
         </keywords>
       </textClass>

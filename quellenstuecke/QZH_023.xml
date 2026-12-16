@@ -32,7 +32,7 @@
    <sourceDesc>
     <msDesc>
      <msIdentifier>
-      <idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=4902247">StAZH B III 172, S. 379-380</idno>
+      <idno source="https://archivkatalog.ji.zh.ch/detail.aspx?ID=4902247">StAZH B III 172, S. 379-380</idno>
      </msIdentifier>
      <head>Widerruf von Heinrich Widmer von Glattfelden wegen Gotteslästerung</head>
      <msContents>
@@ -59,7 +59,7 @@
   <encodingDesc>
    <editorialDecl>
     <p>
-     <ref target="https://www.ssrq-sds-fds.ch/wiki/Transkriptionsrichtlinien"/>
+     <ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
     </p>
    </editorialDecl>
   </encodingDesc>

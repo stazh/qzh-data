@@ -29,7 +29,7 @@
             <sourceDesc>
                 <msDesc>
                     <msIdentifier>
-                        <idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=435585"
+                        <idno source="https://archivkatalog.ji.zh.ch/detail.aspx?ID=435585"
                             >StAZH C IV 6.5, Nr. 51</idno>
                     </msIdentifier>
                     <head>Versetzung der Heimsteuer und Morgengabe von Elsbeth Keller auf eine Gült
@@ -79,7 +79,7 @@
         <encodingDesc>
             <editorialDecl>
                 <p>
-                    <ref target="https://www.ssrq-sds-fds.ch/wiki/Transkriptionsrichtlinien"/>
+                    <ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
                 </p>
             </editorialDecl>
         </encodingDesc>

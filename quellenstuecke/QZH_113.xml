@@ -29,7 +29,7 @@
             <sourceDesc>
                 <msDesc>
                     <msIdentifier>
-                        <idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?id=249971"
+                        <idno source="https://archivkatalog.ji.zh.ch/detail.aspx?id=249971"
                             >StAZH C I, Nr. 379</idno>
                     </msIdentifier>
                     <head>Verkommnis der acht eidgenössischen Orte Zürich, Bern, Luzern, Uri,
@@ -51,9 +51,9 @@
                             der Obrigkeit zu unternehmen, und die Orte verpflichten sich, wenn
                             Angehörige eines Ortes ungehorsam würden, der Obrigkeit zu helfen, sie
                             zum Gehorsam zu bringen (4-5). Die Bestimmungen des nach dem
-                            Sempacherkrieg vereinbarten Briefs vom Jahre 1393 (Sempacherbrief; <ref target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?id=356494">C I,
+                            Sempacherkrieg vereinbarten Briefs vom Jahre 1393 (Sempacherbrief; <ref target="https://archivkatalog.ji.zh.ch/detail.aspx?id=356494">C I,
                             Nr. 377</ref>) sowie der im Jahr 1370 abgeschlossenen Vereinbarung
-                            (Pfaffenbrief; <ref target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=346334">C I, Nr. 376</ref>) betreffend Priester und dergleichen werden
+                            (Pfaffenbrief; <ref target="https://archivkatalog.ji.zh.ch/detail.aspx?ID=346334">C I, Nr. 376</ref>) betreffend Priester und dergleichen werden
                             bestätigt (6-8) und zur Erläuterung beigefügt: Was in einem Krieg an Gut, Geld
                             oder Brandschätzen erobert wird, soll nach der Zahl der Leute, die jedes
                             Ort, Stadt oder Land dabei gehabt, der Personen nach gleich verteilt
@@ -134,7 +134,7 @@
         <encodingDesc>
             <editorialDecl>
                 <p>
-                    <ref target="https://www.ssrq-sds-fds.ch/wiki/Transkriptionsrichtlinien"/>
+                    <ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
                 </p>
             </editorialDecl>
         </encodingDesc>
@@ -159,7 +159,7 @@
                 burgermeister, die schultheissen, amman, raͤtte, burger, lanndtlütte und gemeinden
                 gemeinlich diser hienach gemeͣltten stetten und lenndern, namlich von <placeName
                     ref="LOC_47.36667_8.55">-Zürrich</placeName>, <placeName
-                    ref="_LOC_46.94809_7.44744">Bern</placeName>, <placeName
+                    ref="LOC_46.94809_7.44744">Bern</placeName>, <placeName
                     ref="LOC_47.05048_8.30635">Lutzern</placeName>, <placeName
                     ref="LOC_46.7847_8.64175">Ure</placeName>, <lb/><placeName
                     ref="LOC_47.02076_8.65414">Swytz</placeName>, <placeName
@@ -181,7 +181,7 @@
                 vereinbart und die zwüschent unns abgeredt, gelüttert und beslossen, wie hienach
                 volget und eigelich begriffen staut. <seg n="1">Des ersten, das unnder unns, den
                     vorgenanten acht ortten <placeName ref="LOC_47.36667_8.55">-Zürrich</placeName>,
-                        <placeName ref="_LOC_46.94809_7.44744">Bern</placeName>, <placeName
+                        <placeName ref="LOC_46.94809_7.44744">Bern</placeName>, <placeName
                         ref="LOC_47.05048_8.30635">Lutzern</placeName>, <placeName
                         ref="LOC_46.7847_8.64175">Ure</placeName>, <placeName
                         ref="LOC_47.02076_8.65414">Swytz</placeName>, <placeName
@@ -225,7 +225,7 @@
                     heimlich noch offennlich fürnemen noch thün sol one willen und erlouben siner
                     herren und obern, namlich <placeName ref="LOC_47.36667_8.55"
                         >-Zürrich</placeName> eins burgermeisters und der raͤtten, von <placeName
-                        ref="_LOC_46.94809_7.44744">Bern</placeName> des schultheissen und der
+                        ref="LOC_46.94809_7.44744">Bern</placeName> des schultheissen und der
                     raͤtten, von <lb/><placeName ref="LOC_47.05048_8.30635">Lutzern</placeName> eins
                     schultheissen, der raͤtten und hunndertten, von <placeName
                         ref="LOC_46.7847_8.64175">Ure</placeName>, <placeName
@@ -304,7 +304,7 @@
                     innhalt unversert gehaltten werden sol, getrüwlich und one alle geveͣrde. Und
                     <lb/>des alles zuͦ waͧrem, vestem und yemerwerendem urkund, so haben wir
                     obgenannten acht ortt <placeName ref="LOC_47.36667_8.55">-Zürrich</placeName>,
-                        <placeName ref="_LOC_46.94809_7.44744">Bern</placeName>, <placeName
+                        <placeName ref="LOC_46.94809_7.44744">Bern</placeName>, <placeName
                         ref="LOC_47.05048_8.30635">Lutzern</placeName>, <placeName
                         ref="LOC_46.7847_8.64175">Ure</placeName>, <placeName
                         ref="LOC_47.02076_8.65414">Swytz</placeName>, <placeName
@@ -326,7 +326,7 @@
                     den acht eidgenössischen Orten Zürich, Bern, Luzern, Uri, Schwyz, Unterwalden,
                     Zug und Glarus. Zusammen mit dem gleichzeitigen Bündnisvertrag mit Freiburg und
                     Solothurn (vgl. <ref
-                        target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?id=249972">StAZH C
+                        target="https://archivkatalog.ji.zh.ch/detail.aspx?id=249972">StAZH C
                         I 380</ref> ) beendete die Vereinbarung die innere Krise der 1470er Jahre.
                     Gegensätzliche Interessen der Städte- und Länderorte in der Eidgenossenschaft
                     hatten schon seit längerem zu Konflikten geführt, diese hatten sich aber im
@@ -340,7 +340,7 @@
                             target="https://qzh.sources-online.org/exist/apps/qzh/literaturverzeichnis.html"
                         >Stettler 2004</ref>, S. 298-300</bibl>).</p> 
                <p> Inhaltlich bestätigt das Stanser Verkommnis die Bestimmungen des Pfaffenbriefs
-                   (<ref target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=346334">C I, Nr. 376</ref>; 1370) und des Sempacherbriefs (<ref target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?id=356494">C I,
+                   (<ref target="https://archivkatalog.ji.zh.ch/detail.aspx?ID=346334">C I, Nr. 376</ref>; 1370) und des Sempacherbriefs (<ref target="https://archivkatalog.ji.zh.ch/detail.aspx?id=356494">C I,
                        Nr. 377</ref>; 1393), verurteilt <q> mutwillige Gewalt</q> und
                     verbietet Versammlungen, die nicht ordnungsgemäss einberufen wurden. Weiter
                     verpflichtet es die Orte zur gegenseitigen Hilfeleistung bei Ungehorsam von
@@ -378,8 +378,7 @@
                     die Exemplare in Schwyz und Glarus. Ein wahrscheinlich in Luzern tätiger, von
                     Leisibach als <q>Zürcher Schreiber</q> betitelter Schreiber fertigte das Zürcher
                     Exemplar. Als prominente Schreiber stechen die beiden berühmten Chronisten
-                    <persName ref="GND_100960154">Melchior Russ der Jüngere</persName> (unbesiegeltes Nidwaldner Exemplar) und <persName ref="GND_	
-                        118755005">Diebold
+                    <persName ref="GND_100960154">Melchior Russ der Jüngere</persName> (unbesiegeltes Nidwaldner Exemplar) und <persName ref="GND_118755005">Diebold
                     Schilling</persName> (Zuger Exemplar) hervor. Beide waren seit 1479 als Schreiber
                     beziehungsweise Schreibergehilfen in der Luzerner Kanzlei tätig. Schilling
                     selbst berichtet in seiner Chronik von seiner Beteiligung an der Tagsatzung von

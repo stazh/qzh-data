@@ -32,7 +32,7 @@
    <sourceDesc>
     <msDesc>
      <msIdentifier>
-      <idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=4902121">StAZH E I 10.4, Nr. 3.2</idno>
+      <idno source="https://archivkatalog.ji.zh.ch/detail.aspx?ID=4902121">StAZH E I 10.4, Nr. 3.2</idno>
      </msIdentifier>
      <head>Zeugenaussagen zu einem konfessionell besetzten Wirtshauskonflikt</head>
      <msContents>
@@ -57,7 +57,7 @@
   <encodingDesc>
    <editorialDecl>
     <p>
-     <ref target="https://www.ssrq-sds-fds.ch/wiki/Transkriptionsrichtlinien"/>
+     <ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
     </p>
    </editorialDecl>
   </encodingDesc>

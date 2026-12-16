@@ -29,7 +29,7 @@
 			<sourceDesc>
 				<msDesc>
 					<msIdentifier>
-						<idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=5125029"
+						<idno source="https://archivkatalog.ji.zh.ch/detail.aspx?ID=5125029"
 							>StAZH A 124.1, Nr. 25</idno>
 					</msIdentifier>
 					<head>Durch Hans Hagnauer, Vogt von Grüningen, eingenommene Kundschaften (Zeugenaussagen) zum Umgang mit Hinterlassenschaften von hingerichteten Personen in der Herrschaft Grüningen
@@ -59,7 +59,7 @@
 		<encodingDesc>
 			<editorialDecl>
 				<p>
-					<ref target="https://www.ssrq-sds-fds.ch/wiki/Transkriptionsrichtlinien"/>
+					<ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
 				</p>
 			</editorialDecl>
 		</encodingDesc>

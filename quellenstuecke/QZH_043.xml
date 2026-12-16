@@ -31,7 +31,7 @@
             <sourceDesc>
                 <msDesc>
                     <msIdentifier>
-                        <idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=279728">StAZH C IV 1.5.3 a, Nr. 1</idno>
+                        <idno source="https://archivkatalog.ji.zh.ch/detail.aspx?ID=279728">StAZH C IV 1.5.3 a, Nr. 1</idno>
                     </msIdentifier>
                     <head>Befreiung von Steuern, Fallabgaben und Ehegenossame sowie Beschränkung der Wehrpflicht
                         für die Bürger von Kyburg</head>
@@ -75,7 +75,7 @@
         <encodingDesc>
             <editorialDecl>
                 <p>
-                    <ref target="https://www.ssrq-sds-fds.ch/wiki/Transkriptionsrichtlinien"/>
+                    <ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
                 </p>
             </editorialDecl>
         </encodingDesc>
@@ -126,7 +126,7 @@
                             gnad nicht noͤtten noch engen in chaynem weg noch <sic>seu</sic> an irn
                             rechtten icht bechrenchen, dez wellen wir durch nicht enbern und geben
                             in <lb/>dez ze urchunde disen prief, besigeltn mit unserm insigel, der
-                            geben ist ze <placeName ref="LOC47.48096_8.20869">Prukk</placeName>
+                            geben ist ze <placeName ref="LOC_47.48096_8.20869">Prukk</placeName>
                             <lb/>an <origDate when="1337-06-27">vreytag nach sand <persName
                                     ref="GND_770091512">Johans</persName> tag ze sunnwenten, do man
                                 zalt von christes gebuͤrte <lb/>dreuzehen hundert jar, dar nach in
@@ -167,12 +167,12 @@
                             Beschränkung der Wehrpflicht gewährt. 1370 erhielten sie auch noch das Recht,
                             zweimal jährlich einen Jahrmarkt und
                             jeweils dienstags einen Wochenmarkt durchzuführen
-                            (<bibl><ref target="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=346298">StAZH C IV 1.5.3 a, Nr. 3</ref></bibl>). Diese Rechte blieben
+                            (<bibl><ref target="https://archivkatalog.ji.zh.ch/detail.aspx?ID=346298">StAZH C IV 1.5.3 a, Nr. 3</ref></bibl>). Diese Rechte blieben
                             bestehen, nachdem die Grafschaft
                             <placeName ref="LOC_47.45249_8.7485">Kyburg</placeName> 1424 vorübergehend und ab 1452
                             definitiv an die Stadt <placeName ref="LOC_47.36667_8.55">Zürich</placeName>
                             übergegangen war (<bibl>HLS, <ref
-                                target=" https://hls-dhs-dss.ch/de/articles/000120">Kyburg
+                                target="https://hls-dhs-dss.ch/de/articles/000120">Kyburg
                                 [Dorf]</ref></bibl>).</p>
                     </div>
                 </back>

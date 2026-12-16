@@ -32,7 +32,7 @@
    <sourceDesc>
     <msDesc>
      <msIdentifier>
-      <idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=4890606">StAZH E I 30.29, Nr. 1</idno>
+      <idno source="https://archivkatalog.ji.zh.ch/detail.aspx?ID=4890606">StAZH E I 30.29, Nr. 1</idno>
      </msIdentifier>
      <head>Schreiben des Pfarrers von Flaach mit Bitte um Unterstützung für die Finanzierung einer Pfarrstelle in der Gemeinde Dorf</head>
      <msContents>
@@ -57,7 +57,7 @@
   <encodingDesc>
    <editorialDecl>
     <p>
-     <ref target="https://www.ssrq-sds-fds.ch/wiki/Transkriptionsrichtlinien"/>
+     <ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
     </p>
    </editorialDecl>
   </encodingDesc>

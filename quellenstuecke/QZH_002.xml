@@ -32,7 +32,7 @@
             <sourceDesc>
                 <msDesc>
                     <msIdentifier>
-                        <idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=4890508">StAZH B II 695, S. 35</idno>
+                        <idno source="https://archivkatalog.ji.zh.ch/detail.aspx?ID=4890508">StAZH B II 695, S. 35</idno>
                     </msIdentifier>
                     <head>Beschluss betreffend Inhaftierung von Mustapha Caffa von Algier im Wellenberg und Befragung durch die Nachgänger</head>
                     <msContents>
@@ -59,7 +59,7 @@
         <encodingDesc>
             <editorialDecl>
                 <p>
-                    <ref target="https://www.ssrq-sds-fds.ch/wiki/Transkriptionsrichtlinien"/>
+                    <ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
                 </p>
             </editorialDecl>
         </encodingDesc>

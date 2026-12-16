@@ -32,7 +32,7 @@
    <sourceDesc>
     <msDesc>
      <msIdentifier>
-      <idno source="https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=4899936">StAZH A 27.125, Nr. 55</idno>
+      <idno source="https://archivkatalog.ji.zh.ch/detail.aspx?ID=4899936">StAZH A 27.125, Nr. 55</idno>
      </msIdentifier>
      <head>Schreiben des Paters Joachim Pfeiffer aus dem Kloster Einsiedeln betreffend Mustapha Caffa</head>
      <msContents>
@@ -59,7 +59,7 @@
   <encodingDesc>
    <editorialDecl>
     <p>
-     <ref target="https://www.ssrq-sds-fds.ch/wiki/Transkriptionsrichtlinien"/>
+     <ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
     </p>
    </editorialDecl>
   </encodingDesc>
