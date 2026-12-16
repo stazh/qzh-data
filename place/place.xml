@@ -436,12 +436,6 @@
                     <geo>46.94809 7.44744</geo>
                 </location>
             </place>
-            <place xml:id="_LOC_46.94809_7.44744" n="Bern">
-                <placeName type="main">Bern</placeName>
-                <location>
-                    <geo>46.94809 7.44744</geo>
-                </location>
-            </place>
             <place xml:id="LOC_47.30385_8.86546" n="Bernegg">
                 <placeName type="main">Bernegg</placeName>
                 <location>
