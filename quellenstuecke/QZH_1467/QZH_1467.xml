@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type='text/xsl' href='../../Ressourcen/Stylesheet.xsl'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title>Quellen zur Zürcher Geschichte</title>
+				<respStmt>
+					<persName>Helena Dobiess. Mit einem Kommentar von Helena Dobiess und Michael
+						Schaffner</persName>
+					<resp key="transcript"/>
+				</respStmt>
+				<respStmt>
+					<persName>Helena Dobiess</persName>
+					<resp key="tagging"/>
+				</respStmt>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Staatsarchiv des Kantons Zürich</publisher>
+				<date type="electronic" when="2021-05-01"/>
+			</publicationStmt>
+			<seriesStmt>
+				<title>Quellen zur Zürcher Geschichte</title>
+				<respStmt>
+					<persName>Staatsarchiv des Kantons Zürich</persName>
+					<resp>Herausgeberschaft</resp>
+				</respStmt>
+				<idno>QZH_083</idno>
+			</seriesStmt>
+			<sourceDesc>
+				<msDesc>
+					<msIdentifier>
+						<idno source="https://archivkatalog.ji.zh.ch/detail.aspx?ID=610620"
+							>StAZH A 97.7, Nr. 7</idno>
+					</msIdentifier>
+					<head>Hofrecht von Wald</head>
+					<msContents>
+						<summary>Das Hofrecht von Wald setzt Rechtsnormen für die wirtschaftlichen
+							und gesellschaftlichen Akteure im Dorf fest. Es hält die Zugehörigkeit
+							zu Zwing und Bann der Herrschaft Grüningen und die Rechte des Klosters
+							Schänis fest (1-2) sowie die althergebrachte Zugehörigkeit Walds zum
+							Schirmbereich der Herrschaft Österreich (3-7). Die eigentlichen
+							rechtlichen Bestimmungen betreffen das Eherecht einschliesslich Nennung
+							der Ehegenossame mit den Klöstern St. Gallen, Schänis, Einsiedeln und
+							Fraumünster in Zürich (8-11) sowie das Erbrecht und Güterrecht (12-19;
+							29-33; 38) und das Weide- und Nutzungsrecht (20-26) sowie das Strafrecht
+							einschliesslich eines Bussenregisters (28; 39-40). Das Hofrecht regelt
+							zudem die Verpflichtung zur Anwesenheit an den Gerichten im Mai und im
+							Herbst (34), sowie die zu entrichtenden Abgaben bei Ehen innerhalb und
+							ausserhalb der Genossame (35-37).</summary>
+						<msItem>
+							<textLang>Deutsch</textLang>
+							<filiation type="current">Aufzeichnung, Heft (9 Blätter)</filiation>
+							<filiation type="original"><origDate when="1435-06-01"/></filiation>
+						</msItem>
+					</msContents>
+					<physDesc>
+						<objectDesc>
+							<supportDesc>
+								<support><material>Papier</material></support>
+								<extent/>
+							</supportDesc>
+						</objectDesc>
+					</physDesc>
+					<history>
+						<origin><origDate when="1435-06-01"/></origin>
+					</history>
+				</msDesc>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<editorialDecl>
+				<p>
+					<ref target="https://schema.ssrq-sds-fds.ch/latest/base/transcription/"/>
+				</p>
+			</editorialDecl>
+		</encodingDesc>
+		<profileDesc> </profileDesc>
+		<profileDesc>
+			<textClass default="false">
+				<keywords scheme="http://www.ssrq-sds-fds.ch/taxonomie">
+				    <term ref="key000047">Mühlen</term>
+								</keywords>
+			</textClass>
+		</profileDesc>
+	</teiHeader>
+	<text>
+		<group>
+			<text>
+				<body>
+					<div>
+					   <p>
+                            <lb/>Wir, graf <persName>Johans</persName>, graf
+                                <persName>Růdolf</persName> und graf <persName>Gotfrit</persName>
+                            von <placeName>Habspurg</placeName>, gebrůder, künden allen den, die
+                            disen brief ansehent ald hörent <lb/>lesen, dz für uns kam
+                                <persName>Hainrich</persName> von <placeName>Aitlingen</placeName>,
+                                <persName>Hugs</persName> seligen sun von
+                                <placeName>Aitlingen</placeName>, sessehaft ze
+                                <placeName>Rinoͧ</placeName> und batte uns, dass wir von im ufnement
+                            <lb/>die mu̍li ze <placeName>obrn Martelle</placeName>, die ze lehen von
+                            uns hatte und dz wir die selben mu̍li mit dem mu̍lirecht und mit aller
+                            zůgehoͤrde ze <lb/>aigen gebent den erwurdigen gaistlichen herren, dem
+                            abt <persName>Hainrichen</persName> vun dem convent gemainlich des
+                            gotzhus ze <placeName>Rino</placeName> und dem <lb/>selben irem gotzhus.
+                            Das tatent wir durch siner bette willen und ouch umb die fru̍ntschaft
+                            und liebi so wir zů dem vorgeschribnen<lb/>gotzhus haben ?darum
+                            offenlich verliehen und namen die egenante mu̍li von dem vorgnt
+                                <persName>Hainrich</persName> uf ze unsern handen und gabent <lb/>si
+                            do dem vorgeschribnen abt <persName>Hainrichen</persName> und dem
+                            convent des gotzhus ze <placeName>Rinoͧ</placeName> und dem selben irem
+                            gotzhus mit dem mu̍lirecht <lb/>und mit aller zůgehoͤrde und lieblich
+                            und aigenlich. Und haben uns fu̍r uns unser erben und nachkomen gen den
+                            vorgeschribnen herren<lb/>von <placeName>Rinoͧ</placeName> und irem
+                            gotzhus entzigen aller aigenschaft und alles des rechten so wir zů d'
+                            vorgnt mu̍li hatten und mit namen<lb/>alles schirmes gaistliches und
+                            weltliches gerichtes damit wir unser erben ald nachkomen ald ieman von
+                            unsern wegen die <lb/>vorgnt herren von <placeName>Rinoͧ</placeName> ald
+                            ir nachkomen und ir gotzhus iemer moͤchtent beku̍mbern ald bekrenken
+                            dekainen weg <lb/>an der vorgnt mu̍li ze <placeName>Martelle</placeName>
+                            Und ze warem urkunde diser [vorgeschriben? waren?] dinge so haben wir
+                            unseruͤ insigel offenlich <lb/>gehenket an disen brief, der geben wart
+                            an dem donstag vor der liechtmiss in dem jar do man zalt von gottes
+                            <lb/>gebuͤrte druͤtzechenhundert und sechzig jar darnach in dem andern
+                            jar </p>					</div>
+				</body>
+				<back>
+					<div><p>Offnungen (hier: <q>Hofrecht</q>) sind Rechtsquellen aus dem ländlichen Raum
+						aus der Zeit des Spätmittelalters und der Frühen Neuzeit. Sie dienten der
+						Festsetzung von Rechtsnormen zur Regelung von Konflikten zwischen den
+						Bevölkerung einer Ortschaft und deren Herrschaft. Die Bestimmungen kamen an der
+						in der Regel zweimal jährlich stattfindenden, als Ding oder Täding
+						bezeichneten Gerichtsversammlung zur Anwendung und wurden dort gleichzeitig
+						periodisch erneuert. Insbesondere werden im vorliegenden Hofrecht von <placeName ref="LOC_47.28706_8.92092"
+							>Wald</placeName>
+						das Erbrecht und das Eherecht behandelt, ausserdem finden sich darin
+						Bestimmungen zur Todfallabgabe und ein Bussenregister.</p>
+					<p>Das Hofrecht von <placeName ref="LOC_47.28706_8.92092"
+						>Wald</placeName> ist nicht datiert, wahrscheinlich ist allerdings ein Entstehungsdatum
+						nach 1466: Ein Beschluss über die Todfallabgabe zu Beginn des Textes wurde
+						wohl aus einer Urkunde von 1466 übernommen (<bibl><ref
+							target="https://qzh.sources-online.org/exist/apps/qzh/literaturverzeichnis.html"
+							>Teuscher 2007</ref></bibl>, S. 128; <bibl><ref target="https://archivkatalog.ji.zh.ch/detail.aspx?id=610614">StAZH A
+						97.7 Nr. 6</ref></bibl>). Demgegenüber setzt der aus dem 17. Jahrhundert stammende
+						Dorsualvermerk die Entstehungszeit vor dem Kauf der Pfandschaft über die
+						Herrschaft <placeName ref="LOC_47.28333_8.75"
+							>Grüningen</placeName> durch <placeName ref="LOC_47.36667_8.55">Zürich</placeName> im Jahr 1408 an. Der Grund dafür dürfte in
+						der zentralen Stellung liegen, die Habsburg im Text einnimmt (siehe unten). </p>
+					<p>Nebst der vorliegenden Version sind Teile des Hofrechts von <placeName ref="LOC_47.28706_8.92092"
+						>Wald</placeName> auch in
+						einer Abschrift von 1612 überliefert (<bibl><ref target="https://archivkatalog.ji.zh.ch/detail.aspx?ID=610448">StAZH A 97.7, Nr. 5</ref></bibl>). Um eine
+						eigentliche, umfassende Offnung handelt es sich dabei aber nicht: Nach dem
+						Grossbrand des Klosters von <placeName ref="LOC_47.15973_9.04546">Schänis</placeName> im Jahr 1610, bei dem sämtliche
+						Schirmbriefe, Statuten und Privilegien des Stifts zerstört worden waren,
+						mussten die noch immer gültigen Bestimmungen zur Todfallabgabe der Bewohner
+						von <placeName ref="LOC_47.28706_8.92092"
+							>Wald</placeName> erneut festgeschrieben werden. Nebst einer Einführung, die den
+						Anlass der Abschrift erläutert, sind im Dokument von 1612 lediglich diese
+						Bestimmungen aus dem ursprünglichen Hofrecht übernommen, ergänzt durch eine
+						Auflistung jener Geschlechter von <placeName ref="LOC_47.28706_8.92092"
+							>Wald</placeName>, die zur Abgabe verpflichtet sind. </p>
+					<p>Auffallend am vorliegenden Hofrecht von <placeName ref="LOC_47.28706_8.92092"
+						>Wald</placeName> ist der ausführliche, in der Einführung
+						enthaltene historische Rückblick auf die Herrschaftsverhältnisse des Dorfs,
+						wobei insbesondere die österreichische Schirmherrschaft betont wird. Zudem
+						heisst es in einem späteren Artikel, dass die Bewohner <placeName ref="LOC_47.28706_8.92092"
+							>Walds</placeName> zu keinen
+						Reisen oder Diensten gezwungen werden sollen. Seit der Übergabe <placeName ref="LOC_47.28333_8.75"
+							>Grüningens</placeName>
+							an <placeName ref="LOC_47.36667_8.55">Zürich</placeName> gestaltete sich das Verhältnis zur neuen Herrschaft immer wieder
+						spannungsreich (siehe auch <bibl><ref target="https://qzh.sources-online.org/exist/apps/qzh/quellenstuecke/QZH_055">QZH, Nr. 55</ref></bibl>, mit den gegen <placeName ref="LOC_47.36667_8.55">Zürich</placeName> gerichteten
+						Klageschriften des Jahres 1441). Bereits 1411 hatten sich die Bewohner <placeName ref="LOC_47.28706_8.92092"
+							>Walds</placeName>
+							an <persName>Herzog Friedrich von Österreich</persName> gewandt und sich über die von <placeName ref="LOC_47.36667_8.55">Zürich</placeName>
+						aufgebürdeten Kriegsdienste beschwert, mit der Bitte, die österreichische
+						Schirmherrschaft über <placeName ref="LOC_47.28706_8.92092">Wald</placeName> zu erneuern.</p>
+					<p>Zum Hofrecht von <placeName ref="LOC_47.28706_8.92092"
+						>Wald</placeName> vgl. <bibl><ref
+							target="https://qzh.sources-online.org/exist/apps/qzh/literaturverzeichnis.html"
+							>Teuscher 2007</ref></bibl>, S. 127-128; zu Offnungen im
+						Allgemeinen vgl. <bibl><ref
+							target="https://qzh.sources-online.org/exist/apps/qzh/literaturverzeichnis.html"
+							>HLS</ref></bibl>, <bibl><ref
+								target="https://hls-dhs-dss.ch/de/articles/008946/2011-11-02/"
+								>Offnungen</ref></bibl>; zur Ortsgeschichte von <placeName ref="LOC_47.28706_8.92092"
+									>Wald</placeName> vgl. <bibl><ref
+										target="https://qzh.sources-online.org/exist/apps/qzh/literaturverzeichnis.html"
+										>HLS</ref></bibl>, <bibl><ref target="https://hls-dhs-dss.ch/de/articles/000092/2021-01-15/">
+								Wald</ref></bibl>;
+						<bibl><ref target="https://qzh.sources-online.org/exist/apps/qzh/literaturverzeichnis.html">Krebser 1951</ref></bibl>; zum Konflikt zwischen <placeName ref="LOC_47.28333_8.75"
+							>Grüningen</placeName> und <placeName ref="LOC_47.36667_8.55">Zürich</placeName> vgl. <bibl><ref target="https://qzh.sources-online.org/exist/apps/qzh/literaturverzeichnis.html">Eugster 1995b</ref></bibl>,
+						S. 313; zur Editionssituation der Zürcher Offnungen im Allgemeinen vgl.
+						<bibl><ref
+							target="https://archivkatalog.ji.zh.ch/Dateien/304/D1523837.pdf"
+							>StAZH A 97</ref></bibl>.</p></div>
+				</back>
+			</text>
+		</group>
+	</text>
+</TEI>
+
